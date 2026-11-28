@@ -1,7 +1,7 @@
 {
  "spieltag": 21,
  "deadline": "Sun 29.11.2026 14:00",
- "erstellt": "28.11.2026 20:10",
+ "erstellt": "28.11.2026 23:30",
  "pucks": 60,
  "xp_gesamt": 35.4,
  "aufstellung": [
@@ -217,7 +217,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": false,
-   "xp": 0.67,
+   "xp": 0.66,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
