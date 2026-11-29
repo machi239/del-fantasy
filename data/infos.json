@@ -1,5 +1,5 @@
 {
- "spieltag": 21,
+ "spieltag": 22,
  "availability": {
   "2804": 1,
   "1753": 0,
@@ -160,7 +160,7 @@
   "235": 1,
   "268": 1,
   "1306": 1,
-  "1447": 0.5,
+  "1447": 0,
   "1553": 1,
   "1657": 1,
   "1682": 1,
@@ -168,7 +168,7 @@
   "1896": 0,
   "1998": 1,
   "2090": 1,
-  "3592": 0.5,
+  "3592": 0,
   "3594": 1,
   "3870": 1,
   "4321": 1,
@@ -292,79 +292,8 @@
   "1609": 0.5,
   "2491": 0.5
  },
- "goalie_start": {
-  "500": 0.85,
-  "599": 0.7,
-  "4347": 0.3,
-  "1069": 0.75,
-  "4312": 0.25,
-  "1547": 0.8,
-  "1211": 0.8,
-  "516": 0.7,
-  "4157": 0.3,
-  "4154": 0.8,
-  "2831": 0.2,
-  "4319": 0.9,
-  "102": 0.7,
-  "4342": 0.3,
-  "83": 0.65,
-  "998": 0.35,
-  "4338": 0.75,
-  "3424": 0.5,
-  "1594": 0.5,
-  "416": 0.65,
-  "157": 0.35
- },
- "notizen": {
-  "478": "Nicht mit nach Bremerhaven, weitere medizinische Untersuchungen; laut Trainer wohl auch 29.11. raus",
-  "426": "am 25. und 27.11. überzählig, nicht verletzt",
-  "1343": "Wieder im Training, Option seit 25.11.",
-  "1659": "Nach Fußbruch wieder im Eistraining, am 27.11. nicht im Aufgebot, für Sonntag fraglich",
-  "3851": "Mit Förderlizenz bei den Füchsen Duisburg (Oberliga), am 27.11. nicht im Iserlohner Kader",
-  "1681": "fehlte 25. und 27.11., Grund unbekannt",
-  "3433": "fehlte 24. und 27.11., Grund unbekannt",
-  "1491": "fehlte 24. und 27.11., Grund unbekannt",
-  "1313": "laut eishockeynews Oberkörperverletzung, auf unbestimmte Zeit; seit 15.11. nicht im Kader",
-  "2801": "laut eishockeynews Unterkörper, fraglich",
-  "1985": "angeschlagen, fehlte am 24. und 26.11.; Rückkehr nicht gemeldet",
-  "2489": "fehlte am 22. und 24.11., Grund unbekannt",
-  "2754": "am 26.11. überzählig (Rotation in Woche mit vier Spielen laut RNZ), kein Verletzungsgrund genannt",
-  "1525": "Am 24.11. nur Belastungspause",
-  "3567": "Am 24.11. nur Belastungspause",
-  "3523": "fehlte 22. und 27.11., Grund unklar (evtl. Bandencheck am 22.11.)",
-  "4160": "fehlte 22. und 27.11., Grund unbekannt",
-  "2510": "am 27.11. nicht im Aufgebot, Grund unbekannt",
-  "4310": "fehlte zuletzt mehrfach, Grund unbekannt",
-  "1677": "Am 26.11. wieder im Line-up",
-  "4323": "trainiert seit 24.11. ohne Kontakt, fehlte auch 27.11.",
-  "1079": "fehlte zuletzt, Grund unbekannt",
-  "599": "Backup am 27.11.; zuletzt Wechsel T/T/J/T/J (15.–27.11.) – spricht für Treutle am Sonntag, nicht offiziell",
-  "4347": "Startete 27.11. in Wolfsburg (3:2), daher am Sonntag eher Treutle",
-  "1069": "Backup am 27.11. (LaFontaine startete in Augsburg); startete 22. und 24.11. – Rotation spricht für Neffin am Sonntag, nicht offiziell",
-  "500": "Zu null am 24. und 26.11., Hildebrand angeschlagen",
-  "2209": "SC Bern verhandelt laut eishockey-online (27.11.), Wechsel nicht vollzogen; spielte 27.11.",
-  "4312": "Startete 27.11. in Augsburg (6:2), daher am Sonntag eher Neffin",
-  "1547": "Startete 27.11. gegen Schwenningen (3:1), laut Vorschau wohl auch Sonntag",
-  "3428": "am 26.11. überzählig (Rotation in Woche mit vier Spielen laut RNZ), kein Verletzungsgrund genannt",
-  "2501": "am 26.11. überzählig (Rotation in Woche mit vier Spielen laut RNZ), kein Verletzungsgrund genannt",
-  "1609": "am 26.11. überzählig (Rotation in Woche mit vier Spielen laut RNZ), kein Verletzungsgrund genannt",
-  "1211": "Startete 27.11. gegen Berlin, laut Vorschau wahrscheinlich auch Sonntag",
-  "1799": "am 27.11. krank (haie.de-Liveticker), Einsatz am 29.11. offen",
-  "516": "Startete 24. und 27.11., Starter Sonntag offen",
-  "4154": "Am 27.11. Backup, Matthias Bittner debütierte; am Sonntag eher wieder Bibeau, nicht offiziell",
-  "3551": "Unterkörper, fehlte 24. und 27.11., Dauer offen",
-  "4319": "Startete 24. und 27.11.; Bugl verletzt",
-  "4498": "fehlte am 27.11., Grund unbekannt",
-  "2491": "fehlte am 27.11., Grund unbekannt",
-  "102": "Am 27.11. Backup (Jatkola startete); spielte davor 19., 22. (Shutout) und 24.11. – Rückkehr ins Tor wahrscheinlich",
-  "83": "Spielte 27.11. 65 Minuten (2:1 n.P. gegen München)",
-  "2367": "fehlte am 26.11., Grund unbekannt",
-  "4338": "Startete 26.11. gegen Mannheim, Pertuch am 24.11.; Starter Sonntag nicht angekündigt",
-  "597": "am 27.11. laut Verein angeschlagen, laut Presse überzählig; fraglich",
-  "3424": "Startete 27.11. in Bremerhaven, Eriksson am 25.11.; Starter Sonntag offen",
-  "2122": "nach Check in München am 25.11. vorerst raus, Dauer unbekannt",
-  "416": "Startete 25.11., am 27.11. vermutlich ebenfalls; Starter Sonntag offen"
- },
+ "goalie_start": {},
+ "notizen": {},
  "risiken": [
   {
    "text": "Ryan Murphy (München) fällt mehrere Wochen aus. Unterkörperverletzung, laut Vereinsmeldung vom 25.11. mindestens zehn DEL-Spiele.",
@@ -452,7 +381,7 @@
    "bis": "2026-11-30"
   },
   {
-   "text": "Philipp Krauß (Augsburg) fällt wochenlang aus. Oberkörperverletzung, Operation laut AEV-Meldung vom 23.11.; Sean Malone trainiert ohne Kontakt, fehlt weiter, Peyton Jones fraglich.",
+   "text": "Philipp Krauß (Augsburg) fällt wochenlang aus. Oberkörperverletzung, Operation laut AEV-Meldung vom 23.11.; Sean Malone fehlt weiter, Peyton Jones steht am 29.11. im Tor.",
    "schwer": false,
    "bis": "2026-12-20"
   },
@@ -470,14 +399,6 @@
    "text": "Mannheims Jake Hildebrand angeschlagen. Fehlte am 24. und 26.11.; Franzreb spielte zweimal zu null und dürfte am Sonntag gegen Augsburg starten.",
    "schwer": false,
    "bis": "2026-11-30"
-  },
-  {
-   "text": "Luis Janett (Aufstellung) startet am Sonntag wohl nicht. Janett stand am Freitag in Wolfsburg (3:2) im Tor; Nürnberg wechselte zuletzt ab (15.–27.11.: Treutle, Treutle, Janett, Treutle, Janett), daher eher Treutle gegen Frankfurt, nicht offiziell. Gleich teure Alternativen: Felix Bick (Krefeld, 2 Pucks, am Freitag geschont, Start wahrscheinlich) oder Felix Brückmann (Köln, 2 Pucks).",
-   "schwer": true
-  },
-  {
-   "text": "Jonas Neffin (Aufstellung) ist wahrscheinlicher Starter, aber nicht bestätigt. LaFontaine spielte am Freitag in Augsburg (6:2), Neffin war Backup und hatte 22. und 24.11. gespielt. Alternative bei Wechsel: Felix Bick (Krefeld, 2 Pucks) oder Niklas Treutle (Nürnberg, 3 Pucks).",
-   "schwer": false
   },
   {
    "text": "Yannick Veilleux (Berlin) fällt monatelang aus. Oberkörperverletzung beim 7:1 gegen Frankfurt am 24.11., Meldung vom 27.11.; Berlin außerdem ohne Bergmann, Khodorenko und Jonas Müller.",
@@ -508,21 +429,29 @@
    "text": "Brandon Biro (Frankfurt) fällt auf unbestimmte Zeit aus. Oberkörperverletzung am 20.11. erneut aufgebrochen; Cody Brenner ist zurück, Noah Dunham fehlte am 26.11. ohne Grund.",
    "schwer": false,
    "bis": "2026-12-13"
-  },
-  {
-   "text": "Gregor MacLeod (Köln) war am Freitag krank. Einsatz gegen Ingolstadt offen; Fleischer und Späth fehlten zum zweiten Mal ohne Grund.",
-   "schwer": false
-  },
-  {
-   "text": "Münchens Torhüter am Sonntag offen. Matthias Bittner debütierte am 27.11. in Iserlohn, Bibeau war Backup – gegen Straubing eher wieder Bibeau. Neuzugang Gage Quinney evtl. Debüt.",
-   "schwer": false
-  },
-  {
-   "text": "Ty Ronning (Berlin, Aufstellung) könnte in die Schweiz wechseln. Laut eishockey-online (27.11.) verhandelt der SC Bern, ein Wechsel ist nicht vollzogen; er spielte am Freitag.",
-   "schwer": false
   }
  ],
  "quellen": [
+  {
+   "titel": "PENNY DEL Boxscore Mannheim – Augsburg 29.11.2026",
+   "url": "https://www.penny-del.org/statistik/spieldetails/29112026_adler-mannheim_gg_augsburger-panther_4535/boxscore"
+  },
+  {
+   "titel": "PENNY DEL Boxscore Berlin – Bremerhaven 29.11.2026",
+   "url": "https://www.penny-del.org/statistik/spieldetails/29112026_eisbaeren-berlin_gg_pinguins-bremerhaven_4533/boxscore"
+  },
+  {
+   "titel": "PENNY DEL Aufstellung Berlin – Bremerhaven 29.11.2026",
+   "url": "https://www.penny-del.org/statistik/spieldetails/29112026_eisbaeren-berlin_gg_pinguins-bremerhaven_4533/lineup"
+  },
+  {
+   "titel": "PENNY DEL Boxscore Köln – Ingolstadt 29.11.2026",
+   "url": "https://www.penny-del.org/statistik/spieldetails/29112026_koelner-haie_gg_erc-ingolstadt_4532/boxscore"
+  },
+  {
+   "titel": "Kölner Haie Liveticker",
+   "url": "https://www.haie.de/liveticker/?tab=liveticker"
+  },
   {
    "titel": "Red Bull München: Ryan Murphy fällt verletzt aus (25.11.)",
    "url": "https://www.redbullmuenchen.de/de/news/ehc-red-bull-muenchen-ryan-murphy-faellt-verletzt-aus"
@@ -1334,6 +1263,14 @@
   {
    "titel": "tipsterio: Vorschau Nürnberg–Frankfurt 29.11.",
    "url": "https://tipsterio.de/sportwetten-tipps/nuernberg-ice-tigers-vs-loewen-frankfurt-wett-tipp-prognose-29-11-2026"
+  },
+  {
+   "titel": "PENNY DEL Aufstellung Mannheim – Augsburg 29.11.2026",
+   "url": "https://www.penny-del.org/statistik/spieldetails/29112026_adler-mannheim_gg_augsburger-panther_4535/lineup"
+  },
+  {
+   "titel": "PENNY DEL Aufstellung Köln – Ingolstadt 29.11.2026",
+   "url": "https://www.penny-del.org/statistik/spieldetails/29112026_koelner-haie_gg_erc-ingolstadt_4532/lineup"
   }
  ],
  "odds": {},
