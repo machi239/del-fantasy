@@ -1,9 +1,9 @@
 {
  "spieltag": 22,
  "deadline": "Thu 03.12.2026 19:30",
- "erstellt": "29.11.2026 15:44",
+ "erstellt": "29.11.2026 16:44",
  "pucks": 60,
- "xp_gesamt": 35.2,
+ "xp_gesamt": 35.1,
  "aufstellung": [
   {
    "spieler_id": 1547,
@@ -13,7 +13,7 @@
    "pos": "goal",
    "preis": 4,
    "dt_pass": false,
-   "xp": 3.26,
+   "xp": 3.31,
    "gegner": "Krefeld Pinguine",
    "p_start": 0.8
   },
@@ -25,7 +25,7 @@
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.82,
+   "xp": 1.77,
    "gegner": "Löwen Frankfurt",
    "p_start": 0.6
   },
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 3.18,
+   "xp": 3.22,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.92,
+   "xp": 2.88,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -73,7 +73,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.24,
+   "xp": 2.26,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -85,7 +85,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": false,
-   "xp": 2.12,
+   "xp": 2.09,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -97,7 +97,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.59,
+   "xp": 1.57,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -109,7 +109,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.49,
+   "xp": 1.47,
    "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.14,
+   "xp": 2.15,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.99,
+   "xp": 1.97,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -145,7 +145,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.87,
+   "xp": 1.89,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -157,7 +157,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.65,
+   "xp": 1.63,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -181,7 +181,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.1,
+   "xp": 1.09,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -193,7 +193,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.03,
+   "xp": 1.04,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -205,20 +205,8 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.82,
+   "xp": 0.83,
    "gegner": "Schwenninger Wild Wings",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1704,
-   "name": "Roman Kechter",
-   "team": "Pinguins Bremerhaven",
-   "team_id": 9,
-   "pos": "for",
-   "preis": 1,
-   "dt_pass": true,
-   "xp": 0.71,
-   "gegner": "Krefeld Pinguine",
    "p_start": null
   },
   {
@@ -229,8 +217,20 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.71,
+   "xp": 0.72,
    "gegner": "Kölner Haie",
+   "p_start": null
+  },
+  {
+   "spieler_id": 1704,
+   "name": "Roman Kechter",
+   "team": "Pinguins Bremerhaven",
+   "team_id": 9,
+   "pos": "for",
+   "preis": 1,
+   "dt_pass": true,
+   "xp": 0.7,
+   "gegner": "Krefeld Pinguine",
    "p_start": null
   },
   {
@@ -253,7 +253,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": false,
-   "xp": 0.54,
+   "xp": 0.53,
    "gegner": "Pinguins Bremerhaven",
    "p_start": null
   }
