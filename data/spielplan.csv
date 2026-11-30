@@ -143,13 +143,13 @@ spieltag,datum,uhrzeit,heim,gast,heim_id,gast_id,tore_heim,tore_gast,entscheidun
 20,2026-11-27,19:30,Iserlohn Roosters,EHC Red Bull München,7,12,2,1,SO,beendet,4530,/statistik/spieldetails/27112026_iserlohn-roosters_gg_ehc-red-bull-muenchen_4530,ja
 20,2026-11-27,19:30,Kölner Haie,Straubing Tigers,11,6,3,2,OT,beendet,4526,/statistik/spieldetails/27112026_koelner-haie_gg_straubing-tigers_4526,ja
 20,2026-11-27,19:30,Pinguins Bremerhaven,Schwenninger Wild Wings,9,15,3,1,REG,beendet,4528,/statistik/spieldetails/27112026_pinguins-bremerhaven_gg_schwenninger-wild-wings_4528,ja
-21,2026-11-29,14:00,Adler Mannheim,Augsburger Panther,2,13,1,3,REG,beendet,4535,/statistik/spieldetails/29112026_adler-mannheim_gg_augsburger-panther_4535,
-21,2026-11-29,14:00,Eisbären Berlin,Pinguins Bremerhaven,3,9,2,1,SO,beendet,4533,/statistik/spieldetails/29112026_eisbaeren-berlin_gg_pinguins-bremerhaven_4533,
-21,2026-11-29,14:00,Kölner Haie,ERC Ingolstadt,11,1,1,4,REG,beendet,4532,/statistik/spieldetails/29112026_koelner-haie_gg_erc-ingolstadt_4532,
-21,2026-11-29,16:30,EHC Red Bull München,Straubing Tigers,12,6,4,0,REG,beendet,4536,/statistik/spieldetails/29112026_ehc-red-bull-muenchen_gg_straubing-tigers_4536,
-21,2026-11-29,16:30,Krefeld Pinguine,Iserlohn Roosters,5,7,2,3,REG,beendet,4538,/statistik/spieldetails/29112026_krefeld-pinguine_gg_iserlohn-roosters_4538,
-21,2026-11-29,16:30,Nürnberg Ice Tigers,Löwen Frankfurt,14,44,1,2,REG,beendet,4534,/statistik/spieldetails/29112026_nuernberg-ice-tigers_gg_loewen-frankfurt_4534,
-21,2026-11-29,19:00,Schwenninger Wild Wings,Grizzlys Wolfsburg,15,8,3,0,REG,beendet,4537,/statistik/spieldetails/29112026_schwenninger-wild-wings_gg_grizzlys-wolfsburg_4537,
+21,2026-11-29,14:00,Adler Mannheim,Augsburger Panther,2,13,1,3,REG,beendet,4535,/statistik/spieldetails/29112026_adler-mannheim_gg_augsburger-panther_4535,ja
+21,2026-11-29,14:00,Eisbären Berlin,Pinguins Bremerhaven,3,9,2,1,SO,beendet,4533,/statistik/spieldetails/29112026_eisbaeren-berlin_gg_pinguins-bremerhaven_4533,ja
+21,2026-11-29,14:00,Kölner Haie,ERC Ingolstadt,11,1,1,4,REG,beendet,4532,/statistik/spieldetails/29112026_koelner-haie_gg_erc-ingolstadt_4532,ja
+21,2026-11-29,16:30,EHC Red Bull München,Straubing Tigers,12,6,4,0,REG,beendet,4536,/statistik/spieldetails/29112026_ehc-red-bull-muenchen_gg_straubing-tigers_4536,ja
+21,2026-11-29,16:30,Krefeld Pinguine,Iserlohn Roosters,5,7,2,3,REG,beendet,4538,/statistik/spieldetails/29112026_krefeld-pinguine_gg_iserlohn-roosters_4538,ja
+21,2026-11-29,16:30,Nürnberg Ice Tigers,Löwen Frankfurt,14,44,1,2,REG,beendet,4534,/statistik/spieldetails/29112026_nuernberg-ice-tigers_gg_loewen-frankfurt_4534,ja
+21,2026-11-29,19:00,Schwenninger Wild Wings,Grizzlys Wolfsburg,15,8,4,0,REG,beendet,4537,/statistik/spieldetails/29112026_schwenninger-wild-wings_gg_grizzlys-wolfsburg_4537,ja
 22,2026-12-03,19:30,Straubing Tigers,Augsburger Panther,6,13,,,,offen,,,
 22,2026-12-04,19:30,Adler Mannheim,Grizzlys Wolfsburg,2,8,,,,offen,,,
 22,2026-12-04,19:30,EHC Red Bull München,Schwenninger Wild Wings,12,15,,,,offen,,,
