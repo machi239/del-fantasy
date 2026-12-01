@@ -1,7 +1,7 @@
 {
  "spieltag": 22,
  "deadline": "Thu 03.12.2026 19:30",
- "erstellt": "30.11.2026 22:30",
+ "erstellt": "01.12.2026 01:03",
  "pucks": 60,
  "xp_gesamt": 34.4,
  "aufstellung": [
@@ -18,16 +18,16 @@
    "p_start": 0.8
   },
   {
-   "spieler_id": 516,
-   "name": "Felix Brückmann",
-   "team": "Kölner Haie",
-   "team_id": 11,
+   "spieler_id": 4319,
+   "name": "Jakub Skarek",
+   "team": "Straubing Tigers",
+   "team_id": 6,
    "pos": "goal",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 1.68,
-   "gegner": "Löwen Frankfurt",
-   "p_start": 0.6
+   "preis": 3,
+   "dt_pass": false,
+   "xp": 2.19,
+   "gegner": "Augsburger Panther",
+   "p_start": 0.8
   },
   {
    "spieler_id": 2411,
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.65,
+   "xp": 2.63,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -114,18 +114,6 @@
    "p_start": null
   },
   {
-   "spieler_id": 3410,
-   "name": "Liam Kirk",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "for",
-   "preis": 5,
-   "dt_pass": false,
-   "xp": 2.34,
-   "gegner": "Nürnberg Ice Tigers",
-   "p_start": null
-  },
-  {
    "spieler_id": 80,
    "name": "Yasin Ehliz",
    "team": "EHC Red Bull München",
@@ -147,6 +135,18 @@
    "dt_pass": false,
    "xp": 1.94,
    "gegner": "Iserlohn Roosters",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3429,
+   "name": "Kristian Reichel",
+   "team": "Adler Mannheim",
+   "team_id": 2,
+   "pos": "for",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 1.84,
+   "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
   {
@@ -174,27 +174,27 @@
    "p_start": null
   },
   {
-   "spieler_id": 4324,
-   "name": "Luke Toporowski",
-   "team": "Augsburger Panther",
-   "team_id": 13,
+   "spieler_id": 4317,
+   "name": "Hudson Elynuik",
+   "team": "Straubing Tigers",
+   "team_id": 6,
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.03,
-   "gegner": "Straubing Tigers",
+   "xp": 0.99,
+   "gegner": "Augsburger Panther",
    "p_start": null
   },
   {
-   "spieler_id": 2090,
-   "name": "Felix Maegaard Scheel",
-   "team": "Augsburger Panther",
-   "team_id": 13,
+   "spieler_id": 2816,
+   "name": "Johannes Krauß",
+   "team": "Iserlohn Roosters",
+   "team_id": 7,
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 0.98,
-   "gegner": "Straubing Tigers",
+   "xp": 0.95,
+   "gegner": "ERC Ingolstadt",
    "p_start": null
   },
   {
