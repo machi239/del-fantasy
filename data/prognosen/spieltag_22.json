@@ -1,9 +1,9 @@
 {
  "spieltag": 22,
  "deadline": "Thu 03.12.2026 19:30",
- "erstellt": "02.12.2026 06:54",
+ "erstellt": "02.12.2026 09:57",
  "pucks": 60,
- "xp_gesamt": 34.4,
+ "xp_gesamt": 35.5,
  "aufstellung": [
   {
    "spieler_id": 1547,
@@ -13,21 +13,21 @@
    "pos": "goal",
    "preis": 4,
    "dt_pass": false,
-   "xp": 3.45,
+   "xp": 3.52,
    "gegner": "Krefeld Pinguine",
    "p_start": 0.8
   },
   {
-   "spieler_id": 4319,
-   "name": "Jakub Skarek",
-   "team": "Straubing Tigers",
-   "team_id": 6,
+   "spieler_id": 516,
+   "name": "Felix Brückmann",
+   "team": "Kölner Haie",
+   "team_id": 11,
    "pos": "goal",
-   "preis": 3,
-   "dt_pass": false,
-   "xp": 2.19,
-   "gegner": "Augsburger Panther",
-   "p_start": 0.8
+   "preis": 2,
+   "dt_pass": true,
+   "xp": 1.91,
+   "gegner": "Löwen Frankfurt",
+   "p_start": 0.6
   },
   {
    "spieler_id": 2411,
@@ -49,20 +49,8 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.63,
+   "xp": 2.65,
    "gegner": "Augsburger Panther",
-   "p_start": null
-  },
-  {
-   "spieler_id": 2868,
-   "name": "Sam Ruopp",
-   "team": "ERC Ingolstadt",
-   "team_id": 1,
-   "pos": "def",
-   "preis": 4,
-   "dt_pass": true,
-   "xp": 2.31,
-   "gegner": "Iserlohn Roosters",
    "p_start": null
   },
   {
@@ -73,8 +61,20 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.09,
+   "xp": 2.3,
    "gegner": "Krefeld Pinguine",
+   "p_start": null
+  },
+  {
+   "spieler_id": 2868,
+   "name": "Sam Ruopp",
+   "team": "ERC Ingolstadt",
+   "team_id": 1,
+   "pos": "def",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 2.26,
+   "gegner": "Iserlohn Roosters",
    "p_start": null
   },
   {
@@ -85,7 +85,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": false,
-   "xp": 1.93,
+   "xp": 2.05,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -97,7 +97,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.52,
+   "xp": 1.67,
    "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
@@ -109,7 +109,7 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.09,
+   "xp": 1.08,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -121,7 +121,19 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.34,
+   "xp": 2.55,
+   "gegner": "Nürnberg Ice Tigers",
+   "p_start": null
+  },
+  {
+   "spieler_id": 2209,
+   "name": "Ty Ronning",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
+   "pos": "for",
+   "preis": 5,
+   "dt_pass": false,
+   "xp": 2.48,
    "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
@@ -133,20 +145,8 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.21,
+   "xp": 2.18,
    "gegner": "Schwenninger Wild Wings",
-   "p_start": null
-  },
-  {
-   "spieler_id": 2888,
-   "name": "Austen Keating",
-   "team": "ERC Ingolstadt",
-   "team_id": 1,
-   "pos": "for",
-   "preis": 4,
-   "dt_pass": false,
-   "xp": 1.94,
-   "gegner": "Iserlohn Roosters",
    "p_start": null
   },
   {
@@ -157,7 +157,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.55,
+   "xp": 1.64,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -169,20 +169,20 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.13,
+   "xp": 1.09,
    "gegner": "EHC Red Bull München",
    "p_start": null
   },
   {
-   "spieler_id": 2816,
-   "name": "Johannes Krauß",
-   "team": "Iserlohn Roosters",
-   "team_id": 7,
+   "spieler_id": 4317,
+   "name": "Hudson Elynuik",
+   "team": "Straubing Tigers",
+   "team_id": 6,
    "pos": "for",
    "preis": 2,
-   "dt_pass": true,
-   "xp": 0.95,
-   "gegner": "ERC Ingolstadt",
+   "dt_pass": false,
+   "xp": 1.0,
+   "gegner": "Augsburger Panther",
    "p_start": null
   },
   {
@@ -193,7 +193,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.77,
+   "xp": 0.76,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -205,20 +205,8 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.67,
+   "xp": 0.74,
    "gegner": "Krefeld Pinguine",
-   "p_start": null
-  },
-  {
-   "spieler_id": 3580,
-   "name": "Timo Kose",
-   "team": "Löwen Frankfurt",
-   "team_id": 44,
-   "pos": "for",
-   "preis": 1,
-   "dt_pass": true,
-   "xp": 0.67,
-   "gegner": "Kölner Haie",
    "p_start": null
   },
   {
@@ -229,8 +217,20 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.63,
+   "xp": 0.69,
    "gegner": "Nürnberg Ice Tigers",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3580,
+   "name": "Timo Kose",
+   "team": "Löwen Frankfurt",
+   "team_id": 44,
+   "pos": "for",
+   "preis": 1,
+   "dt_pass": true,
+   "xp": 0.64,
+   "gegner": "Kölner Haie",
    "p_start": null
   },
   {
@@ -241,7 +241,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": false,
-   "xp": 0.52,
+   "xp": 0.53,
    "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
@@ -253,7 +253,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.49,
+   "xp": 0.48,
    "gegner": "EHC Red Bull München",
    "p_start": null
   }
