@@ -1,7 +1,7 @@
 {
  "spieltag": 22,
  "deadline": "Thu 03.12.2026 19:30",
- "erstellt": "01.12.2026 07:55",
+ "erstellt": "02.12.2026 04:08",
  "pucks": 60,
  "xp_gesamt": 34.4,
  "aufstellung": [
@@ -114,6 +114,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 3410,
+   "name": "Liam Kirk",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
+   "pos": "for",
+   "preis": 5,
+   "dt_pass": false,
+   "xp": 2.34,
+   "gegner": "Nürnberg Ice Tigers",
+   "p_start": null
+  },
+  {
    "spieler_id": 80,
    "name": "Yasin Ehliz",
    "team": "EHC Red Bull München",
@@ -138,18 +150,6 @@
    "p_start": null
   },
   {
-   "spieler_id": 3429,
-   "name": "Kristian Reichel",
-   "team": "Adler Mannheim",
-   "team_id": 2,
-   "pos": "for",
-   "preis": 4,
-   "dt_pass": true,
-   "xp": 1.84,
-   "gegner": "Grizzlys Wolfsburg",
-   "p_start": null
-  },
-  {
    "spieler_id": 4260,
    "name": "Markus Ljungh",
    "team": "Kölner Haie",
@@ -171,18 +171,6 @@
    "dt_pass": true,
    "xp": 1.13,
    "gegner": "EHC Red Bull München",
-   "p_start": null
-  },
-  {
-   "spieler_id": 4317,
-   "name": "Hudson Elynuik",
-   "team": "Straubing Tigers",
-   "team_id": 6,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": false,
-   "xp": 0.99,
-   "gegner": "Augsburger Panther",
    "p_start": null
   },
   {
@@ -255,6 +243,18 @@
    "dt_pass": false,
    "xp": 0.52,
    "gegner": "Pinguins Bremerhaven",
+   "p_start": null
+  },
+  {
+   "spieler_id": 1684,
+   "name": "Håkon Hänelt",
+   "team": "Schwenninger Wild Wings",
+   "team_id": 15,
+   "pos": "for",
+   "preis": 1,
+   "dt_pass": true,
+   "xp": 0.49,
+   "gegner": "EHC Red Bull München",
    "p_start": null
   }
  ]

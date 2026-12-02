@@ -9,7 +9,7 @@
   "1790": 0,
   "1763": 0,
   "1901": 0,
-  "1655": 0.5,
+  "1655": 1,
   "3958": 0.5,
   "2501": 1,
   "516": 1,
@@ -27,7 +27,7 @@
   "3122": 0.5,
   "1771": 1,
   "537": 0.5,
-  "3408": 1,
+  "3408": 0.5,
   "2199": 1,
   "143": 0,
   "2191": 0,
@@ -40,12 +40,12 @@
   "4344": 0,
   "4317": 1,
   "1659": 0.5,
-  "2510": 0.5,
+  "2510": 0,
   "1397": 1,
   "1982": 0,
   "1674": 1,
   "3950": 1,
-  "3411": 0.5,
+  "3411": 1,
   "1168": 1,
   "1313": 0,
   "1491": 0.5,
@@ -109,7 +109,7 @@
   "3410": 1,
   "2209": 1,
   "2121": 1,
-  "4318": 0.5,
+  "4318": 1,
   "1811": 1,
   "3557": 0,
   "27": 1,
@@ -137,7 +137,7 @@
   "3559": 0,
   "4160": 0.5,
   "4312": 1,
-  "3072": 0.5,
+  "3072": 1,
   "122": 0,
   "4154": 1,
   "3472": 1,
@@ -185,7 +185,7 @@
   "3430": 1,
   "3580": 1,
   "3582": 1,
-  "4148": 0.5,
+  "4148": 1,
   "4338": 1,
   "4339": 1,
   "4340": 1,
@@ -197,10 +197,10 @@
   "1694": 1,
   "4307": 0,
   "3551": 1,
-  "4310": 0.5,
+  "4310": 1,
   "2817": 1,
   "2868": 1,
-  "2202": 0.5,
+  "2202": 0,
   "3565": 0.5,
   "3442": 1,
   "2935": 1,
@@ -232,8 +232,8 @@
   "1382": 0.5,
   "1343": 1,
   "499": 1,
-  "3139": 0.5,
-  "2384": 0.5,
+  "3139": 1,
+  "2384": 1,
   "3523": 0.5,
   "83": 1,
   "157": 1,
@@ -276,7 +276,7 @@
   "3546": 1,
   "4149": 1,
   "4171": 1,
-  "1079": 0.5,
+  "1079": 1,
   "2689": 1,
   "1346": 0.5,
   "1339": 1,
@@ -300,32 +300,32 @@
   "2754": "am 26.11. überzählig, am 29.11. laut DEL-Aufstellung nicht dabei",
   "3565": "am 29.11. überzählig (Rotation)",
   "2504": "am 29.11. überzählig (Rotation)",
-  "1985": "am 29.11. wieder im Tor; Mannheim spielt Di 01.12. CHL in Davos",
-  "500": "Hildebrand am 29.11. zurück im Tor – Franzreb wieder Backup bzw. Rotation",
-  "3523": "fehlte 27./29.11., Grund unbekannt",
-  "4160": "fehlte 27./29.11., Grund unbekannt",
+  "1985": "am 29.11. wieder im Tor; Mannheim spielt Di 01.12. CHL-Heimspiel gegen Davos",
+  "500": "Hildebrand am 29.11. zurück im Tor – Franzreb Backup bzw. Rotation (CHL Di 01.12.)",
+  "3523": "fehlte 27./29.11. bei Berlin und Lausitz, Grund unbekannt",
+  "4160": "fehlte 27./29.11. bei Berlin und Lausitz, Grund unbekannt",
   "1799": "krank am 27.11., fehlte auch am 29.11.",
   "1491": "fehlte 27./29.11., Grund unbekannt",
   "3433": "fehlte 27./29.11., Grund unbekannt",
   "4325": "am 29.11. überzählig",
   "1540": "am 29.11. nicht im Aufgebot, Grund unbekannt",
-  "3958": "am 29.11. nicht im Aufgebot, Grund unbekannt",
-  "2202": "fehlte am 29.11., Grund unbekannt",
+  "3958": "spielte 27.11., fehlte am 29.11. ohne Grund",
+  "2202": "Förderlizenz Ravensburg (DEL2), spielte dort am 29.11.",
   "2801": "Unterkörper, fraglich; fehlte am 29.11.",
   "1382": "am 29.11. überzählig",
   "4335": "am 29.11. überzählig",
   "1659": "Unterkörperverletzung, trainiert wieder; am 29.11. nicht im Aufgebot",
   "1658": "am 29.11. nicht im Aufgebot, Grund unbekannt",
-  "3528": "am 29.11. nicht im Aufgebot, Grund unbekannt",
+  "3528": "Förderlizenzspieler (Duisburg); am 29.11. nicht im Aufgebot",
   "1681": "fehlte 27./29.11., Grund unbekannt (evtl. Förderlizenz)",
   "4897": "fehlte 27./29.11., Grund unbekannt",
-  "1346": "pausierte am 29.11., Grund nicht genannt",
+  "1346": "am 29.11. Pause (Rotation), am 27.11. gespielt",
   "4498": "fehlte 27./29.11., Grund unbekannt",
-  "516": "Starter 27. und 29.11., aber Köln spielt Di/Mi CHL gegen Frölunda – Rotation mit Juvonen möglich",
+  "516": "Starter 27. und 29.11.; Köln spielt nur Di 01.12. CHL in Göteborg (Rückspiel 15.12.)",
   "1547": "klare Nummer 1, stand 27. und 29.11. im Tor",
   "4319": "Straubings Starter (24., 27., 29.11.)",
   "4154": "Starter am 29.11. (Shutout); am 27.11. spielte Matthias Bittner",
-  "1211": "Nummer 1 in Augsburg, am 29.11. spielte aber Peyton Jones",
+  "1211": "am 27.11. im Tor, am 29.11. Verschnaufpause (Jones spielte)",
   "3593": "am 29.11. im Tor (34 Paraden), Ancicka am 27.11.",
   "1069": "am 29.11. im Tor, LaFontaine am 27.11. – Rotation",
   "4342": "am 27. und 29.11. im Tor, Rotation mit Bick",
@@ -334,7 +334,9 @@
   "416": "am 29.11. im Tor, Weitzmann am 27.11.",
   "1459": "am 29.11. im Tor gegen Köln",
   "3551": "nach Unterkörperverletzung am 29.11. zurück",
-  "550": "Comeback am 25.11., spielte 29.11."
+  "550": "Comeback am 25.11., spielte 29.11.",
+  "3408": "fehlte am 29.11. in Nürnberg, Grund unbekannt",
+  "2510": "Förderlizenz Ravensburg (DEL2) seit 12.11."
  },
  "risiken": [
   {
@@ -443,12 +445,12 @@
    "bis": "2026-12-06"
   },
   {
-   "text": "Yannick Veilleux (Berlin) fällt monatelang aus. Oberkörperverletzung beim 7:1 gegen Frankfurt am 24.11.; Berlin außerdem ohne Bergmann, Khodorenko, Kretzschmar und Stocker.",
+   "text": "Yannick Veilleux (Berlin) fällt monatelang aus. Oberkörperverletzung beim 7:1 gegen Frankfurt am 24.11.; Berlin außerdem ohne Bergmann und Khodorenko, Stocker und Kretzschmar fehlten ohne Grund, Saffran per Förderlizenz in Ravensburg.",
    "schwer": true,
    "bis": "2027-02-28"
   },
   {
-   "text": "Spencer Kersten und Danjo Leonhardt (Straubing) fallen mehrere Wochen aus. Beide Oberkörper; Tyler Madden ist am 29.11. zurückgekehrt, Varejcka und Kukuk fehlten ohne Grund.",
+   "text": "Spencer Kersten und Danjo Leonhardt (Straubing) fallen mehrere Wochen aus. Beide Oberkörper; Madden, Jentzsch, Rees und Seidl spielten am 29.11., Varejcka (27./29.11.) und Kukuk (29.11.) fehlten ohne Grund.",
    "schwer": false,
    "bis": "2026-12-13"
   },
@@ -472,15 +474,19 @@
    "schwer": false
   },
   {
-   "text": "Felix Brückmann (Aufstellung, p_start 0.6) ist nicht sicher. Startete zuletzt 5 von 7 DEL-Spielen, aber Köln spielt Di/Mi CHL-Viertelfinale gegen Frölunda, Juvonen könnte am Freitag in Frankfurt starten. Keine Alternative zu 2 Pucks oder weniger in der Liste; günstigste sind Stettmer (Ingolstadt) und Scheel (Frankfurt) mit je 3.",
+   "text": "Kölns Torhüter-Rotation offen. Brückmann startete 27. und 29.11.; Köln spielt nur Di 01.12. CHL in Göteborg (Rückspiel 15.12.) – steht dort Juvonen im Tor, spricht das für Brückmann am Freitag in Frankfurt.",
    "schwer": false
   },
   {
-   "text": "Mannheims Torhüter-Frage offen. Hildebrand war am 29.11. zurück im Tor, Franzreb (Alternative, p_start 0.8) wohl nur Backup; Mannheim spielt Di in Davos (CHL).",
+   "text": "Mannheims Torhüter-Frage offen. Hildebrand war am 29.11. zurück im Tor, Franzreb (Alternative) wohl nur Backup; Mannheim spielt Di 01.12. CHL-Viertelfinale daheim gegen Davos.",
    "schwer": false
   },
   {
    "text": "Iserlohns Maxi Eisenmenger weiter fraglich. Unterkörperverletzung, trainiert wieder auf dem Eis, am 29.11. noch nicht im Aufgebot.",
+   "schwer": false
+  },
+  {
+   "text": "Nicolas Schindler (Ingolstadt) spielt per Förderlizenz in der DEL2. Am 29.11. für Ravensburg in Crimmitschau im Einsatz, daher kein DEL-Einsatz zu erwarten.",
    "schwer": false
   }
  ],
@@ -1424,6 +1430,74 @@
   {
    "titel": "Adler: Performance-Check Augsburger Panther",
    "url": "https://www.adler-mannheim.de/aktuelles/2026/11/performance-check-augsburger-panther-2"
+  },
+  {
+   "titel": "Red Bull München: So lief der November (30.11.)",
+   "url": "https://www.redbullmuenchen.de/de/news/ehc-red-bull-muenchen-so-lief-der-november-bei-den-red-bulls"
+  },
+  {
+   "titel": "eishockeynews: Grizzlys rufen Abstiegskampf aus (29.11.)",
+   "url": "https://www.eishockeynews.de/artikel/fliegauf-bemaengelt-die-einstellung-grizzlys-rufen-abstiegskampf-aus-1276359"
+  },
+  {
+   "titel": "Adler Mannheim: Spieltermine CHL-Viertelfinale",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/11/die-spieltermine-fuer-das-chl-viertelfinale"
+  },
+  {
+   "titel": "AEV: Pleite gegen den Meister (27.11.)",
+   "url": "https://www.aev-panther.de/artikel/pleite-gegen-den-meister/01a21ed9-5150-7822-8655-2e8d66e0d6c5"
+  },
+  {
+   "titel": "AEV: Drei Punkte in Mannheim (29.11.)",
+   "url": "https://www.aev-panther.de/artikel/aev-holt-drei-punkte-in-mannheim/01a22800-7765-7a2a-93d8-18015eae2678"
+  },
+  {
+   "titel": "ERC Ingolstadt: Drei Punkte in Köln",
+   "url": "https://www.erc-ingolstadt.de/saison/drei-punkte-in-koeln"
+  },
+  {
+   "titel": "Kölner Haie: CHL-Hinspiel in Göteborg",
+   "url": "https://www.haie.de/news/chl-viertelfinale-haie-gastieren-am-dienstag-zum-hinspiel-in-goeteborg/"
+  },
+  {
+   "titel": "ran-Ticker Köln – Ingolstadt 29.11.",
+   "url": "https://ran.joyn.de/sports/ticker/ma12189772-koelner-haie-erc-ingolstadt"
+  },
+  {
+   "titel": "ran-Ticker Nürnberg – Frankfurt 29.11.",
+   "url": "https://ran.joyn.de/sports/ticker/ma12189781-nuernberg-ice-tigers-loewen-frankfurt"
+  },
+  {
+   "titel": "ran-Ticker Krefeld – Iserlohn 29.11.",
+   "url": "https://ran.joyn.de/sports/ticker/ma12189787-krefeld-pinguine-iserlohn-roosters"
+  },
+  {
+   "titel": "Löwen Frankfurt: Auswärtssieg in Nürnberg (29.11.)",
+   "url": "https://www.loewen-frankfurt.de/saison/aktuelles/details/doppelschlag-mit-loewen-charakter-auswaertssieg-in-nuernberg"
+  },
+  {
+   "titel": "Towerstars: Schindler und Pul per Förderlizenz",
+   "url": "https://www.towerstars.de/nicolas-schindler-und-elias-pul-vom-erc-ingolstadt-per-foerderlizenz-spielberechtigt"
+  },
+  {
+   "titel": "rv-news: Towerstars in Crimmitschau (29.11.)",
+   "url": "https://www.rv-news.de/towerstars-siegesserie-reisst-in-crimmitschau/"
+  },
+  {
+   "titel": "fanradar: Förderlizenzspieler Iserlohn",
+   "url": "https://fanradar.de/posts/2026-08-21-forderlizenzspieler-iserlohn-roosters/"
+  },
+  {
+   "titel": "PENNY DEL Spieldetails Nürnberg – Frankfurt 29.11.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/29112026_nuernberg-ice-tigers_gg_loewen-frankfurt_4534"
+  },
+  {
+   "titel": "Towerstars: Kader mit Saffran und Farkas erweitert",
+   "url": "https://www.towerstars.de/towerstars-erweitern-kader-mit-noel-saffran-und-bence-farkas"
+  },
+  {
+   "titel": "Lausitzer Füchse: Spiel 29.11.",
+   "url": "https://lausitzer-fuechse.de/saison/spielplan/spiel/2026-11-29"
   }
  ],
  "odds": {},
