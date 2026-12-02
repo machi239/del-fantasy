@@ -1,21 +1,98 @@
 {
- "stand": "01.12.2026 07:54",
+ "stand": "02.12.2026 09:57",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
-  "pinnacle"
+  "pinnacle",
+  "bet365",
+  "unibet"
  ],
  "spiele": {
   "6-13": {
    "spiel": "Straubing Tigers - Augsburger Panther",
    "beginn": "03.12.2026 19:30",
    "buchmacher": [
+    "pinnacle",
+    "bet365",
+    "unibet"
+   ],
+   "p_home60": 0.551,
+   "p_draw60": 0.202,
+   "p_away60": 0.247,
+   "p_home_inkl_ot": 0.66,
+   "total": 6.11
+  },
+  "14-3": {
+   "spiel": "Nürnberg Ice Tigers - Eisbären Berlin",
+   "beginn": "04.12.2026 19:30",
+   "buchmacher": [
     "pinnacle"
    ],
-   "p_home60": 0.536,
-   "p_draw60": 0.209,
-   "p_away60": 0.255,
-   "p_home_inkl_ot": 0.657,
-   "total": 6.09
+   "p_home60": 0.303,
+   "p_draw60": 0.235,
+   "p_away60": 0.462,
+   "p_home_inkl_ot": 0.412,
+   "total": 6.0
+  },
+  "44-11": {
+   "spiel": "Löwen Frankfurt - Kölner Haie",
+   "beginn": "04.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle"
+   ],
+   "p_home60": 0.259,
+   "p_draw60": 0.233,
+   "p_away60": 0.508,
+   "p_home_inkl_ot": 0.36,
+   "total": 5.71
+  },
+  "2-8": {
+   "spiel": "Adler Mannheim - Grizzlys Wolfsburg",
+   "beginn": "04.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle"
+   ],
+   "p_home60": 0.638,
+   "p_draw60": 0.197,
+   "p_away60": 0.164,
+   "p_home_inkl_ot": 0.756,
+   "total": 5.84
+  },
+  "9-5": {
+   "spiel": "Pinguins Bremerhaven - Krefeld Pinguine",
+   "beginn": "04.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle"
+   ],
+   "p_home60": 0.573,
+   "p_draw60": 0.22,
+   "p_away60": 0.207,
+   "p_home_inkl_ot": 0.699,
+   "total": 5.51
+  },
+  "1-7": {
+   "spiel": "ERC Ingolstadt - Iserlohn Roosters",
+   "beginn": "04.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle"
+   ],
+   "p_home60": 0.603,
+   "p_draw60": 0.195,
+   "p_away60": 0.202,
+   "p_home_inkl_ot": 0.718,
+   "total": 6.01
+  },
+  "12-15": {
+   "spiel": "EHC Red Bull München - Schwenninger Wild Wings",
+   "beginn": "04.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle",
+    "bet365"
+   ],
+   "p_home60": 0.601,
+   "p_draw60": 0.208,
+   "p_away60": 0.191,
+   "p_home_inkl_ot": 0.723,
+   "total": 5.91
   }
  }
 }
