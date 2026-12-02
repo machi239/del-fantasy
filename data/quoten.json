@@ -1,5 +1,5 @@
 {
- "stand": "02.12.2026 09:57",
+ "stand": "02.12.2026 14:54",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -12,37 +12,38 @@
    "beginn": "03.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
-    "bet365",
     "unibet"
    ],
-   "p_home60": 0.551,
-   "p_draw60": 0.202,
-   "p_away60": 0.247,
-   "p_home_inkl_ot": 0.66,
+   "p_home60": 0.553,
+   "p_draw60": 0.205,
+   "p_away60": 0.242,
+   "p_home_inkl_ot": 0.668,
    "total": 6.11
   },
   "14-3": {
    "spiel": "Nürnberg Ice Tigers - Eisbären Berlin",
    "beginn": "04.12.2026 19:30",
    "buchmacher": [
-    "pinnacle"
+    "pinnacle",
+    "bet365"
    ],
-   "p_home60": 0.303,
-   "p_draw60": 0.235,
+   "p_home60": 0.318,
+   "p_draw60": 0.221,
    "p_away60": 0.462,
-   "p_home_inkl_ot": 0.412,
+   "p_home_inkl_ot": 0.425,
    "total": 6.0
   },
   "44-11": {
    "spiel": "Löwen Frankfurt - Kölner Haie",
    "beginn": "04.12.2026 19:30",
    "buchmacher": [
-    "pinnacle"
+    "pinnacle",
+    "bet365"
    ],
-   "p_home60": 0.259,
-   "p_draw60": 0.233,
-   "p_away60": 0.508,
-   "p_home_inkl_ot": 0.36,
+   "p_home60": 0.276,
+   "p_draw60": 0.22,
+   "p_away60": 0.504,
+   "p_home_inkl_ot": 0.375,
    "total": 5.71
   },
   "2-8": {
@@ -61,12 +62,13 @@
    "spiel": "Pinguins Bremerhaven - Krefeld Pinguine",
    "beginn": "04.12.2026 19:30",
    "buchmacher": [
-    "pinnacle"
+    "pinnacle",
+    "bet365"
    ],
-   "p_home60": 0.573,
-   "p_draw60": 0.22,
-   "p_away60": 0.207,
-   "p_home_inkl_ot": 0.699,
+   "p_home60": 0.578,
+   "p_draw60": 0.203,
+   "p_away60": 0.219,
+   "p_home_inkl_ot": 0.689,
    "total": 5.51
   },
   "1-7": {
@@ -85,8 +87,7 @@
    "spiel": "EHC Red Bull München - Schwenninger Wild Wings",
    "beginn": "04.12.2026 19:30",
    "buchmacher": [
-    "pinnacle",
-    "bet365"
+    "pinnacle"
    ],
    "p_home60": 0.601,
    "p_draw60": 0.208,
