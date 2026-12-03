@@ -306,8 +306,8 @@
   "1459": 0.75,
   "1069": 0.35,
   "4312": 0.65,
-  "1211": 0.6,
-  "3593": 0.4,
+  "1211": 1.0,
+  "3593": 0.0,
   "486": 0.15
  },
  "notizen": {
@@ -340,8 +340,8 @@
   "1547": "klare Nummer 1, stand 27. und 29.11. im Tor",
   "4319": "Straubings Starter (24., 27., 29.11.); Bugl verletzt, Pantkowski Backup",
   "4154": "Starter am 29.11. (Shutout); am 27.11. spielte Matthias Bittner",
-  "1211": "am 27.11. im Tor, am 29.11. Verschnaufpause – heute in Straubing wieder eher Ancicka (nicht bestätigt)",
-  "3593": "am 29.11. in Mannheim im Tor (Sieg), Ancicka hatte Pause",
+  "1211": "Start bestätigt",
+  "3593": "Backup laut AEV-Gamecenter",
   "1069": "stand am 29.11. und beim 7:3 gegen Pardubice (CHL, 02.12.) im Tor – am Fr in Nürnberg eher LaFontaine",
   "4342": "am 27. und 29.11. im Tor, Rotation mit Bick",
   "1594": "am 29.11. Shutout; Rotation mit Wolf",
@@ -354,9 +354,28 @@
   "2510": "Förderlizenz Ravensburg (DEL2) seit 12.11.",
   "4157": "CHL-Start am 01.12. in Göteborg, daher am Fr wohl Backup",
   "4312": "Neffin spielte 29.11. und CHL 02.12.; LaFontaine wahrscheinlicher Starter am Fr in Nürnberg (Muster: nach Neffin-Doppel startete LaFontaine)",
-  "1088": "laut eishockeynews-Verletztenliste aus persönlichen Gründen auf unbestimmte Zeit nicht verfügbar"
+  "1088": "laut eishockeynews-Verletztenliste aus persönlichen Gründen auf unbestimmte Zeit nicht verfügbar",
+  "1447": "nicht im Aufgebot",
+  "1896": "nicht im Aufgebot",
+  "3592": "nicht im Aufgebot",
+  "3595": "nicht im Aufgebot",
+  "4323": "nicht im Aufgebot",
+  "2182": "nicht im Aufgebot",
+  "4153": "nicht im Aufgebot"
  },
  "risiken": [
+  {
+   "text": "Last-Minute-Stand 18:52. Offizielle Aufstellungen berücksichtigt: Augsburger Panther.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Straubing Tigers noch nicht veröffentlicht. Erwarteter Starter Skarek (Bugl verletzt); DEL-Boxscore, DEL-Lineup, AEV-Gamecenter und Vereinsseite um 18:52 noch ohne Straubinger Aufstellung.",
+   "schwer": false
+  },
+  {
+   "text": "Augsburg mit Ancicka im Tor. Laut AEV-Gamecenter startet Ancicka, Jones ist Backup; nicht im Aufgebot: Glötzl, Pellizzari, Krauß, Malone, Zwickl.",
+   "schwer": false
+  },
   {
    "text": "Ryan Murphy (München) fällt mehrere Wochen aus. Unterkörperverletzung, laut Vereinsmeldung vom 25.11. mindestens zehn DEL-Spiele.",
    "schwer": true,
@@ -513,10 +532,6 @@
   },
   {
    "text": "Straubings Tyler Madden laut eishockeynews-Verletztenliste fraglich. Unterkörper; spielte aber am 29.11. in München.",
-   "schwer": false
-  },
-  {
-   "text": "Augsburgs Torhüter für heute in Straubing offen. Jones spielte am 29.11. in Mannheim, Ancicka hatte Pause und dürfte eher starten; keine offizielle Ankündigung gefunden.",
    "schwer": false
   },
   {
@@ -1576,6 +1591,26 @@
   {
    "titel": "Sportschau: Kader Straubing – Augsburg (22. Spieltag)",
    "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189793/straubing-tigers_augsburger-panther/spiel-kader"
+  },
+  {
+   "titel": "AEV-Gamecenter Straubing – Augsburg 03.12.2026 (Aufstellung)",
+   "url": "https://www.aev-panther.de/panther/spiel/del-2026-27/str-vs-aev/019f0326-da1d-7b05-8e9e-99012bb77693"
+  },
+  {
+   "titel": "PENNY DEL Boxscore Straubing – Augsburg 03.12.2026",
+   "url": "https://www.penny-del.org/statistik/spieldetails/03122026_straubing-tigers_gg_augsburger-panther_4539/boxscore"
+  },
+  {
+   "titel": "PENNY DEL Aufstellung Straubing – Augsburg 03.12.2026",
+   "url": "https://www.penny-del.org/statistik/spieldetails/03122026_straubing-tigers_gg_augsburger-panther_4539/lineup"
+  },
+  {
+   "titel": "Straubing Tigers Startseite",
+   "url": "https://www.straubing-tigers.de/"
+  },
+  {
+   "titel": "ran-Ticker Straubing – Augsburg 03.12.2026",
+   "url": "https://ran.joyn.de/sports/ticker/ma12189793-straubing-tigers-augsburger-panther"
   }
  ],
  "odds": {},
