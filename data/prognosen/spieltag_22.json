@@ -1,9 +1,9 @@
 {
  "spieltag": 22,
  "deadline": "Thu 03.12.2026 19:30",
- "erstellt": "03.12.2026 11:22",
+ "erstellt": "03.12.2026 14:20",
  "pucks": 60,
- "xp_gesamt": 36.2,
+ "xp_gesamt": 36.5,
  "aufstellung": [
   {
    "spieler_id": 1547,
@@ -13,7 +13,7 @@
    "pos": "goal",
    "preis": 4,
    "dt_pass": false,
-   "xp": 3.72,
+   "xp": 3.69,
    "gegner": "Krefeld Pinguine",
    "p_start": 0.85
   },
@@ -25,7 +25,7 @@
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 2.49,
+   "xp": 2.52,
    "gegner": "Löwen Frankfurt",
    "p_start": 0.8
   },
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 3.28,
+   "xp": 3.24,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.29,
+   "xp": 2.33,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -73,7 +73,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.26,
+   "xp": 2.28,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -85,7 +85,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": false,
-   "xp": 2.03,
+   "xp": 2.08,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -97,7 +97,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.66,
+   "xp": 1.69,
    "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.54,
+   "xp": 2.6,
    "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.47,
+   "xp": 2.52,
    "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
@@ -145,7 +145,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.18,
+   "xp": 2.17,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -157,7 +157,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.63,
+   "xp": 1.66,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -169,7 +169,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.09,
+   "xp": 1.12,
    "gegner": "EHC Red Bull München",
    "p_start": null
   },
@@ -205,7 +205,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.74,
+   "xp": 0.75,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -217,7 +217,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.69,
+   "xp": 0.7,
    "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
@@ -253,7 +253,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.48,
+   "xp": 0.49,
    "gegner": "EHC Red Bull München",
    "p_start": null
   }

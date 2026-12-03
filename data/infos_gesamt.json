@@ -83,7 +83,7 @@
   "4243": 1,
   "2172": 1,
   "1678": 1,
-  "1799": 0.5,
+  "1799": 1,
   "3569": 0,
   "550": 1,
   "3309": 1,
@@ -175,7 +175,7 @@
   "4322": 1,
   "528": 1,
   "539": 1,
-  "1088": 1,
+  "1088": 0,
   "1677": 1,
   "2367": 1,
   "2463": 1,
@@ -304,8 +304,11 @@
   "4154": 0.75,
   "2831": 0.25,
   "1459": 0.75,
-  "1069": 0.5,
-  "4312": 0.5
+  "1069": 0.35,
+  "4312": 0.65,
+  "1211": 0.6,
+  "3593": 0.4,
+  "486": 0.15
  },
  "notizen": {
   "3428": "am 26.11. überzählig (Trainerentscheidung), am 29.11. nicht im Aufgebot",
@@ -316,7 +319,7 @@
   "500": "Stand am 01.12. beim 4:1 gegen Davos (CHL) im Tor – am Fr gegen Wolfsburg wohl Hildebrand",
   "3523": "fehlte 27./29.11. bei Berlin und Lausitz, Grund unbekannt",
   "4160": "fehlte 27./29.11. bei Berlin und Lausitz, Grund unbekannt",
-  "1799": "krank am 27.11., fehlte auch am 29.11.",
+  "1799": "nach Krankheit zurück: spielte am 01.12. CHL in Göteborg",
   "1491": "fehlte 27./29.11., Grund unbekannt",
   "3433": "fehlte 27./29.11., Grund unbekannt",
   "4325": "am 29.11. überzählig",
@@ -335,11 +338,11 @@
   "4498": "fehlte 27./29.11., Grund unbekannt",
   "516": "Juvonen stand am Di 01.12. beim 2:6 in Göteborg (CHL) im Tor – spricht für Brückmann am Fr in Frankfurt",
   "1547": "klare Nummer 1, stand 27. und 29.11. im Tor",
-  "4319": "Straubings Starter (24., 27., 29.11.)",
+  "4319": "Straubings Starter (24., 27., 29.11.); Bugl verletzt, Pantkowski Backup",
   "4154": "Starter am 29.11. (Shutout); am 27.11. spielte Matthias Bittner",
-  "1211": "am 27.11. im Tor, am 29.11. Verschnaufpause (Jones spielte)",
-  "3593": "am 29.11. im Tor (34 Paraden), Ancicka am 27.11.",
-  "1069": "Berlin spielt Mi 02.12. CHL-Viertelfinale gegen Pardubice – Rotation mit LaFontaine für Fr in Nürnberg offen",
+  "1211": "am 27.11. im Tor, am 29.11. Verschnaufpause – heute in Straubing wieder eher Ancicka (nicht bestätigt)",
+  "3593": "am 29.11. in Mannheim im Tor (Sieg), Ancicka hatte Pause",
+  "1069": "stand am 29.11. und beim 7:3 gegen Pardubice (CHL, 02.12.) im Tor – am Fr in Nürnberg eher LaFontaine",
   "4342": "am 27. und 29.11. im Tor, Rotation mit Bick",
   "1594": "am 29.11. Shutout; Rotation mit Wolf",
   "4338": "am 29.11. im Tor nach Pause",
@@ -350,7 +353,8 @@
   "3408": "fehlte am 29.11. in Nürnberg, Grund unbekannt",
   "2510": "Förderlizenz Ravensburg (DEL2) seit 12.11.",
   "4157": "CHL-Start am 01.12. in Göteborg, daher am Fr wohl Backup",
-  "4312": "Rotation mit Neffin; Berlin spielt Mi 02.12. CHL gegen Pardubice"
+  "4312": "Neffin spielte 29.11. und CHL 02.12.; LaFontaine wahrscheinlicher Starter am Fr in Nürnberg (Muster: nach Neffin-Doppel startete LaFontaine)",
+  "1088": "laut eishockeynews-Verletztenliste aus persönlichen Gründen auf unbestimmte Zeit nicht verfügbar"
  },
  "risiken": [
   {
@@ -484,7 +488,7 @@
    "bis": "2026-12-13"
   },
   {
-   "text": "Kölns Gregor MacLeod krank. Fehlte am 27. und 29.11.; auch Fleischer und Späth fehlten ohne genannten Grund.",
+   "text": "Kölns Gregor MacLeod wieder dabei. Spielte nach Krankheit am 01.12. in Göteborg (CHL, 2:6); Fleischer und Späth fehlten zuletzt ohne genannten Grund.",
    "schwer": false
   },
   {
@@ -504,15 +508,39 @@
    "schwer": false
   },
   {
-   "text": "Berlin spielt Mi 02.12. CHL-Viertelfinale gegen Pardubice. Torhüter-Rotation (Neffin/LaFontaine) für Fr in Nürnberg offen; Verletzungen aus dem CHL-Spiel möglich (Kirk, Ronning, Reinke, Krestan in der Aufstellung).",
+   "text": "Berlin gewann am 02.12. das CHL-Viertelfinal-Hinspiel gegen Pardubice 7:3. Neffin stand im Tor, daher am Fr in Nürnberg eher LaFontaine; Kirk (3 Assists), Ronning (2 Tore), Reinke und Krestan spielten ohne gemeldete Verletzung.",
    "schwer": false
   },
   {
    "text": "Straubings Tyler Madden laut eishockeynews-Verletztenliste fraglich. Unterkörper; spielte aber am 29.11. in München.",
    "schwer": false
+  },
+  {
+   "text": "Augsburgs Torhüter für heute in Straubing offen. Jones spielte am 29.11. in Mannheim, Ancicka hatte Pause und dürfte eher starten; keine offizielle Ankündigung gefunden.",
+   "schwer": false
+  },
+  {
+   "text": "Torhüter der Aufstellung ohne bestätigte Starts. Brückmann (p_start 0.8) dürfte nach Juvonens CHL-Einsatz in Frankfurt starten, Gudlevskis (0.85) ist klare Nummer 1; gleich teure oder günstigere Alternative zu Gudlevskis wäre Hildebrand (3, Mannheim) oder Skarek (3, Straubing).",
+   "schwer": false
   }
  ],
  "quellen": [
+  {
+   "titel": "Eisbären: 10-Tore-Spektakel im Welli (CHL 02.12.)",
+   "url": "https://www.eisbaeren.de/news/detail/10-tore-spektakel-im-welli"
+  },
+  {
+   "titel": "Adler Mannheim: Performance-Check Grizzlys Wolfsburg (02.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/performance-check-grizzlys-wolfsburg"
+  },
+  {
+   "titel": "Adler Mannheim: Adler nehmen Schwarz unter Vertrag (03.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/adler-nehmen-schwarz-unter-vertrag"
+  },
+  {
+   "titel": "Straubing Tigers: Pressekonferenz vor Augsburg, Iserlohn, Nürnberg (02.12.)",
+   "url": "https://www.straubing-tigers.de/pressekonferenz-vor-den-duellen-mit-augsburg-iserlohn-und-nuernberg/"
+  },
   {
    "titel": "PENNY DEL Boxscore Mannheim – Augsburg 29.11.2026",
    "url": "https://www.penny-del.org/statistik/spieldetails/29112026_adler-mannheim_gg_augsburger-panther_4535/boxscore"
