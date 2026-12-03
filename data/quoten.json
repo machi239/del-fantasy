@@ -1,5 +1,5 @@
 {
- "stand": "03.12.2026 14:20",
+ "stand": "03.12.2026 19:13",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -15,11 +15,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.541,
-   "p_draw60": 0.204,
-   "p_away60": 0.255,
-   "p_home_inkl_ot": 0.649,
-   "total": 6.18
+   "p_home60": 0.544,
+   "p_draw60": 0.203,
+   "p_away60": 0.253,
+   "p_home_inkl_ot": 0.652,
+   "total": 6.13
   },
   "14-3": {
    "spiel": "Nürnberg Ice Tigers - Eisbären Berlin",
@@ -29,10 +29,10 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.277,
-   "p_draw60": 0.215,
-   "p_away60": 0.508,
-   "p_home_inkl_ot": 0.399,
+   "p_home60": 0.281,
+   "p_draw60": 0.216,
+   "p_away60": 0.503,
+   "p_home_inkl_ot": 0.383,
    "total": 5.96
   },
   "44-11": {
@@ -68,13 +68,12 @@
    "beginn": "04.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
-    "bet365",
     "unibet"
    ],
    "p_home60": 0.581,
-   "p_draw60": 0.204,
-   "p_away60": 0.215,
-   "p_home_inkl_ot": 0.694,
+   "p_draw60": 0.213,
+   "p_away60": 0.206,
+   "p_home_inkl_ot": 0.701,
    "total": 5.63
   },
   "1-7": {
@@ -82,13 +81,12 @@
    "beginn": "04.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
-    "bet365",
     "unibet"
    ],
-   "p_home60": 0.614,
-   "p_draw60": 0.185,
-   "p_away60": 0.201,
-   "p_home_inkl_ot": 0.716,
+   "p_home60": 0.589,
+   "p_draw60": 0.193,
+   "p_away60": 0.218,
+   "p_home_inkl_ot": 0.7,
    "total": 6.07
   },
   "12-15": {
@@ -96,12 +94,13 @@
    "beginn": "04.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.584,
-   "p_draw60": 0.208,
-   "p_away60": 0.208,
-   "p_home_inkl_ot": 0.703,
+   "p_home60": 0.597,
+   "p_draw60": 0.195,
+   "p_away60": 0.207,
+   "p_home_inkl_ot": 0.704,
    "total": 5.99
   }
  }
