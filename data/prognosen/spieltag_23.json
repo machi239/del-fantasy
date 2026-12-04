@@ -1,10 +1,22 @@
 {
  "spieltag": 23,
  "deadline": "Sun 06.12.2026 14:00",
- "erstellt": "04.12.2026 20:56",
+ "erstellt": "05.12.2026 00:17",
  "pucks": 60,
- "xp_gesamt": 33.7,
+ "xp_gesamt": 33.4,
  "aufstellung": [
+  {
+   "spieler_id": 1069,
+   "name": "Jonas Neffin",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
+   "pos": "goal",
+   "preis": 3,
+   "dt_pass": true,
+   "xp": 2.1,
+   "gegner": "Kölner Haie",
+   "p_start": 0.6
+  },
   {
    "spieler_id": 4319,
    "name": "Jakub Skarek",
@@ -13,21 +25,9 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": false,
-   "xp": 2.52,
+   "xp": 2.06,
    "gegner": "Iserlohn Roosters",
    "p_start": 1.0
-  },
-  {
-   "spieler_id": 157,
-   "name": "Hannibal Weitzmann",
-   "team": "Grizzlys Wolfsburg",
-   "team_id": 8,
-   "pos": "goal",
-   "preis": 1,
-   "dt_pass": true,
-   "xp": 1.05,
-   "gegner": "Löwen Frankfurt",
-   "p_start": 0.4
   },
   {
    "spieler_id": 2411,
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 3.16,
+   "xp": 3.14,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.44,
+   "xp": 2.37,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.14,
+   "xp": 2.09,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -73,7 +73,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.98,
+   "xp": 1.96,
    "gegner": "EHC Red Bull München",
    "p_start": null
   },
@@ -85,7 +85,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.67,
+   "xp": 1.71,
    "gegner": "Kölner Haie",
    "p_start": null
   },
@@ -97,7 +97,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.51,
+   "xp": 1.54,
    "gegner": "Kölner Haie",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.57,
+   "xp": 2.63,
    "gegner": "Kölner Haie",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.49,
+   "xp": 2.55,
    "gegner": "Kölner Haie",
    "p_start": null
   },
@@ -157,20 +157,8 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.51,
+   "xp": 1.47,
    "gegner": "Eisbären Berlin",
-   "p_start": null
-  },
-  {
-   "spieler_id": 3579,
-   "name": "Tyler Spezia",
-   "team": "Nürnberg Ice Tigers",
-   "team_id": 14,
-   "pos": "for",
-   "preis": 3,
-   "dt_pass": false,
-   "xp": 1.48,
-   "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
   {
@@ -181,20 +169,8 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.23,
+   "xp": 1.2,
    "gegner": "Nürnberg Ice Tigers",
-   "p_start": null
-  },
-  {
-   "spieler_id": 4317,
-   "name": "Hudson Elynuik",
-   "team": "Straubing Tigers",
-   "team_id": 6,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": false,
-   "xp": 1.03,
-   "gegner": "Iserlohn Roosters",
    "p_start": null
   },
   {
@@ -205,7 +181,19 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.02,
+   "xp": 1.04,
+   "gegner": "ERC Ingolstadt",
+   "p_start": null
+  },
+  {
+   "spieler_id": 4324,
+   "name": "Luke Toporowski",
+   "team": "Augsburger Panther",
+   "team_id": 13,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": false,
+   "xp": 1.04,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -217,7 +205,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.73,
+   "xp": 0.74,
    "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
@@ -229,7 +217,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.69,
+   "xp": 0.71,
    "gegner": "Kölner Haie",
    "p_start": null
   },
@@ -241,7 +229,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.67,
+   "xp": 0.64,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -253,8 +241,20 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.64,
+   "xp": 0.63,
    "gegner": "EHC Red Bull München",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3600,
+   "name": "C.J. Suess",
+   "team": "Krefeld Pinguine",
+   "team_id": 5,
+   "pos": "for",
+   "preis": 1,
+   "dt_pass": false,
+   "xp": 0.59,
+   "gegner": "Adler Mannheim",
    "p_start": null
   }
  ]
