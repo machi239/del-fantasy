@@ -1,5 +1,5 @@
 {
- "spieltag": 22,
+ "spieltag": 23,
  "availability": {
   "2804": 1,
   "1753": 0,
@@ -294,88 +294,9 @@
   "1540": 0.5,
   "1658": 0.5
  },
- "goalie_start": {
-  "516": 0.8,
-  "4157": 0.2,
-  "1985": 0.8,
-  "500": 0.2,
-  "1547": 0.85,
-  "4319": 0.85,
-  "4154": 0.75,
-  "2831": 0.25,
-  "1459": 0.75,
-  "1069": 0.35,
-  "4312": 0.65,
-  "1211": 1.0,
-  "3593": 0.0,
-  "486": 0.15
- },
- "notizen": {
-  "3428": "am 26.11. überzählig (Trainerentscheidung), am 29.11. nicht im Aufgebot",
-  "2754": "am 26.11. überzählig, am 29.11. laut DEL-Aufstellung nicht dabei",
-  "3565": "am 29.11. überzählig (Rotation)",
-  "2504": "am 29.11. überzählig (Rotation)",
-  "1985": "Am 29.11. im Tor, Franzreb spielte CHL am 01.12. – Hildebrand wahrscheinlicher Starter gegen Wolfsburg",
-  "500": "Stand am 01.12. beim 4:1 gegen Davos (CHL) im Tor – am Fr gegen Wolfsburg wohl Hildebrand",
-  "3523": "fehlte 27./29.11. bei Berlin und Lausitz, Grund unbekannt",
-  "4160": "fehlte 27./29.11. bei Berlin und Lausitz, Grund unbekannt",
-  "1799": "nach Krankheit zurück: spielte am 01.12. CHL in Göteborg",
-  "1491": "fehlte 27./29.11., Grund unbekannt",
-  "3433": "fehlte 27./29.11., Grund unbekannt",
-  "4325": "am 29.11. überzählig",
-  "1540": "am 29.11. nicht im Aufgebot, Grund unbekannt",
-  "3958": "spielte 27.11., fehlte am 29.11. ohne Grund",
-  "2202": "Förderlizenz Ravensburg (DEL2), spielte dort am 29.11.",
-  "2801": "Unterkörper, fraglich; fehlte am 29.11.",
-  "1382": "am 29.11. überzählig",
-  "4335": "am 29.11. überzählig",
-  "1659": "Unterkörperverletzung, trainiert wieder; am 29.11. nicht im Aufgebot",
-  "1658": "am 29.11. nicht im Aufgebot, Grund unbekannt",
-  "3528": "Förderlizenzspieler (Duisburg); am 29.11. nicht im Aufgebot",
-  "1681": "fehlte 27./29.11., Grund unbekannt (evtl. Förderlizenz)",
-  "4897": "fehlte 27./29.11., Grund unbekannt",
-  "1346": "am 29.11. Pause (Rotation), am 27.11. gespielt",
-  "4498": "fehlte 27./29.11., Grund unbekannt",
-  "516": "Juvonen stand am Di 01.12. beim 2:6 in Göteborg (CHL) im Tor – spricht für Brückmann am Fr in Frankfurt",
-  "1547": "klare Nummer 1, stand 27. und 29.11. im Tor",
-  "4319": "Straubings Starter (24., 27., 29.11.); Bugl verletzt, Pantkowski Backup",
-  "4154": "Starter am 29.11. (Shutout); am 27.11. spielte Matthias Bittner",
-  "1211": "Start bestätigt",
-  "3593": "Backup laut AEV-Gamecenter",
-  "1069": "stand am 29.11. und beim 7:3 gegen Pardubice (CHL, 02.12.) im Tor – am Fr in Nürnberg eher LaFontaine",
-  "4342": "am 27. und 29.11. im Tor, Rotation mit Bick",
-  "1594": "am 29.11. Shutout; Rotation mit Wolf",
-  "4338": "am 29.11. im Tor nach Pause",
-  "416": "am 29.11. im Tor, Weitzmann am 27.11.",
-  "1459": "am 29.11. im Tor gegen Köln",
-  "3551": "nach Unterkörperverletzung am 29.11. zurück",
-  "550": "Comeback am 25.11., spielte 29.11.",
-  "3408": "fehlte am 29.11. in Nürnberg, Grund unbekannt",
-  "2510": "Förderlizenz Ravensburg (DEL2) seit 12.11.",
-  "4157": "CHL-Start am 01.12. in Göteborg, daher am Fr wohl Backup",
-  "4312": "Neffin spielte 29.11. und CHL 02.12.; LaFontaine wahrscheinlicher Starter am Fr in Nürnberg (Muster: nach Neffin-Doppel startete LaFontaine)",
-  "1088": "laut eishockeynews-Verletztenliste aus persönlichen Gründen auf unbestimmte Zeit nicht verfügbar",
-  "1447": "nicht im Aufgebot",
-  "1896": "nicht im Aufgebot",
-  "3592": "nicht im Aufgebot",
-  "3595": "nicht im Aufgebot",
-  "4323": "nicht im Aufgebot",
-  "2182": "nicht im Aufgebot",
-  "4153": "nicht im Aufgebot"
- },
+ "goalie_start": {},
+ "notizen": {},
  "risiken": [
-  {
-   "text": "Last-Minute-Stand 18:52. Offizielle Aufstellungen berücksichtigt: Augsburger Panther.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Straubing Tigers noch nicht veröffentlicht. Erwarteter Starter Skarek (Bugl verletzt); DEL-Boxscore, DEL-Lineup, AEV-Gamecenter und Vereinsseite um 18:52 noch ohne Straubinger Aufstellung.",
-   "schwer": false
-  },
-  {
-   "text": "Augsburg mit Ancicka im Tor. Laut AEV-Gamecenter startet Ancicka, Jones ist Backup; nicht im Aufgebot: Glötzl, Pellizzari, Krauß, Malone, Zwickl.",
-   "schwer": false
-  },
   {
    "text": "Ryan Murphy (München) fällt mehrere Wochen aus. Unterkörperverletzung, laut Vereinsmeldung vom 25.11. mindestens zehn DEL-Spiele.",
    "schwer": true,
@@ -505,38 +426,6 @@
    "text": "Brandon Biro (Frankfurt) fällt auf unbestimmte Zeit aus. Oberkörperverletzung am 20.11. erneut aufgebrochen; Noah Dunham spielte am 29.11. wieder.",
    "schwer": false,
    "bis": "2026-12-13"
-  },
-  {
-   "text": "Kölns Gregor MacLeod wieder dabei. Spielte nach Krankheit am 01.12. in Göteborg (CHL, 2:6); Fleischer und Späth fehlten zuletzt ohne genannten Grund.",
-   "schwer": false
-  },
-  {
-   "text": "Brückmann (Aufstellung) dürfte in Frankfurt starten. Juvonen spielte am 01.12. das CHL-Hinspiel in Göteborg (2:6); Brückmann startete 27. und 29.11. Keine günstigere Torhüter-Alternative in der Liste, nächste Option Stettmer oder Skarek (je 3).",
-   "schwer": false
-  },
-  {
-   "text": "Franzreb (Alternative) wohl nur Backup gegen Wolfsburg. Er stand beim 4:1 gegen Davos (CHL, 01.12.) im Tor; Hildebrand spielte am 29.11. und dürfte am Freitag starten.",
-   "schwer": false
-  },
-  {
-   "text": "Iserlohns Maxi Eisenmenger weiter fraglich. Unterkörperverletzung, trainiert wieder auf dem Eis, am 29.11. noch nicht im Aufgebot.",
-   "schwer": false
-  },
-  {
-   "text": "Nicolas Schindler (Ingolstadt) spielt per Förderlizenz in der DEL2. Am 29.11. für Ravensburg in Crimmitschau im Einsatz, daher kein DEL-Einsatz zu erwarten.",
-   "schwer": false
-  },
-  {
-   "text": "Berlin gewann am 02.12. das CHL-Viertelfinal-Hinspiel gegen Pardubice 7:3. Neffin stand im Tor, daher am Fr in Nürnberg eher LaFontaine; Kirk (3 Assists), Ronning (2 Tore), Reinke und Krestan spielten ohne gemeldete Verletzung.",
-   "schwer": false
-  },
-  {
-   "text": "Straubings Tyler Madden laut eishockeynews-Verletztenliste fraglich. Unterkörper; spielte aber am 29.11. in München.",
-   "schwer": false
-  },
-  {
-   "text": "Torhüter der Aufstellung ohne bestätigte Starts. Brückmann (p_start 0.8) dürfte nach Juvonens CHL-Einsatz in Frankfurt starten, Gudlevskis (0.85) ist klare Nummer 1; gleich teure oder günstigere Alternative zu Gudlevskis wäre Hildebrand (3, Mannheim) oder Skarek (3, Straubing).",
-   "schwer": false
   }
  ],
  "quellen": [
