@@ -63,7 +63,7 @@
   "1904": 0,
   "990": 1,
   "4319": 1,
-  "486": 1,
+  "486": 0.5,
   "1430": 1,
   "4897": 0.5,
   "4336": 0,
@@ -92,7 +92,7 @@
   "4349": 1,
   "1435": 1,
   "3323": 0.5,
-  "478": 0,
+  "478": 0.5,
   "4335": 0.5,
   "3585": 1,
   "1345": 1,
@@ -100,7 +100,7 @@
   "2411": 1,
   "1611": 1,
   "1525": 1,
-  "2504": 0.5,
+  "2504": 1,
   "1856": 0.5,
   "1987": 1,
   "1350": 1,
@@ -160,7 +160,7 @@
   "235": 1,
   "268": 1,
   "1306": 1,
-  "1447": 0,
+  "1447": 0.5,
   "1553": 1,
   "1657": 1,
   "1682": 1,
@@ -168,7 +168,7 @@
   "1896": 0,
   "1998": 1,
   "2090": 1,
-  "3592": 0,
+  "3592": 0.5,
   "3594": 1,
   "3870": 1,
   "4321": 1,
@@ -190,8 +190,8 @@
   "4339": 1,
   "4340": 1,
   "2182": 0,
-  "3595": 0,
-  "4153": 0,
+  "3595": 0.5,
+  "4153": 0.5,
   "1825": 1,
   "2521": 0,
   "1694": 1,
@@ -200,7 +200,7 @@
   "4310": 1,
   "2817": 1,
   "2868": 1,
-  "2202": 0,
+  "2202": 0.5,
   "3565": 0.5,
   "3442": 1,
   "2935": 1,
@@ -291,11 +291,38 @@
   "1762": 0,
   "1609": 1,
   "2491": 1,
-  "1540": 0.5,
-  "1658": 0.5
+  "1540": 1,
+  "1658": 0.5,
+  "2028": 0.5
  },
  "goalie_start": {},
- "notizen": {},
+ "notizen": {
+  "1540": "laut Straubing-Vorschau 03.12. wieder fit",
+  "2028": "fehlte 03.12. gegen Augsburg, Grund unbekannt",
+  "3958": "fehlte 29.11. und 03.12., Grund unbekannt",
+  "486": "fehlte 03.12., Grund unbekannt",
+  "1799": "spielte 01.12. in der CHL, wieder dabei",
+  "2504": "laut Adler-Vorschau 03.12. einsatzbereit",
+  "3428": "fehlte zuletzt; laut Adler-Bericht 01.12. spielte Fohrler für Davos, Kaderzugehörigkeit prüfen",
+  "3565": "fehlte zuletzt, Grund unbekannt",
+  "4498": "fehlte zuletzt, Grund unbekannt",
+  "1658": "fehlte zuletzt, Grund unbekannt",
+  "2202": "fehlte zuletzt, Grund unbekannt",
+  "3408": "fehlte zuletzt, Grund unbekannt",
+  "4897": "fehlte zuletzt mehrfach, Grund unbekannt",
+  "1346": "pausierte am 29.11.",
+  "4335": "überzählig (Extra) am 29.11.",
+  "1382": "überzählig (Extra) am 29.11.",
+  "478": "fraglich, Entscheidung täglich; Sonntag laut Trainer wahrscheinlicher als Freitag",
+  "1447": "am 03.12. geschont/überzählig",
+  "3592": "am 03.12. geschont/überzählig",
+  "3595": "am 03.12. geschont/überzählig",
+  "4153": "am 03.12. geschont/überzählig",
+  "1069": "aktuelle Nr. 1 in Berlin: startete 29.11. und 02.12. (CHL), LaFontaine Backup",
+  "4319": "startete 29.11. und 03.12.",
+  "4311": "U20-WM-Kader, ab 09.12. weg; Spieltag 23 nicht betroffen",
+  "3580": "U20-WM-Kader, ab 09.12. weg; Spieltag 23 nicht betroffen"
+ },
  "risiken": [
   {
    "text": "Ryan Murphy (München) fällt mehrere Wochen aus. Unterkörperverletzung, laut Vereinsmeldung vom 25.11. mindestens zehn DEL-Spiele.",
@@ -306,11 +333,6 @@
    "text": "Max Calce verlässt Mannheim. Wechsel zu den Brantford Bulldogs (OHL) laut Vereinsmeldung.",
    "schwer": true,
    "bis": "2027-03-07"
-  },
-  {
-   "text": "Reed Lebster (Schwenningen) fällt weiter aus. Fehlte 25., 27. und 29.11.; angekündigtes Update noch nicht erschienen.",
-   "schwer": false,
-   "bis": "2026-12-06"
   },
   {
    "text": "Bremerhaven weiter ohne Reinwald und Bettahar. Lenny Boos seit 27.11. zurück, Verlic, Eminger und Kinder spielen; Washkurak fehlte zweimal ohne Grund, Friesen pausierte am 29.11.",
@@ -398,19 +420,9 @@
    "bis": "2027-03-07"
   },
   {
-   "text": "Dominik Bittner (Schwenningen) fällt weiter aus. Verletzt am 25.11. gegen Iserlohn, weitere medizinische Untersuchungen; fehlte 27. und 29.11.",
-   "schwer": false,
-   "bis": "2026-12-06"
-  },
-  {
    "text": "Yannick Veilleux (Berlin) fällt monatelang aus. Oberkörperverletzung beim 7:1 gegen Frankfurt am 24.11.; Berlin außerdem ohne Bergmann und Khodorenko, Stocker und Kretzschmar fehlten ohne Grund, Saffran per Förderlizenz in Ravensburg.",
    "schwer": true,
    "bis": "2027-02-28"
-  },
-  {
-   "text": "Spencer Kersten und Danjo Leonhardt (Straubing) fallen mehrere Wochen aus. Beide Oberkörper; Madden, Jentzsch, Rees und Seidl spielten am 29.11., Varejcka (27./29.11.) und Kukuk (29.11.) fehlten ohne Grund.",
-   "schwer": false,
-   "bis": "2026-12-13"
   },
   {
    "text": "Tyler Morley (Wolfsburg) fällt vorerst aus. Nach einem Check in München am 25.11., fehlte 27. und 29.11.; Dauer nicht bekannt.",
@@ -426,9 +438,83 @@
    "text": "Brandon Biro (Frankfurt) fällt auf unbestimmte Zeit aus. Oberkörperverletzung am 20.11. erneut aufgebrochen; Noah Dunham spielte am 29.11. wieder.",
    "schwer": false,
    "bis": "2026-12-13"
+  },
+  {
+   "text": "Reed Lebster (Schwenningen) fehlt auch am Wochenende. Laut Wild-Wings-Vorschau 03.12. ist die Rückkehr für Dienstag, 08.12., in Ingolstadt geplant.",
+   "schwer": false,
+   "bis": "2026-12-07"
+  },
+  {
+   "text": "Dominik Bittner (Schwenningen) ist fraglich. Entscheidung fällt täglich, Sonntag gegen Nürnberg laut Trainer Walker wahrscheinlicher als Freitag; Peters und Bassen waren am 29.11. nur überzählig.",
+   "schwer": false
+  },
+  {
+   "text": "Straubing weiter ohne Kersten, Leonhardt und Torhüter Bugl. Kersten laut Vorschau 03.12. weiter angeschlagen ohne Zeitangabe; Varejcka wieder fit; beim 1:4 gegen Augsburg am 03.12. fehlten zudem Kukuk, McKenzie und Pantkowski ohne Grund.",
+   "schwer": false,
+   "bis": "2026-12-13"
+  },
+  {
+   "text": "Torhüter Jonas Neffin (Aufstellung, p_start 0.6) ist unsicher, wirkt aber wie die Nr. 1. Er startete 29.11. und 02.12. (CHL), am Wochenende spielt Berlin Freitag und Sonntag, Rotation mit LaFontaine möglich. Alternative gleichen Preises: Jakub Skarek (Straubing, 3 Pucks, startete 29.11. und 03.12.).",
+   "schwer": false
+  },
+  {
+   "text": "Augsburg rotiert im Tor. Jones startete am 29.11., Ancicka am 03.12. (1:4-Sieg in Straubing); Krauß und Malone fehlten weiter.",
+   "schwer": false
+  },
+  {
+   "text": "Mehrere Spieler ab 09.12. bei der U20-WM-Vorbereitung. Betroffen u. a. Krestan, Stocker, Griva (Berlin), Timo und Fabio Kose (Frankfurt), Händel, Späth (Köln), Willhöft (Wolfsburg), Zwickl (Augsburg) und Neuzugang Jonas Schwarz (Mannheim); Spieltag 23 ist nicht betroffen.",
+   "schwer": false
   }
  ],
  "quellen": [
+  {
+   "titel": "Straubing: 1:4 gegen Augsburg (03.12.)",
+   "url": "https://www.straubing-tigers.de/straubing-tigers-unterliegen-den-augsburger-panthern-im-heimspiel-mit-14/"
+  },
+  {
+   "titel": "Straubing: Heimderby gegen Augsburg und Auswärtsspiel in Iserlohn (03.12.)",
+   "url": "https://www.straubing-tigers.de/heimderby-gegen-augsburg-und-auswaertsspiel-in-iserlohn/"
+  },
+  {
+   "titel": "Eisbären: Drei Eisbären bei der U20 (03.12.)",
+   "url": "https://www.eisbaeren.de/news/detail/drei-eisbaeren-bei-der-u20-1"
+  },
+  {
+   "titel": "Eisbären: Topspiel im Frankenland (03.12.)",
+   "url": "https://www.eisbaeren.de/news/detail/topspiel-im-frankenland"
+  },
+  {
+   "titel": "Adler Mannheim: Nahtlos anknüpfen (03.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/nahtlos-anknuepfen"
+  },
+  {
+   "titel": "Kölner Haie: Vorschau Frankfurt (03.12.)",
+   "url": "https://www.haie.de/news/zweites-auswaertsspiel-der-woche-haie-am-freitag-in-frankfurt-zu-gast/"
+  },
+  {
+   "titel": "Grizzlys Wolfsburg: Knifflige Aufgabe bei den Adlern",
+   "url": "https://grizzlys.de/news_2866.html"
+  },
+  {
+   "titel": "Grizzlys Wolfsburg: U20-Nominierung",
+   "url": "https://www.grizzlys.de/news_2867.html"
+  },
+  {
+   "titel": "Löwen Frankfurt: Vorschau Köln und Wolfsburg (03.12.)",
+   "url": "https://www.loewen-frankfurt.de/saison/aktuelles/details/vorschau-loewen-frankfurt-gegen-koeln-und-wolfsburg"
+  },
+  {
+   "titel": "Löwen Frankfurt: Verlängerung mit Adam Scheel",
+   "url": "https://www.loewen-frankfurt.de/saison/aktuelles/details/loewen-frankfurt-verlaengern-mit-adam-scheel"
+  },
+  {
+   "titel": "Wild Wings: Wechsel für Wechsel (03.12.)",
+   "url": "https://www.schwenninger-wildwings.de/aktuell/wechsel-fuer-wechsel/"
+  },
+  {
+   "titel": "Wild Wings: Vier Treffer und eine weiße Weste (29.11.)",
+   "url": "https://www.schwenninger-wildwings.de/spielbericht/vier-treffer-und-eine-weisse-weste/"
+  },
   {
    "titel": "Eisbären: 10-Tore-Spektakel im Welli (CHL 02.12.)",
    "url": "https://www.eisbaeren.de/news/detail/10-tore-spektakel-im-welli"

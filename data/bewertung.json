@@ -15,7 +15,7 @@
      "schnitt": 5.83,
      "summe": 81.6,
      "median_stufe": 22.0,
-     "abstand": 3.38,
+     "abstand": 3.33,
      "fair": 4,
      "sicherheit": "deutlich"
     },
@@ -29,7 +29,7 @@
      "schnitt": 3.0,
      "summe": 51.0,
      "median_stufe": 22.0,
-     "abstand": 1.64,
+     "abstand": 1.62,
      "fair": 4,
      "sicherheit": "deutlich"
     },
@@ -39,11 +39,11 @@
      "team_id": "13",
      "preis": 2,
      "dt_pass": true,
-     "spiele": 14,
-     "schnitt": 2.16,
-     "summe": 30.2,
+     "spiele": 15,
+     "schnitt": 2.52,
+     "summe": 37.8,
      "median_stufe": 13.4,
-     "abstand": 0.95,
+     "abstand": 1.36,
      "fair": 3,
      "sicherheit": "knapp"
     }
@@ -59,7 +59,7 @@
      "schnitt": -1.48,
      "summe": -17.8,
      "median_stufe": 32.2,
-     "abstand": 2.83,
+     "abstand": 2.8,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -73,7 +73,7 @@
      "schnitt": -1.83,
      "summe": -14.6,
      "median_stufe": 22.0,
-     "abstand": 2.07,
+     "abstand": 2.05,
      "fair": 2,
      "sicherheit": "deutlich"
     },
@@ -87,7 +87,7 @@
      "schnitt": -0.14,
      "summe": -2.0,
      "median_stufe": 13.4,
-     "abstand": 0.87,
+     "abstand": 0.86,
      "fair": 1,
      "sicherheit": "knapp"
     }
@@ -106,7 +106,7 @@
      "schnitt": 2.92,
      "summe": 61.3,
      "median_stufe": 24.6,
-     "abstand": 2.31,
+     "abstand": 2.3,
      "fair": 5,
      "sicherheit": "deutlich"
     },
@@ -120,7 +120,21 @@
      "schnitt": 2.33,
      "summe": 48.9,
      "median_stufe": 24.6,
-     "abstand": 1.53,
+     "abstand": 1.52,
+     "fair": 5,
+     "sicherheit": "deutlich"
+    },
+    {
+     "id": "3870",
+     "name": "Kyle Wood",
+     "team_id": "13",
+     "preis": 4,
+     "dt_pass": false,
+     "spiele": 22,
+     "schnitt": 2.07,
+     "summe": 45.5,
+     "median_stufe": 24.6,
+     "abstand": 1.31,
      "fair": 5,
      "sicherheit": "deutlich"
     },
@@ -130,11 +144,11 @@
      "team_id": "13",
      "preis": 2,
      "dt_pass": false,
-     "spiele": 21,
-     "schnitt": 1.45,
-     "summe": 30.4,
+     "spiele": 22,
+     "schnitt": 1.43,
+     "summe": 31.5,
      "median_stufe": 11.2,
-     "abstand": 1.21,
+     "abstand": 1.27,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -148,22 +162,8 @@
      "schnitt": 0.87,
      "summe": 18.2,
      "median_stufe": 0.0,
-     "abstand": 1.15,
-     "fair": 2,
-     "sicherheit": "deutlich"
-    },
-    {
-     "id": "3870",
-     "name": "Kyle Wood",
-     "team_id": "13",
-     "preis": 4,
-     "dt_pass": false,
-     "spiele": 21,
-     "schnitt": 2.03,
-     "summe": 42.7,
-     "median_stufe": 24.6,
      "abstand": 1.14,
-     "fair": 5,
+     "fair": 2,
      "sicherheit": "knapp"
     },
     {
@@ -192,7 +192,7 @@
      "schnitt": 0.18,
      "summe": 0.9,
      "median_stufe": 22.5,
-     "abstand": 1.36,
+     "abstand": 1.35,
      "fair": 2,
      "sicherheit": "deutlich"
     },
@@ -220,7 +220,7 @@
      "schnitt": 0.54,
      "summe": 3.8,
      "median_stufe": 24.6,
-     "abstand": 1.31,
+     "abstand": 1.3,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -234,7 +234,7 @@
      "schnitt": 0.15,
      "summe": 2.2,
      "median_stufe": 22.5,
-     "abstand": 1.28,
+     "abstand": 1.27,
      "fair": 2,
      "sicherheit": "deutlich"
     },
@@ -247,8 +247,22 @@
      "spiele": 21,
      "schnitt": 0.86,
      "summe": 18.1,
-     "median_stufe": 37.5,
-     "abstand": 1.22,
+     "median_stufe": 38.0,
+     "abstand": 1.25,
+     "fair": 4,
+     "sicherheit": "deutlich"
+    },
+    {
+     "id": "1328",
+     "name": "Morgan Ellis",
+     "team_id": "1",
+     "preis": 5,
+     "dt_pass": false,
+     "spiele": 21,
+     "schnitt": 0.94,
+     "summe": 19.7,
+     "median_stufe": 38.0,
+     "abstand": 1.15,
      "fair": 4,
      "sicherheit": "deutlich"
     },
@@ -262,9 +276,9 @@
      "schnitt": 0.64,
      "summe": 6.4,
      "median_stufe": 24.6,
-     "abstand": 1.15,
+     "abstand": 1.14,
      "fair": 3,
-     "sicherheit": "deutlich"
+     "sicherheit": "knapp"
     },
     {
      "id": "3434",
@@ -276,22 +290,8 @@
      "schnitt": 0.34,
      "summe": 6.5,
      "median_stufe": 24.6,
-     "abstand": 1.14,
+     "abstand": 1.13,
      "fair": 3,
-     "sicherheit": "knapp"
-    },
-    {
-     "id": "1328",
-     "name": "Morgan Ellis",
-     "team_id": "1",
-     "preis": 5,
-     "dt_pass": false,
-     "spiele": 21,
-     "schnitt": 0.94,
-     "summe": 19.7,
-     "median_stufe": 37.5,
-     "abstand": 1.12,
-     "fair": 4,
      "sicherheit": "knapp"
     },
     {
@@ -300,11 +300,11 @@
      "team_id": "6",
      "preis": 3,
      "dt_pass": true,
-     "spiele": 20,
-     "schnitt": 0.33,
-     "summe": 6.5,
+     "spiele": 21,
+     "schnitt": 0.27,
+     "summe": 5.6,
      "median_stufe": 22.5,
-     "abstand": 1.01,
+     "abstand": 1.06,
      "fair": 2,
      "sicherheit": "knapp"
     }
@@ -323,7 +323,7 @@
      "schnitt": 2.0,
      "summe": 41.9,
      "median_stufe": 13.3,
-     "abstand": 2.02,
+     "abstand": 2.0,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -337,7 +337,7 @@
      "schnitt": 2.62,
      "summe": 55.0,
      "median_stufe": 27.6,
-     "abstand": 1.93,
+     "abstand": 1.92,
      "fair": 5,
      "sicherheit": "deutlich"
     },
@@ -351,7 +351,7 @@
      "schnitt": 2.41,
      "summe": 50.6,
      "median_stufe": 27.6,
-     "abstand": 1.62,
+     "abstand": 1.61,
      "fair": 5,
      "sicherheit": "deutlich"
     },
@@ -364,7 +364,7 @@
      "spiele": 21,
      "schnitt": 1.1,
      "summe": 23.2,
-     "median_stufe": 1.3,
+     "median_stufe": 1.2,
      "abstand": 1.55,
      "fair": 2,
      "sicherheit": "deutlich"
@@ -379,7 +379,7 @@
      "schnitt": 1.88,
      "summe": 39.5,
      "median_stufe": 17.8,
-     "abstand": 1.53,
+     "abstand": 1.52,
      "fair": 4,
      "sicherheit": "deutlich"
     },
@@ -393,7 +393,7 @@
      "schnitt": 1.86,
      "summe": 39.1,
      "median_stufe": 17.8,
-     "abstand": 1.51,
+     "abstand": 1.49,
      "fair": 4,
      "sicherheit": "deutlich"
     },
@@ -406,7 +406,7 @@
      "spiele": 21,
      "schnitt": 0.96,
      "summe": 20.1,
-     "median_stufe": 1.3,
+     "median_stufe": 1.2,
      "abstand": 1.33,
      "fair": 2,
      "sicherheit": "deutlich"
@@ -420,7 +420,7 @@
      "spiele": 21,
      "schnitt": 0.92,
      "summe": 19.3,
-     "median_stufe": 1.3,
+     "median_stufe": 1.2,
      "abstand": 1.27,
      "fair": 2,
      "sicherheit": "deutlich"
@@ -435,7 +435,7 @@
      "schnitt": 1.48,
      "summe": 31.0,
      "median_stufe": 13.3,
-     "abstand": 1.25,
+     "abstand": 1.24,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -448,10 +448,24 @@
      "spiele": 7,
      "schnitt": 2.61,
      "summe": 18.3,
-     "median_stufe": 1.3,
+     "median_stufe": 1.2,
      "abstand": 1.2,
      "fair": 2,
      "sicherheit": "deutlich"
+    },
+    {
+     "id": "4324",
+     "name": "Luke Toporowski",
+     "team_id": "13",
+     "preis": 2,
+     "dt_pass": false,
+     "spiele": 17,
+     "schnitt": 1.78,
+     "summe": 30.2,
+     "median_stufe": 13.3,
+     "abstand": 1.18,
+     "fair": 3,
+     "sicherheit": "knapp"
     },
     {
      "id": "3600",
@@ -462,7 +476,7 @@
      "spiele": 21,
      "schnitt": 0.84,
      "summe": 17.6,
-     "median_stufe": 1.3,
+     "median_stufe": 1.2,
      "abstand": 1.15,
      "fair": 2,
      "sicherheit": "knapp"
@@ -476,7 +490,7 @@
      "spiele": 16,
      "schnitt": 1.03,
      "summe": 16.4,
-     "median_stufe": 1.3,
+     "median_stufe": 1.2,
      "abstand": 1.07,
      "fair": 2,
      "sicherheit": "knapp"
@@ -491,22 +505,8 @@
      "schnitt": 1.54,
      "summe": 32.4,
      "median_stufe": 17.8,
-     "abstand": 1.03,
-     "fair": 4,
-     "sicherheit": "knapp"
-    },
-    {
-     "id": "1796",
-     "name": "Markus Vikingstad",
-     "team_id": "3",
-     "preis": 4,
-     "dt_pass": true,
-     "spiele": 21,
-     "schnitt": 2.0,
-     "summe": 42.1,
-     "median_stufe": 27.6,
      "abstand": 1.02,
-     "fair": 5,
+     "fair": 4,
      "sicherheit": "knapp"
     },
     {
@@ -518,7 +518,7 @@
      "spiele": 9,
      "schnitt": 1.74,
      "summe": 15.7,
-     "median_stufe": 1.3,
+     "median_stufe": 1.2,
      "abstand": 1.02,
      "fair": 2,
      "sicherheit": "knapp"
@@ -535,7 +535,7 @@
      "schnitt": -0.03,
      "summe": -0.6,
      "median_stufe": 27.6,
-     "abstand": 2.0,
+     "abstand": 1.98,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -549,7 +549,7 @@
      "schnitt": 0.01,
      "summe": 0.3,
      "median_stufe": 27.6,
-     "abstand": 1.93,
+     "abstand": 1.92,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -563,7 +563,7 @@
      "schnitt": 3.3,
      "summe": 3.3,
      "median_stufe": 27.6,
-     "abstand": 1.72,
+     "abstand": 1.71,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -577,7 +577,7 @@
      "schnitt": 0.27,
      "summe": 3.5,
      "median_stufe": 27.6,
-     "abstand": 1.71,
+     "abstand": 1.69,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -591,7 +591,7 @@
      "schnitt": 0.3,
      "summe": 6.3,
      "median_stufe": 27.6,
-     "abstand": 1.51,
+     "abstand": 1.5,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -605,7 +605,7 @@
      "schnitt": -0.34,
      "summe": -5.7,
      "median_stufe": 13.3,
-     "abstand": 1.35,
+     "abstand": 1.34,
      "fair": 1,
      "sicherheit": "deutlich"
     },
@@ -619,7 +619,7 @@
      "schnitt": 0.1,
      "summe": 0.2,
      "median_stufe": 17.8,
-     "abstand": 1.24,
+     "abstand": 1.23,
      "fair": 2,
      "sicherheit": "deutlich"
     },
@@ -633,7 +633,7 @@
      "schnitt": 0.57,
      "summe": 11.5,
      "median_stufe": 27.6,
-     "abstand": 1.14,
+     "abstand": 1.13,
      "fair": 3,
      "sicherheit": "knapp"
     },
@@ -647,7 +647,7 @@
      "schnitt": 0.5,
      "summe": 2.5,
      "median_stufe": 17.8,
-     "abstand": 1.08,
+     "abstand": 1.07,
      "fair": 2,
      "sicherheit": "knapp"
     },
@@ -661,7 +661,7 @@
      "schnitt": 0.15,
      "summe": 3.0,
      "median_stufe": 17.8,
-     "abstand": 1.05,
+     "abstand": 1.04,
      "fair": 2,
      "sicherheit": "knapp"
     }
