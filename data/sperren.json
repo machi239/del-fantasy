@@ -1,6 +1,20 @@
 {
- "stand": "2026-12-05 17:18",
+ "stand": "2026-12-05 19:14",
  "sperren": [
+  {
+   "spieler_id": "2387",
+   "name": "Evan Barratt",
+   "team_id": "14",
+   "spiele": 3,
+   "gemeldet": "2026-12-05",
+   "gesperrte_spiele": [
+    "2026-12-06",
+    "2026-12-08",
+    "2026-12-10"
+   ],
+   "titel": "Drei Spiele Sperre für Nürnbergs Evan Barratt",
+   "url": "https://www.penny-del.org/fair-play/strafbank/detail/drei-spiele-sperre-fuer-nuernbergs-evan-barratt"
+  },
   {
    "spieler_id": "4317",
    "name": "Hudson Elynuik",
@@ -61,20 +75,6 @@
    ],
    "titel": "Geldstrafe und Sperre für Spieler des ERC Ingolstadts",
    "url": "https://www.penny-del.org/fair-play/strafbank/detail/geldstrafe-und-sperre-fuer-spieler-des-erc-ingolstadts"
-  },
-  {
-   "spieler_id": "3407",
-   "name": "Matthew Abt",
-   "team_id": "9",
-   "spiele": 3,
-   "gemeldet": "2026-09-21",
-   "gesperrte_spiele": [
-    "2026-09-25",
-    "2026-09-27",
-    "2026-10-02"
-   ],
-   "titel": "Drei Spiele Sperre für Bremerhavens Matthew Abt",
-   "url": "https://www.penny-del.org/fair-play/strafbank/detail/drei-spiele-sperre-fuer-bremerhavens-matthew-abt"
   }
  ]
 }

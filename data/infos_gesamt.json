@@ -295,7 +295,7 @@
   "1658": 0.5,
   "2028": 0.5,
   "3597": 0.5,
-  "2387": 0.5
+  "2387": 0
  },
  "goalie_start": {
   "1069": 0.7,
@@ -520,6 +520,10 @@
   {
    "text": "Mehrere Spieler ab 09.12. bei der U20-WM-Vorbereitung. Betroffen u. a. Krestan, Stocker, Griva (Berlin), Timo und Fabio Kose (Frankfurt), Händel, Späth (Köln), Willhöft (Wolfsburg), Zwickl (Augsburg) und Neuzugang Jonas Schwarz (Mannheim); Spieltag 23 ist nicht betroffen.",
    "schwer": false
+  },
+  {
+   "text": "Evan Barratt gesperrt. 3 Spiel(e) laut DEL-Strafbank (gemeldet 2026-12-05), letztes gesperrtes Spiel am 2026-12-10.",
+   "schwer": true
   }
  ],
  "quellen": [
@@ -1758,6 +1762,10 @@
   {
    "titel": "ran-Ticker Straubing – Augsburg 03.12.2026",
    "url": "https://ran.joyn.de/sports/ticker/ma12189793-straubing-tigers-augsburger-panther"
+  },
+  {
+   "titel": "DEL-Strafbank: Drei Spiele Sperre für Nürnbergs Evan Barratt",
+   "url": "https://www.penny-del.org/fair-play/strafbank/detail/drei-spiele-sperre-fuer-nuernbergs-evan-barratt"
   }
  ],
  "odds": {},

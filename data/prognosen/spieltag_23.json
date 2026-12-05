@@ -1,9 +1,9 @@
 {
  "spieltag": 23,
  "deadline": "Sun 06.12.2026 14:00",
- "erstellt": "05.12.2026 18:18",
+ "erstellt": "05.12.2026 20:14",
  "pucks": 60,
- "xp_gesamt": 33.0,
+ "xp_gesamt": 33.1,
  "aufstellung": [
   {
    "spieler_id": 1069,
@@ -25,7 +25,7 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": false,
-   "xp": 2.02,
+   "xp": 2.07,
    "gegner": "Iserlohn Roosters",
    "p_start": 0.95
   },
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 3.03,
+   "xp": 3.06,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.35,
+   "xp": 2.34,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.0,
+   "xp": 1.99,
    "gegner": "EHC Red Bull München",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.01,
+   "xp": 2.02,
    "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
@@ -145,7 +145,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.86,
+   "xp": 1.87,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -157,7 +157,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.51,
+   "xp": 1.5,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -181,7 +181,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.03,
+   "xp": 1.04,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -217,7 +217,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.79,
+   "xp": 0.8,
    "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
