@@ -151,12 +151,12 @@ spieltag,datum,uhrzeit,heim,gast,heim_id,gast_id,tore_heim,tore_gast,entscheidun
 21,2026-11-29,16:30,Nürnberg Ice Tigers,Löwen Frankfurt,14,44,1,2,REG,beendet,4534,/statistik/spieldetails/29112026_nuernberg-ice-tigers_gg_loewen-frankfurt_4534,ja
 21,2026-11-29,19:00,Schwenninger Wild Wings,Grizzlys Wolfsburg,15,8,4,0,REG,beendet,4537,/statistik/spieldetails/29112026_schwenninger-wild-wings_gg_grizzlys-wolfsburg_4537,ja
 22,2026-12-03,19:30,Straubing Tigers,Augsburger Panther,6,13,1,4,REG,beendet,4539,/statistik/spieldetails/03122026_straubing-tigers_gg_augsburger-panther_4539,ja
-22,2026-12-04,19:30,Adler Mannheim,Grizzlys Wolfsburg,2,8,3,2,REG,beendet,4542,/statistik/spieldetails/04122026_adler-mannheim_gg_grizzlys-wolfsburg_4542,
-22,2026-12-04,19:30,EHC Red Bull München,Schwenninger Wild Wings,12,15,2,0,REG,beendet,4545,/statistik/spieldetails/04122026_ehc-red-bull-muenchen_gg_schwenninger-wild-wings_4545,
-22,2026-12-04,19:30,ERC Ingolstadt,Iserlohn Roosters,1,7,2,2,REG,beendet,4544,/statistik/spieldetails/04122026_erc-ingolstadt_gg_iserlohn-roosters_4544,
-22,2026-12-04,19:30,Löwen Frankfurt,Kölner Haie,44,11,0,1,REG,beendet,4541,/statistik/spieldetails/04122026_loewen-frankfurt_gg_koelner-haie_4541,
-22,2026-12-04,19:30,Nürnberg Ice Tigers,Eisbären Berlin,14,3,2,1,REG,beendet,4540,/statistik/spieldetails/04122026_nuernberg-ice-tigers_gg_eisbaeren-berlin_4540,
-22,2026-12-04,19:30,Pinguins Bremerhaven,Krefeld Pinguine,9,5,1,1,REG,beendet,4543,/statistik/spieldetails/04122026_pinguins-bremerhaven_gg_krefeld-pinguine_4543,
+22,2026-12-04,19:30,Adler Mannheim,Grizzlys Wolfsburg,2,8,3,2,REG,beendet,4542,/statistik/spieldetails/04122026_adler-mannheim_gg_grizzlys-wolfsburg_4542,ja
+22,2026-12-04,19:30,EHC Red Bull München,Schwenninger Wild Wings,12,15,3,2,REG,beendet,4545,/statistik/spieldetails/04122026_ehc-red-bull-muenchen_gg_schwenninger-wild-wings_4545,ja
+22,2026-12-04,19:30,ERC Ingolstadt,Iserlohn Roosters,1,7,2,3,SO,beendet,4544,/statistik/spieldetails/04122026_erc-ingolstadt_gg_iserlohn-roosters_4544,ja
+22,2026-12-04,19:30,Löwen Frankfurt,Kölner Haie,44,11,1,4,REG,beendet,4541,/statistik/spieldetails/04122026_loewen-frankfurt_gg_koelner-haie_4541,ja
+22,2026-12-04,19:30,Nürnberg Ice Tigers,Eisbären Berlin,14,3,3,2,REG,beendet,4540,/statistik/spieldetails/04122026_nuernberg-ice-tigers_gg_eisbaeren-berlin_4540,ja
+22,2026-12-04,19:30,Pinguins Bremerhaven,Krefeld Pinguine,9,5,4,3,OT,beendet,4543,/statistik/spieldetails/04122026_pinguins-bremerhaven_gg_krefeld-pinguine_4543,ja
 23,2026-12-06,14:00,Augsburger Panther,ERC Ingolstadt,13,1,,,,offen,,,
 23,2026-12-06,14:00,Schwenninger Wild Wings,Nürnberg Ice Tigers,15,14,,,,offen,,,
 23,2026-12-06,16:30,EHC Red Bull München,Pinguins Bremerhaven,12,9,,,,offen,,,
