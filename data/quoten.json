@@ -1,5 +1,5 @@
 {
- "stand": "05.12.2026 00:16",
+ "stand": "05.12.2026 20:14",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -12,77 +12,83 @@
    "beginn": "06.12.2026 14:00",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.372,
-   "p_draw60": 0.221,
-   "p_away60": 0.407,
-   "p_home_inkl_ot": 0.484,
-   "total": 6.18
+   "p_home60": 0.379,
+   "p_draw60": 0.217,
+   "p_away60": 0.404,
+   "p_home_inkl_ot": 0.49,
+   "total": 6.2
   },
   "15-14": {
    "spiel": "Schwenninger Wild Wings - Nürnberg Ice Tigers",
    "beginn": "06.12.2026 14:00",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.343,
-   "p_draw60": 0.235,
-   "p_away60": 0.422,
-   "p_home_inkl_ot": 0.457,
-   "total": 5.47
+   "p_home60": 0.349,
+   "p_draw60": 0.231,
+   "p_away60": 0.42,
+   "p_home_inkl_ot": 0.461,
+   "total": 5.44
   },
   "8-44": {
    "spiel": "Grizzlys Wolfsburg - Löwen Frankfurt",
    "beginn": "06.12.2026 16:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.505,
-   "p_draw60": 0.23,
-   "p_away60": 0.265,
-   "p_home_inkl_ot": 0.633,
-   "total": 5.47
+   "p_home60": 0.528,
+   "p_draw60": 0.219,
+   "p_away60": 0.253,
+   "p_home_inkl_ot": 0.651,
+   "total": 5.52
   },
   "3-11": {
    "spiel": "Eisbären Berlin - Kölner Haie",
    "beginn": "06.12.2026 16:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.494,
-   "p_draw60": 0.227,
-   "p_away60": 0.28,
-   "p_home_inkl_ot": 0.619,
-   "total": 5.99
+   "p_home60": 0.496,
+   "p_draw60": 0.221,
+   "p_away60": 0.284,
+   "p_home_inkl_ot": 0.614,
+   "total": 6.0
   },
   "5-2": {
    "spiel": "Krefeld Pinguine - Adler Mannheim",
    "beginn": "06.12.2026 16:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.254,
-   "p_draw60": 0.225,
-   "p_away60": 0.521,
-   "p_home_inkl_ot": 0.357,
-   "total": 5.9
+   "p_home60": 0.235,
+   "p_draw60": 0.209,
+   "p_away60": 0.556,
+   "p_home_inkl_ot": 0.329,
+   "total": 5.81
   },
   "12-9": {
    "spiel": "EHC Red Bull München - Pinguins Bremerhaven",
    "beginn": "06.12.2026 16:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.527,
-   "p_draw60": 0.224,
-   "p_away60": 0.249,
-   "p_home_inkl_ot": 0.652,
+   "p_home60": 0.541,
+   "p_draw60": 0.212,
+   "p_away60": 0.248,
+   "p_home_inkl_ot": 0.656,
    "total": 5.9
   },
   "7-6": {
@@ -90,13 +96,14 @@
    "beginn": "06.12.2026 19:00",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.297,
+   "p_home60": 0.296,
    "p_draw60": 0.227,
-   "p_away60": 0.476,
-   "p_home_inkl_ot": 0.406,
-   "total": 5.91
+   "p_away60": 0.477,
+   "p_home_inkl_ot": 0.403,
+   "total": 5.84
   }
  }
 }
