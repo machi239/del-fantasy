@@ -1,5 +1,5 @@
 {
- "stand": "05.12.2026 20:14",
+ "stand": "05.12.2026 23:42",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -43,11 +43,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.528,
-   "p_draw60": 0.219,
-   "p_away60": 0.253,
-   "p_home_inkl_ot": 0.651,
-   "total": 5.52
+   "p_home60": 0.516,
+   "p_draw60": 0.217,
+   "p_away60": 0.266,
+   "p_home_inkl_ot": 0.637,
+   "total": 5.51
   },
   "3-11": {
    "spiel": "Eisbären Berlin - Kölner Haie",
