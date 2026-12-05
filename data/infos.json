@@ -19,7 +19,7 @@
   "1983": 0,
   "130": 1,
   "2133": 1,
-  "1075": 0.5,
+  "1075": 1,
   "1404": 1,
   "1823": 1,
   "1360": 1,
@@ -33,13 +33,13 @@
   "2191": 0,
   "4323": 0,
   "1764": 1,
-  "3167": 0.5,
+  "3167": 1,
   "2835": 1,
   "92": 1,
   "3412": 1,
   "4344": 0,
   "4317": 1,
-  "1659": 0.5,
+  "1659": 1,
   "2510": 0,
   "1397": 1,
   "1982": 0,
@@ -48,7 +48,7 @@
   "3411": 1,
   "1168": 1,
   "1313": 0,
-  "1491": 0.5,
+  "1491": 1,
   "1587": 1,
   "3128": 0.5,
   "2198": 1,
@@ -56,8 +56,8 @@
   "2019": 1,
   "442": 1,
   "4341": 0,
-  "1903": 0.5,
-  "4333": 1,
+  "1903": 1,
+  "4333": 0.5,
   "426": 1,
   "3530": 1,
   "1904": 0,
@@ -65,7 +65,7 @@
   "4319": 1,
   "486": 0.5,
   "1430": 1,
-  "4897": 0.5,
+  "4897": 1,
   "4336": 0,
   "1887": 1,
   "3424": 1,
@@ -74,7 +74,7 @@
   "2631": 1,
   "2881": 1,
   "3576": 1,
-  "2489": 0.5,
+  "2489": 1,
   "4332": 1,
   "2420": 1,
   "3528": 0.5,
@@ -91,7 +91,7 @@
   "2194": 0,
   "4349": 1,
   "1435": 1,
-  "3323": 0.5,
+  "3323": 1,
   "478": 0.5,
   "4335": 0.5,
   "3585": 1,
@@ -101,13 +101,13 @@
   "1611": 1,
   "1525": 1,
   "2504": 1,
-  "1856": 0.5,
+  "1856": 1,
   "1987": 1,
   "1350": 1,
   "931": 1,
   "506": 0,
   "3410": 1,
-  "2209": 1,
+  "2209": 0.5,
   "2121": 1,
   "4318": 1,
   "1811": 1,
@@ -115,8 +115,8 @@
   "27": 1,
   "1850": 1,
   "507": 1,
-  "531": 0.5,
-  "2122": 0,
+  "531": 1,
+  "2122": 1,
   "1489": 0.5,
   "1564": 1,
   "3428": 0.5,
@@ -133,7 +133,7 @@
   "648": 1,
   "1684": 1,
   "597": 1,
-  "3560": 0.5,
+  "3560": 1,
   "3559": 0,
   "4160": 0.5,
   "4312": 1,
@@ -141,7 +141,7 @@
   "122": 0,
   "4154": 1,
   "3472": 1,
-  "4498": 0.5,
+  "4498": 1,
   "3581": 1,
   "102": 1,
   "4342": 1,
@@ -154,7 +154,7 @@
   "2468": 0,
   "3432": 1,
   "3433": 0.5,
-  "3567": 1,
+  "3567": 0.5,
   "1985": 1,
   "500": 1,
   "235": 1,
@@ -201,7 +201,7 @@
   "2817": 1,
   "2868": 1,
   "2202": 0.5,
-  "3565": 0.5,
+  "3565": 1,
   "3442": 1,
   "2935": 1,
   "3564": 0.5,
@@ -209,7 +209,7 @@
   "16": 0,
   "2801": 0.5,
   "554": 1,
-  "2798": 1,
+  "2798": 0.5,
   "1441": 1,
   "4157": 1,
   "3434": 1,
@@ -227,7 +227,7 @@
   "4311": 1,
   "487": 1,
   "3429": 1,
-  "2754": 0.5,
+  "2754": 1,
   "2125": 1,
   "1382": 0.5,
   "1343": 1,
@@ -263,7 +263,7 @@
   "3426": 1,
   "3446": 1,
   "4142": 1,
-  "4326": 0,
+  "4326": 1,
   "4327": 1,
   "4328": 1,
   "4329": 1,
@@ -281,49 +281,132 @@
   "1346": 0.5,
   "1339": 1,
   "3407": 1,
-  "1681": 0.5,
+  "1681": 0,
   "1836": 1,
   "3851": 0,
   "4260": 1,
-  "1705": 0.5,
-  "4337": 0.5,
+  "1705": 1,
+  "4337": 1,
   "2605": 1,
   "1762": 0,
   "1609": 1,
   "2491": 1,
   "1540": 1,
   "1658": 0.5,
-  "2028": 0.5
+  "2028": 0.5,
+  "3597": 0.5,
+  "2387": 0.5
  },
- "goalie_start": {},
+ "goalie_start": {
+  "1069": 0.7,
+  "4312": 0.3,
+  "599": 0.6,
+  "4347": 0.4,
+  "3593": 0.55,
+  "1211": 0.45,
+  "1985": 0.6,
+  "500": 0.4,
+  "4154": 0.9,
+  "4326": 0.1,
+  "1459": 0.9,
+  "2351": 0.1,
+  "83": 0.9,
+  "998": 0.1,
+  "4319": 0.95,
+  "1547": 0.85,
+  "4342": 0.85,
+  "102": 0.15,
+  "4338": 0.9,
+  "416": 0.7,
+  "157": 0.3,
+  "516": 0.75,
+  "4157": 0.25,
+  "1594": 0.6,
+  "3424": 0.4
+ },
  "notizen": {
-  "1540": "laut Straubing-Vorschau 03.12. wieder fit",
-  "2028": "fehlte 03.12. gegen Augsburg, Grund unbekannt",
+  "2028": "fehlte 03.12., Grund unbekannt",
   "3958": "fehlte 29.11. und 03.12., Grund unbekannt",
-  "486": "fehlte 03.12., Grund unbekannt",
-  "1799": "spielte 01.12. in der CHL, wieder dabei",
-  "2504": "laut Adler-Vorschau 03.12. einsatzbereit",
-  "3428": "fehlte zuletzt; laut Adler-Bericht 01.12. spielte Fohrler für Davos, Kaderzugehörigkeit prüfen",
+  "486": "dritter Torhüter, am 03.12. nicht im Kader",
+  "3428": "fehlte 04.12. (Tribüne), Grund unbekannt",
   "3565": "fehlte zuletzt, Grund unbekannt",
-  "4498": "fehlte zuletzt, Grund unbekannt",
+  "4498": "spielte 04.12. wieder",
   "1658": "fehlte zuletzt, Grund unbekannt",
-  "2202": "fehlte zuletzt, Grund unbekannt",
-  "3408": "fehlte zuletzt, Grund unbekannt",
-  "4897": "fehlte zuletzt mehrfach, Grund unbekannt",
-  "1346": "pausierte am 29.11.",
-  "4335": "überzählig (Extra) am 29.11.",
-  "1382": "überzählig (Extra) am 29.11.",
-  "478": "fraglich, Entscheidung täglich; Sonntag laut Trainer wahrscheinlicher als Freitag",
+  "2202": "fehlte 29.11. und 04.12., Grund unbekannt",
+  "3408": "am 04.12. im Spielbericht, aber 0:00 Eiszeit",
+  "4897": "spielte 04.12. wieder",
+  "1346": "fehlte 29.11. und 04.12., Grund unbekannt",
+  "4335": "überzählig (Extra) am 04.12.",
+  "1382": "überzählig (Extra) am 04.12.",
+  "478": "angeschlagen, Entscheidung täglich; Sonntag gegen Nürnberg möglich",
   "1447": "am 03.12. geschont/überzählig",
   "3592": "am 03.12. geschont/überzählig",
   "3595": "am 03.12. geschont/überzählig",
   "4153": "am 03.12. geschont/überzählig",
-  "1069": "aktuelle Nr. 1 in Berlin: startete 29.11. und 02.12. (CHL), LaFontaine Backup",
-  "4319": "startete 29.11. und 03.12.",
-  "4311": "U20-WM-Kader, ab 09.12. weg; Spieltag 23 nicht betroffen",
-  "3580": "U20-WM-Kader, ab 09.12. weg; Spieltag 23 nicht betroffen"
+  "1069": "LaFontaine startete 04.12. in Nürnberg; Neffin (29.11., 02.12.) laut Rotation Sonntag gegen Köln wahrscheinlich, nicht angekündigt",
+  "4319": "startete 29.11. und 03.12., Bugl und Pantkowski keine Konkurrenz",
+  "4311": "U20 ab 09.12.; Spieltag 23 nicht betroffen",
+  "3580": "U20 ab 09.12.; Spieltag 23 nicht betroffen",
+  "2209": "Kopfverletzung 04.12. in Nürnberg (ohne Helm auf den Hinterkopf, Krankenhaus); Eisbären-Vorbericht 05.12. spricht von schwerer Verletzung, Einsatz Sonntag sehr fraglich",
+  "4312": "startete 04.12., Sonntag eher Neffin",
+  "599": "Backup am 04.12. (Janett startete); laut Rotation Sonntag in Schwenningen dran, nicht angekündigt",
+  "4347": "startete 04.12. gegen Berlin",
+  "3593": "Ancicka startete 03.12.; nach Rotation wäre Jones Sonntag dran, nicht angekündigt",
+  "1985": "Franzreb startete 04.12., Hildebrand Sonntag in Krefeld denkbar, nicht angekündigt",
+  "500": "startete 04.12. gegen Wolfsburg",
+  "4154": "Nr. 1, startete 04.12.; Bolle (U20) Backup",
+  "4338": "Nr. 1, startete 04.12.",
+  "551": "spielt inzwischen Verteidiger, 20:27 min und 1 Tor am 04.12.",
+  "3433": "fehlte 04.12., Grund unbekannt; ab 09.12. U20",
+  "4325": "fehlte 04.12., Grund unbekannt; ab 09.12. U20",
+  "4333": "fehlte 04.12. (Tribüne), Grund unbekannt",
+  "2798": "fehlte 04.12. (Tribüne), Grund unbekannt",
+  "3567": "fehlte 04.12. (Tribüne), Grund unbekannt",
+  "3122": "am 04.12. im Spielbericht, aber 0:00 Eiszeit",
+  "3128": "fehlte 04.12., Grund unbekannt",
+  "3553": "fehlte 04.12., Grund unbekannt",
+  "3597": "fehlte 04.12., Grund unbekannt",
+  "1681": "Förderlizenz Hannover Scorpions",
+  "2801": "fehlte 04.12., Grund unbekannt",
+  "2387": "5+20 Min. (Code SLWW) am 04.12. nach Szene mit Ronning, mögliche Sperre",
+  "2122": "spielte 04.12. wieder (21 min, 1 Assist)",
+  "1659": "spielte 04.12. wieder nach Fußbruch"
  },
  "risiken": [
+  {
+   "text": "Ty Ronning (Berlin, Aufstellung) ist für Sonntag sehr fraglich. Er schlug am 04.12. in Nürnberg ohne Helm mit dem Hinterkopf aufs Eis, blutende Wunde, Krankenhaus; der Eisbären-Vorbericht vom 05.12. spricht von schwerer Verletzung, Diagnose offen. Ersatz gleichen oder geringeren Preises z. B. Markus Vikingstad (Berlin, 4 Pucks).",
+   "schwer": true
+  },
+  {
+   "text": "Torhüter Jonas Neffin (Aufstellung, p_start 0.6) ist nicht angekündigt, aber wahrscheinlich. LaFontaine startete am Freitag in Nürnberg, Neffin hatte 29.11. und 02.12. gespielt; Rotation spricht für Neffin. Alternative gleichen Preises: Jakub Skarek (Straubing, 3 Pucks, klarer Starter) oder Adam Scheel (Frankfurt, 3 Pucks, Nr. 1).",
+   "schwer": false
+  },
+  {
+   "text": "Evan Barratt (Nürnberg) droht eine Sperre. 5+20 Minuten für die Szene mit Ronning am 04.12.; eine Ligaentscheidung ist noch nicht bekannt.",
+   "schwer": false
+  },
+  {
+   "text": "Rotation im Tor bei mehreren Gegnern offen. Nürnberg (Janett startete Freitag, Treutle wäre dran), Mannheim (Franzreb Freitag, Hildebrand denkbar), Augsburg (Ancicka 03.12., Jones wäre dran); keine Ankündigungen bis Samstagmittag.",
+   "schwer": false
+  },
+  {
+   "text": "Bremerhaven weiter ohne Reinwald und Bettahar. Verlic, Boos und Washkurak spielten am 04.12., Friesen fehlte zum zweiten Mal ohne Grund.",
+   "schwer": false,
+   "bis": "2026-12-13"
+  },
+  {
+   "text": "Straubing weiter ohne Kersten, Leonhardt und Torhüter Bugl. Kukuk und McKenzie fehlten am 03.12. ohne Grund, Varejcka wieder fit.",
+   "schwer": false,
+   "bis": "2026-12-13"
+  },
+  {
+   "text": "Dominik Bittner (Schwenningen) ist fraglich. Angeschlagen, Entscheidung täglich; Lebster fehlt bis Dienstag, Peters und Bassen am 04.12. überzählig.",
+   "schwer": false
+  },
+  {
+   "text": "Mannheim ließ am 04.12. Poirier, Fohrler, Esposito und Greco auf der Tribüne. Kein Grund genannt; Shaw, Gilmour, Nieleck, Solow, Kälble und Heim spielten.",
+   "schwer": false
+  },
   {
    "text": "Ryan Murphy (München) fällt mehrere Wochen aus. Unterkörperverletzung, laut Vereinsmeldung vom 25.11. mindestens zehn DEL-Spiele.",
    "schwer": true,
@@ -335,14 +418,9 @@
    "bis": "2027-03-07"
   },
   {
-   "text": "Bremerhaven weiter ohne Reinwald und Bettahar. Lenny Boos seit 27.11. zurück, Verlic, Eminger und Kinder spielen; Washkurak fehlte zweimal ohne Grund, Friesen pausierte am 29.11.",
-   "schwer": false,
-   "bis": "2026-12-06"
-  },
-  {
-   "text": "Chris DeSousa (München) fällt weiter aus. Oberkörperverletzung, fehlte auch am 29.11.; Kahun ist zurück, Neuzugang Gage Quinney (26.11.) noch überzählig.",
+   "text": "Chris DeSousa (München) fällt weiter aus. Oberkörperverletzung, fehlte auch am 04.12.; Quinney und Warnecke spielten.",
    "schwer": true,
-   "bis": "2026-12-06"
+   "bis": "2026-12-13"
   },
   {
    "text": "Straubing ohne Torhüter Florian Bugl. Unterkörperverletzung, laut Verein Langzeitverletzter; Skarek ist Starter (24., 27., 29.11.).",
@@ -355,9 +433,9 @@
    "bis": "2026-12-31"
   },
   {
-   "text": "Fabio Wagner (München) fällt mehrere Wochen aus. Unterkörperverletzung beim Länderspiel am 08.11., fehlte auch am 29.11.",
+   "text": "Fabio Wagner (München) fällt weiter aus. Unterkörperverletzung vom 08.11., fehlte auch am 04.12.; Rückkehr laut petzpowerplay frühestens um den 12.12.",
    "schwer": true,
-   "bis": "2026-12-06"
+   "bis": "2026-12-12"
   },
   {
    "text": "Rausch, Roßmy und Krämmer (Bremerhaven) Saison-Aus. Schwere Knieverletzungen.",
@@ -425,14 +503,9 @@
    "bis": "2027-02-28"
   },
   {
-   "text": "Tyler Morley (Wolfsburg) fällt vorerst aus. Nach einem Check in München am 25.11., fehlte 27. und 29.11.; Dauer nicht bekannt.",
+   "text": "Jakob Ustorf (Nürnberg) fällt auf unbestimmte Zeit aus. Oberkörperverletzung, fehlte auch am 04.12.; Merkl und Nikolaus Heigl fehlten ebenfalls.",
    "schwer": false,
-   "bis": "2026-12-06"
-  },
-  {
-   "text": "Jakob Ustorf (Nürnberg) fällt auf unbestimmte Zeit aus. Oberkörperverletzung laut eishockeynews, seit 15.11. nicht im Kader.",
-   "schwer": false,
-   "bis": "2026-12-06"
+   "bis": "2026-12-13"
   },
   {
    "text": "Brandon Biro (Frankfurt) fällt auf unbestimmte Zeit aus. Oberkörperverletzung am 20.11. erneut aufgebrochen; Noah Dunham spielte am 29.11. wieder.",
@@ -445,28 +518,127 @@
    "bis": "2026-12-07"
   },
   {
-   "text": "Dominik Bittner (Schwenningen) ist fraglich. Entscheidung fällt täglich, Sonntag gegen Nürnberg laut Trainer Walker wahrscheinlicher als Freitag; Peters und Bassen waren am 29.11. nur überzählig.",
-   "schwer": false
-  },
-  {
-   "text": "Straubing weiter ohne Kersten, Leonhardt und Torhüter Bugl. Kersten laut Vorschau 03.12. weiter angeschlagen ohne Zeitangabe; Varejcka wieder fit; beim 1:4 gegen Augsburg am 03.12. fehlten zudem Kukuk, McKenzie und Pantkowski ohne Grund.",
-   "schwer": false,
-   "bis": "2026-12-13"
-  },
-  {
-   "text": "Torhüter Jonas Neffin (Aufstellung, p_start 0.6) ist unsicher, wirkt aber wie die Nr. 1. Er startete 29.11. und 02.12. (CHL), am Wochenende spielt Berlin Freitag und Sonntag, Rotation mit LaFontaine möglich. Alternative gleichen Preises: Jakub Skarek (Straubing, 3 Pucks, startete 29.11. und 03.12.).",
-   "schwer": false
-  },
-  {
-   "text": "Augsburg rotiert im Tor. Jones startete am 29.11., Ancicka am 03.12. (1:4-Sieg in Straubing); Krauß und Malone fehlten weiter.",
-   "schwer": false
-  },
-  {
    "text": "Mehrere Spieler ab 09.12. bei der U20-WM-Vorbereitung. Betroffen u. a. Krestan, Stocker, Griva (Berlin), Timo und Fabio Kose (Frankfurt), Händel, Späth (Köln), Willhöft (Wolfsburg), Zwickl (Augsburg) und Neuzugang Jonas Schwarz (Mannheim); Spieltag 23 ist nicht betroffen.",
    "schwer": false
   }
  ],
  "quellen": [
+  {
+   "titel": "Eisbären: Klassiker am Nikolaustag (05.12.)",
+   "url": "https://www.eisbaeren.de/news/detail/klassiker-am-nikolaustag"
+  },
+  {
+   "titel": "Eisbären: Eisbären verlieren 2:3 in Franken (04.12.)",
+   "url": "https://www.eisbaeren.de/news/detail/eisbaeren-verlieren-23-in-franken"
+  },
+  {
+   "titel": "Tagesspiegel/dpa: Torjäger verletzt – Eisbären verlieren in Nürnberg (04.12.)",
+   "url": "https://www.tagesspiegel.de/sport/dpa-deutsche-eishockey-liga-torjager-verletzt-eisbaren-berlin-verlieren-in-nurnberg-16372082.html"
+  },
+  {
+   "titel": "rbb: Eisbären bangen um Ronning (04.12.)",
+   "url": "https://www.sportschau.de/regional/rbb/rbb-eishockey-eisbaeren-verlieren-in-nuernberg-und-bangen-um-ronning-100.html"
+  },
+  {
+   "titel": "eishockey-online: Ronning-Verletzung überschattet Nürnbergs Sieg",
+   "url": "https://www.eishockey-online.news/del/2026/12/04/ronning-verletzung-ueberschattet-nuernbergs-sieg-ueber-berlin/"
+  },
+  {
+   "titel": "PENNY DEL Spieldetails Nürnberg – Berlin 04.12.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/04122026_nuernberg-ice-tigers_gg_eisbaeren-berlin_4540/boxscore"
+  },
+  {
+   "titel": "PENNY DEL Boxscore Frankfurt – Köln 04.12.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/04122026_loewen-frankfurt_gg_koelner-haie_4541/boxscore"
+  },
+  {
+   "titel": "PENNY DEL Boxscore München – Schwenningen 04.12.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/04122026_ehc-red-bull-muenchen_gg_schwenninger-wild-wings_4545/boxscore"
+  },
+  {
+   "titel": "PENNY DEL Boxscore Mannheim – Wolfsburg 04.12.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/04122026_adler-mannheim_gg_grizzlys-wolfsburg_4542/boxscore"
+  },
+  {
+   "titel": "PENNY DEL Boxscore Ingolstadt – Iserlohn 04.12.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/04122026_erc-ingolstadt_gg_iserlohn-roosters_4544/boxscore"
+  },
+  {
+   "titel": "PENNY DEL Boxscore Bremerhaven – Krefeld 04.12.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/04122026_pinguins-bremerhaven_gg_krefeld-pinguine_4543/boxscore"
+  },
+  {
+   "titel": "Kölner Haie: 4:1-Auswärtssieg in Frankfurt (04.12.)",
+   "url": "https://www.haie.de/news/22-41-auswaertssieg-in-frankfurt-macinnis-trifft-doppelt/"
+  },
+  {
+   "titel": "Kölner Haie: Händel und Späth zur U20",
+   "url": "https://www.haie.de/news/carlos-haendel-und-mateu-spaeth-starten-am-09-dezember-in-die-u20-wm-vorbereitung/"
+  },
+  {
+   "titel": "Löwen Frankfurt: Ohne Punkte gegen Köln (04.12.)",
+   "url": "https://www.loewen-frankfurt.de/saison/aktuelles/details/ohne-punkte-im-heimspiel-gegen-koeln"
+  },
+  {
+   "titel": "Löwen Frankfurt: Kose-Brüder zur U20",
+   "url": "https://www.loewen-frankfurt.de/saison/aktuelles/details/fabio-und-timo-kose-fuer-erste-massnahme-vor-u20-wm-nominiert"
+  },
+  {
+   "titel": "Red Bull München: Sieg gegen Schwenningen (04.12.)",
+   "url": "https://www.redbullmuenchen.de/de/news/del-22-spieltag-ehc-red-bull-muenchen-gewinnt-gegen-schwenninger-wild-wings"
+  },
+  {
+   "titel": "Red Bull München: Bolle, Warnecke, Becker zur U20",
+   "url": "https://www.redbullmuenchen.de/de/news/u20-nationalmannschaft-bolle-warnecke-und-becker-bei-erster-wm-phase-dabei"
+  },
+  {
+   "titel": "Wild Wings: Kleinigkeiten entscheiden in München (04.12.)",
+   "url": "https://www.schwenninger-wildwings.de/spielbericht/kleinigkeiten-entscheiden-in-muenchen/"
+  },
+  {
+   "titel": "Schwarzwälder Bote: Walker-Team verliert hauchdünn",
+   "url": "https://www.schwarzwaelder-bote.de/sport/schwenninger-wild-wings/schwenninger-wild-wings-in-muenchen-walker-team-verliert-hauchduenn-red-bull-steht-jetzt-ganz-oben-79802602.html"
+  },
+  {
+   "titel": "Adler Mannheim: Adler schlagen Wolfsburg (04.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/adler-schlagen-wolfsburg"
+  },
+  {
+   "titel": "RNZ: Adler mühen sich zu 3:2 gegen Wolfsburg",
+   "url": "https://www.rnz.de/sport/sportregional_artikel,-Adler-Mannheim-gegen-Wolfsburg-Die-Adler-muehten-sich-gegen-die-Grizzlys-zu-einem-32-Sieg-_arid,2502968.html"
+  },
+  {
+   "titel": "eishockey-online: Mannheim dreht Rückstand gegen Wolfsburg",
+   "url": "https://www.eishockey-online.news/del/2026/12/04/mannheim-dreht-fruehen-zwei-tore-rueckstand-gegen-wolfsburg/"
+  },
+  {
+   "titel": "Iserlohn Roosters: Napravnik-Gamewinner im Penaltyschießen (04.12.)",
+   "url": "https://iserlohn-roosters.de/2026/12/04/napravnik-gamewinner-im-penaltyschiessen-zweiter-auswaertssieg-in-folge/"
+  },
+  {
+   "titel": "ERC Ingolstadt: Ein Punkt beim Pietta-Rekord",
+   "url": "https://www.erc-ingolstadt.de/saison/ein-punkt-beim-pietta-rekord"
+  },
+  {
+   "titel": "AEV: Panther ziehen an Straubing vorbei (03.12.)",
+   "url": "https://www.aev-panther.de/artikel/panther-ziehen-an-straubing-vorbei/01a23d88-63e4-75be-8bba-24130fa2f76d"
+  },
+  {
+   "titel": "Fischtown Pinguins: Dramatisches Eishockey-Spektakel (04.12.)",
+   "url": "https://fischtown-pinguins.de/dramatisches-eishockey-spektakel-in-bremerhaven/"
+  },
+  {
+   "titel": "Krefeld Pinguine: Zwei Führungen reichen nicht (04.12.)",
+   "url": "https://krefeld-pinguine.de/news/zwei-fuehrungen-reichen-nicht-zum-sieg-pinguine-holen-punkt-in-bremerhaven/"
+  },
+  {
+   "titel": "eishockeynews: Nürnberg schlägt Berlin, München an der Spitze",
+   "url": "https://www.eishockeynews.de/artikel/nuernberg-schlaegt-berlin-muenchen-springt-an-die-spitze-pietta-holt-den-rekord-1277811"
+  },
+  {
+   "titel": "MagentaSport Pressemitteilung 22. Spieltag",
+   "url": "https://presseportal.de/pm/147981/6404246"
+  },
   {
    "titel": "Straubing: 1:4 gegen Augsburg (03.12.)",
    "url": "https://www.straubing-tigers.de/straubing-tigers-unterliegen-den-augsburger-panthern-im-heimspiel-mit-14/"

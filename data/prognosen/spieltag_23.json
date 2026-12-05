@@ -1,7 +1,7 @@
 {
  "spieltag": 23,
  "deadline": "Sun 06.12.2026 14:00",
- "erstellt": "05.12.2026 00:17",
+ "erstellt": "05.12.2026 15:52",
  "pucks": 60,
  "xp_gesamt": 33.4,
  "aufstellung": [
@@ -13,9 +13,9 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": true,
-   "xp": 2.1,
+   "xp": 2.44,
    "gegner": "Kölner Haie",
-   "p_start": 0.6
+   "p_start": 0.7
   },
   {
    "spieler_id": 4319,
@@ -25,9 +25,9 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": false,
-   "xp": 2.06,
+   "xp": 1.96,
    "gegner": "Iserlohn Roosters",
-   "p_start": 1.0
+   "p_start": 0.95
   },
   {
    "spieler_id": 2411,
@@ -78,6 +78,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 1425,
+   "name": "Eric Mik",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
+   "pos": "def",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 1.88,
+   "gegner": "Kölner Haie",
+   "p_start": null
+  },
+  {
    "spieler_id": 3412,
    "name": "Mitchell Reinke",
    "team": "Eisbären Berlin",
@@ -102,18 +114,6 @@
    "p_start": null
   },
   {
-   "spieler_id": 551,
-   "name": "Maximilian Kastner",
-   "team": "EHC Red Bull München",
-   "team_id": 12,
-   "pos": "def",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 1.05,
-   "gegner": "Pinguins Bremerhaven",
-   "p_start": null
-  },
-  {
    "spieler_id": 3410,
    "name": "Liam Kirk",
    "team": "Eisbären Berlin",
@@ -122,18 +122,6 @@
    "preis": 5,
    "dt_pass": false,
    "xp": 2.63,
-   "gegner": "Kölner Haie",
-   "p_start": null
-  },
-  {
-   "spieler_id": 2209,
-   "name": "Ty Ronning",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "for",
-   "preis": 5,
-   "dt_pass": false,
-   "xp": 2.55,
    "gegner": "Kölner Haie",
    "p_start": null
   },
@@ -147,6 +135,18 @@
    "dt_pass": true,
    "xp": 2.12,
    "gegner": "Pinguins Bremerhaven",
+   "p_start": null
+  },
+  {
+   "spieler_id": 1796,
+   "name": "Markus Vikingstad",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
+   "pos": "for",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 1.85,
+   "gegner": "Kölner Haie",
    "p_start": null
   },
   {
@@ -171,18 +171,6 @@
    "dt_pass": true,
    "xp": 1.2,
    "gegner": "Nürnberg Ice Tigers",
-   "p_start": null
-  },
-  {
-   "spieler_id": 2090,
-   "name": "Felix Maegaard Scheel",
-   "team": "Augsburger Panther",
-   "team_id": 13,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 1.04,
-   "gegner": "ERC Ingolstadt",
    "p_start": null
   },
   {
@@ -234,6 +222,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 1856,
+   "name": "Lennard Nieleck",
+   "team": "Adler Mannheim",
+   "team_id": 2,
+   "pos": "for",
+   "preis": 1,
+   "dt_pass": true,
+   "xp": 0.63,
+   "gegner": "Krefeld Pinguine",
+   "p_start": null
+  },
+  {
    "spieler_id": 1704,
    "name": "Roman Kechter",
    "team": "Pinguins Bremerhaven",
@@ -246,15 +246,15 @@
    "p_start": null
   },
   {
-   "spieler_id": 3600,
-   "name": "C.J. Suess",
-   "team": "Krefeld Pinguine",
-   "team_id": 5,
+   "spieler_id": 3323,
+   "name": "Vadim Schreiner",
+   "team": "Schwenninger Wild Wings",
+   "team_id": 15,
    "pos": "for",
    "preis": 1,
-   "dt_pass": false,
-   "xp": 0.59,
-   "gegner": "Adler Mannheim",
+   "dt_pass": true,
+   "xp": 0.61,
+   "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   }
  ]
