@@ -1,5 +1,5 @@
 {
- "spieltag": 23,
+ "spieltag": 24,
  "availability": {
   "2804": 1,
   "1753": 0,
@@ -107,7 +107,7 @@
   "931": 1,
   "506": 0,
   "3410": 1,
-  "2209": 0.5,
+  "2209": 0,
   "2121": 1,
   "4318": 1,
   "1811": 1,
@@ -295,100 +295,12 @@
   "1658": 0.5,
   "2028": 0.5,
   "3597": 0.5,
-  "2387": 0.5
+  "2387": 0.5,
+  "2113": 0.5
  },
- "goalie_start": {
-  "1069": 0.7,
-  "4312": 0.3,
-  "599": 0.6,
-  "4347": 0.4,
-  "3593": 0.55,
-  "1211": 0.45,
-  "1985": 0.6,
-  "500": 0.4,
-  "4154": 0.9,
-  "4326": 0.1,
-  "1459": 0.9,
-  "2351": 0.1,
-  "83": 0.9,
-  "998": 0.1,
-  "4319": 0.95,
-  "1547": 0.85,
-  "4342": 0.85,
-  "102": 0.15,
-  "4338": 0.9,
-  "416": 0.7,
-  "157": 0.3,
-  "516": 0.75,
-  "4157": 0.25,
-  "1594": 0.6,
-  "3424": 0.4
- },
- "notizen": {
-  "2028": "fehlte 03.12., Grund unbekannt",
-  "3958": "fehlte 29.11. und 03.12., Grund unbekannt",
-  "486": "dritter Torhüter, am 03.12. nicht im Kader",
-  "3428": "fehlte 04.12. (Tribüne), Grund unbekannt",
-  "3565": "fehlte zuletzt, Grund unbekannt",
-  "4498": "spielte 04.12. wieder",
-  "1658": "fehlte zuletzt, Grund unbekannt",
-  "2202": "fehlte 29.11. und 04.12., Grund unbekannt",
-  "3408": "am 04.12. im Spielbericht, aber 0:00 Eiszeit",
-  "4897": "spielte 04.12. wieder",
-  "1346": "fehlte 29.11. und 04.12., Grund unbekannt",
-  "4335": "überzählig (Extra) am 04.12.",
-  "1382": "überzählig (Extra) am 04.12.",
-  "478": "angeschlagen, Entscheidung täglich; Sonntag gegen Nürnberg möglich",
-  "1447": "am 03.12. geschont/überzählig",
-  "3592": "am 03.12. geschont/überzählig",
-  "3595": "am 03.12. geschont/überzählig",
-  "4153": "am 03.12. geschont/überzählig",
-  "1069": "LaFontaine startete 04.12. in Nürnberg; Neffin (29.11., 02.12.) laut Rotation Sonntag gegen Köln wahrscheinlich, nicht angekündigt",
-  "4319": "startete 29.11. und 03.12., Bugl und Pantkowski keine Konkurrenz",
-  "4311": "U20 ab 09.12.; Spieltag 23 nicht betroffen",
-  "3580": "U20 ab 09.12.; Spieltag 23 nicht betroffen",
-  "2209": "Kopfverletzung 04.12. in Nürnberg (ohne Helm auf den Hinterkopf, Krankenhaus); Eisbären-Vorbericht 05.12. spricht von schwerer Verletzung, Einsatz Sonntag sehr fraglich",
-  "4312": "startete 04.12., Sonntag eher Neffin",
-  "599": "Backup am 04.12. (Janett startete); laut Rotation Sonntag in Schwenningen dran, nicht angekündigt",
-  "4347": "startete 04.12. gegen Berlin",
-  "3593": "Ancicka startete 03.12.; nach Rotation wäre Jones Sonntag dran, nicht angekündigt",
-  "1985": "Franzreb startete 04.12., Hildebrand Sonntag in Krefeld denkbar, nicht angekündigt",
-  "500": "startete 04.12. gegen Wolfsburg",
-  "4154": "Nr. 1, startete 04.12.; Bolle (U20) Backup",
-  "4338": "Nr. 1, startete 04.12.",
-  "551": "spielt inzwischen Verteidiger, 20:27 min und 1 Tor am 04.12.",
-  "3433": "fehlte 04.12., Grund unbekannt; ab 09.12. U20",
-  "4325": "fehlte 04.12., Grund unbekannt; ab 09.12. U20",
-  "4333": "fehlte 04.12. (Tribüne), Grund unbekannt",
-  "2798": "fehlte 04.12. (Tribüne), Grund unbekannt",
-  "3567": "fehlte 04.12. (Tribüne), Grund unbekannt",
-  "3122": "am 04.12. im Spielbericht, aber 0:00 Eiszeit",
-  "3128": "fehlte 04.12., Grund unbekannt",
-  "3553": "fehlte 04.12., Grund unbekannt",
-  "3597": "fehlte 04.12., Grund unbekannt",
-  "1681": "Förderlizenz Hannover Scorpions",
-  "2801": "fehlte 04.12., Grund unbekannt",
-  "2387": "5+20 Min. (Code SLWW) am 04.12. nach Szene mit Ronning, mögliche Sperre",
-  "2122": "spielte 04.12. wieder (21 min, 1 Assist)",
-  "1659": "spielte 04.12. wieder nach Fußbruch"
- },
+ "goalie_start": {},
+ "notizen": {},
  "risiken": [
-  {
-   "text": "Ty Ronning (Berlin, Aufstellung) ist für Sonntag sehr fraglich. Er schlug am 04.12. in Nürnberg ohne Helm mit dem Hinterkopf aufs Eis, blutende Wunde, Krankenhaus; der Eisbären-Vorbericht vom 05.12. spricht von schwerer Verletzung, Diagnose offen. Ersatz gleichen oder geringeren Preises z. B. Markus Vikingstad (Berlin, 4 Pucks).",
-   "schwer": true
-  },
-  {
-   "text": "Torhüter Jonas Neffin (Aufstellung, p_start 0.6) ist nicht angekündigt, aber wahrscheinlich. LaFontaine startete am Freitag in Nürnberg, Neffin hatte 29.11. und 02.12. gespielt; Rotation spricht für Neffin. Alternative gleichen Preises: Jakub Skarek (Straubing, 3 Pucks, klarer Starter) oder Adam Scheel (Frankfurt, 3 Pucks, Nr. 1).",
-   "schwer": false
-  },
-  {
-   "text": "Evan Barratt (Nürnberg) droht eine Sperre. 5+20 Minuten für die Szene mit Ronning am 04.12.; eine Ligaentscheidung ist noch nicht bekannt.",
-   "schwer": false
-  },
-  {
-   "text": "Rotation im Tor bei mehreren Gegnern offen. Nürnberg (Janett startete Freitag, Treutle wäre dran), Mannheim (Franzreb Freitag, Hildebrand denkbar), Augsburg (Ancicka 03.12., Jones wäre dran); keine Ankündigungen bis Samstagmittag.",
-   "schwer": false
-  },
   {
    "text": "Bremerhaven weiter ohne Reinwald und Bettahar. Verlic, Boos und Washkurak spielten am 04.12., Friesen fehlte zum zweiten Mal ohne Grund.",
    "schwer": false,
@@ -398,14 +310,6 @@
    "text": "Straubing weiter ohne Kersten, Leonhardt und Torhüter Bugl. Kukuk und McKenzie fehlten am 03.12. ohne Grund, Varejcka wieder fit.",
    "schwer": false,
    "bis": "2026-12-13"
-  },
-  {
-   "text": "Dominik Bittner (Schwenningen) ist fraglich. Angeschlagen, Entscheidung täglich; Lebster fehlt bis Dienstag, Peters und Bassen am 04.12. überzählig.",
-   "schwer": false
-  },
-  {
-   "text": "Mannheim ließ am 04.12. Poirier, Fohrler, Esposito und Greco auf der Tribüne. Kein Grund genannt; Shaw, Gilmour, Nieleck, Solow, Kälble und Heim spielten.",
-   "schwer": false
   },
   {
    "text": "Ryan Murphy (München) fällt mehrere Wochen aus. Unterkörperverletzung, laut Vereinsmeldung vom 25.11. mindestens zehn DEL-Spiele.",
@@ -516,10 +420,6 @@
    "text": "Reed Lebster (Schwenningen) fehlt auch am Wochenende. Laut Wild-Wings-Vorschau 03.12. ist die Rückkehr für Dienstag, 08.12., in Ingolstadt geplant.",
    "schwer": false,
    "bis": "2026-12-07"
-  },
-  {
-   "text": "Mehrere Spieler ab 09.12. bei der U20-WM-Vorbereitung. Betroffen u. a. Krestan, Stocker, Griva (Berlin), Timo und Fabio Kose (Frankfurt), Händel, Späth (Köln), Willhöft (Wolfsburg), Zwickl (Augsburg) und Neuzugang Jonas Schwarz (Mannheim); Spieltag 23 ist nicht betroffen.",
-   "schwer": false
   }
  ],
  "quellen": [
@@ -1758,6 +1658,62 @@
   {
    "titel": "ran-Ticker Straubing – Augsburg 03.12.2026",
    "url": "https://ran.joyn.de/sports/ticker/ma12189793-straubing-tigers-augsburger-panther"
+  },
+  {
+   "titel": "eishockeynews: Erste Entwarnung bei Ronning",
+   "url": "https://www.eishockeynews.de/artikel/aus-krankenhaus-entlassen-erste-entwarnung-bei-del-star-ronning-1278009"
+  },
+  {
+   "titel": "eishockeynews: Vorschau 23. Spieltag",
+   "url": "https://www.eishockeynews.de/artikel/muenchen-fuehlt-sich-super-lobeshymnen-fuer-pietta-und-in-wolfsburg-wird-es-brisant-1278078"
+  },
+  {
+   "titel": "hockeyweb: Ronning aus dem Krankenhaus entlassen",
+   "url": "https://www.hockeyweb.de/del/topst%C3%BCrmer-ty-ronning-aus-dem-krankenhaus-entlassen-115866"
+  },
+  {
+   "titel": "Kölner Haie",
+   "url": "https://www.haie.de"
+  },
+  {
+   "titel": "Krefeld Pinguine",
+   "url": "https://www.krefeld-pinguine.de"
+  },
+  {
+   "titel": "Fischtown Pinguins",
+   "url": "https://www.fischtown-pinguins.de"
+  },
+  {
+   "titel": "Löwen Frankfurt",
+   "url": "https://www.loewen-frankfurt.de"
+  },
+  {
+   "titel": "Straubing Tigers",
+   "url": "https://www.straubing-tigers.de"
+  },
+  {
+   "titel": "PENNY DEL Boxscore Augsburger Panther – ERC Ingolstadt (06.12.2026)",
+   "url": "https://www.penny-del.org/statistik/spieldetails/06122026_augsburger-panther_gg_erc-ingolstadt_4548/boxscore"
+  },
+  {
+   "titel": "PENNY DEL Boxscore Schwenninger Wild Wings – Nürnberg Ice Tigers (06.12.2026)",
+   "url": "https://www.penny-del.org/statistik/spieldetails/06122026_schwenninger-wild-wings_gg_nuernberg-ice-tigers_4550/boxscore"
+  },
+  {
+   "titel": "Sportschau Kader Augsburg – Ingolstadt, 23. Spieltag",
+   "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189814/augsburger-panther_erc-ingolstadt/spiel-kader"
+  },
+  {
+   "titel": "PENNY DEL Aufstellung Augsburger Panther – ERC Ingolstadt (06.12.2026)",
+   "url": "https://www.penny-del.org/statistik/spieldetails/06122026_augsburger-panther_gg_erc-ingolstadt_4548/lineup"
+  },
+  {
+   "titel": "PENNY DEL Aufstellung Schwenninger Wild Wings – Nürnberg Ice Tigers (06.12.2026)",
+   "url": "https://www.penny-del.org/statistik/spieldetails/06122026_schwenninger-wild-wings_gg_nuernberg-ice-tigers_4550/lineup"
+  },
+  {
+   "titel": "ERC Ingolstadt Matchcenter Augsburg – Ingolstadt",
+   "url": "https://www.erc-ingolstadt.de/spielplan/4548"
   }
  ],
  "odds": {},
