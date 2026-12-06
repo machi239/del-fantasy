@@ -1,22 +1,10 @@
 {
  "spieltag": 24,
  "deadline": "Tue 08.12.2026 19:30",
- "erstellt": "06.12.2026 20:31",
+ "erstellt": "06.12.2026 23:48",
  "pucks": 60,
- "xp_gesamt": 36.8,
+ "xp_gesamt": 36.2,
  "aufstellung": [
-  {
-   "spieler_id": 1069,
-   "name": "Jonas Neffin",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "goal",
-   "preis": 3,
-   "dt_pass": true,
-   "xp": 2.92,
-   "gegner": "Iserlohn Roosters",
-   "p_start": 0.6
-  },
   {
    "spieler_id": 516,
    "name": "Felix Brückmann",
@@ -25,8 +13,20 @@
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 2.87,
+   "xp": 2.99,
    "gegner": "Krefeld Pinguine",
+   "p_start": 0.8
+  },
+  {
+   "spieler_id": 1211,
+   "name": "Tobias Ancicka",
+   "team": "Augsburger Panther",
+   "team_id": 13,
+   "pos": "goal",
+   "preis": 2,
+   "dt_pass": true,
+   "xp": 2.31,
+   "gegner": "Löwen Frankfurt",
    "p_start": 0.8
   },
   {
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 3.0,
+   "xp": 2.88,
    "gegner": "EHC Red Bull München",
    "p_start": null
   },
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.39,
+   "xp": 2.41,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": false,
-   "xp": 2.18,
+   "xp": 2.26,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -73,8 +73,20 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.16,
+   "xp": 2.08,
    "gegner": "Schwenninger Wild Wings",
+   "p_start": null
+  },
+  {
+   "spieler_id": 1425,
+   "name": "Eric Mik",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
+   "pos": "def",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 1.92,
+   "gegner": "Iserlohn Roosters",
    "p_start": null
   },
   {
@@ -85,7 +97,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.84,
+   "xp": 1.79,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -97,19 +109,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.72,
-   "gegner": "Iserlohn Roosters",
-   "p_start": null
-  },
-  {
-   "spieler_id": 3533,
-   "name": "Adam Smith",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "def",
-   "preis": 3,
-   "dt_pass": false,
-   "xp": 1.51,
+   "xp": 1.68,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.93,
+   "xp": 2.87,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.0,
+   "xp": 1.96,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -145,7 +145,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.96,
+   "xp": 1.91,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -157,7 +157,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.62,
+   "xp": 1.68,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -169,7 +169,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.62,
+   "xp": 1.47,
    "gegner": "Straubing Tigers",
    "p_start": null
   },
@@ -193,7 +193,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.08,
+   "xp": 1.07,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -205,7 +205,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.08,
+   "xp": 1.07,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -217,20 +217,8 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.71,
+   "xp": 0.72,
    "gegner": "Grizzlys Wolfsburg",
-   "p_start": null
-  },
-  {
-   "spieler_id": 4311,
-   "name": "Tobias Krestan",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "for",
-   "preis": 1,
-   "dt_pass": true,
-   "xp": 0.69,
-   "gegner": "Iserlohn Roosters",
    "p_start": null
   },
   {
@@ -241,8 +229,20 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.68,
+   "xp": 0.71,
    "gegner": "Adler Mannheim",
+   "p_start": null
+  },
+  {
+   "spieler_id": 4311,
+   "name": "Tobias Krestan",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
+   "pos": "for",
+   "preis": 1,
+   "dt_pass": true,
+   "xp": 0.68,
+   "gegner": "Iserlohn Roosters",
    "p_start": null
   },
   {
