@@ -1,32 +1,32 @@
 {
  "spieltag": 24,
  "deadline": "Tue 08.12.2026 19:30",
- "erstellt": "06.12.2026 16:50",
+ "erstellt": "06.12.2026 18:16",
  "pucks": 60,
  "xp_gesamt": 36.5,
  "aufstellung": [
   {
-   "spieler_id": 1547,
-   "name": "Kristers Gudlevskis",
-   "team": "Pinguins Bremerhaven",
-   "team_id": 9,
+   "spieler_id": 1069,
+   "name": "Jonas Neffin",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
    "pos": "goal",
-   "preis": 4,
-   "dt_pass": false,
-   "xp": 3.49,
-   "gegner": "Grizzlys Wolfsburg",
-   "p_start": 0.8
+   "preis": 3,
+   "dt_pass": true,
+   "xp": 2.98,
+   "gegner": "Iserlohn Roosters",
+   "p_start": 0.6
   },
   {
-   "spieler_id": 516,
-   "name": "Felix Brückmann",
-   "team": "Kölner Haie",
-   "team_id": 11,
+   "spieler_id": 1211,
+   "name": "Tobias Ancicka",
+   "team": "Augsburger Panther",
+   "team_id": 13,
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 2.56,
-   "gegner": "Krefeld Pinguine",
+   "xp": 2.52,
+   "gegner": "Löwen Frankfurt",
    "p_start": 0.8
   },
   {
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.85,
+   "xp": 2.87,
    "gegner": "EHC Red Bull München",
    "p_start": null
   },
@@ -73,7 +73,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.12,
+   "xp": 2.1,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -102,15 +102,15 @@
    "p_start": null
   },
   {
-   "spieler_id": 551,
-   "name": "Maximilian Kastner",
-   "team": "EHC Red Bull München",
-   "team_id": 12,
+   "spieler_id": 3533,
+   "name": "Adam Smith",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
    "pos": "def",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 1.05,
-   "gegner": "Adler Mannheim",
+   "preis": 3,
+   "dt_pass": false,
+   "xp": 1.55,
+   "gegner": "Iserlohn Roosters",
    "p_start": null
   },
   {
@@ -157,7 +157,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.66,
+   "xp": 1.65,
    "gegner": "Straubing Tigers",
    "p_start": null
   },
@@ -169,7 +169,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.6,
+   "xp": 1.59,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -181,7 +181,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.55,
+   "xp": 1.53,
    "gegner": "Straubing Tigers",
    "p_start": null
   },
@@ -193,8 +193,20 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.23,
+   "xp": 1.22,
    "gegner": "ERC Ingolstadt",
+   "p_start": null
+  },
+  {
+   "spieler_id": 2133,
+   "name": "Philipp Krening",
+   "team": "EHC Red Bull München",
+   "team_id": 12,
+   "pos": "for",
+   "preis": 1,
+   "dt_pass": true,
+   "xp": 0.72,
+   "gegner": "Adler Mannheim",
    "p_start": null
   },
   {
@@ -207,18 +219,6 @@
    "dt_pass": true,
    "xp": 0.71,
    "gegner": "Iserlohn Roosters",
-   "p_start": null
-  },
-  {
-   "spieler_id": 2133,
-   "name": "Philipp Krening",
-   "team": "EHC Red Bull München",
-   "team_id": 12,
-   "pos": "for",
-   "preis": 1,
-   "dt_pass": true,
-   "xp": 0.71,
-   "gegner": "Adler Mannheim",
    "p_start": null
   },
   {
@@ -241,7 +241,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.61,
+   "xp": 0.6,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
