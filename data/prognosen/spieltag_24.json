@@ -1,9 +1,9 @@
 {
  "spieltag": 24,
  "deadline": "Tue 08.12.2026 19:30",
- "erstellt": "06.12.2026 15:51",
+ "erstellt": "06.12.2026 16:50",
  "pucks": 60,
- "xp_gesamt": 36.6,
+ "xp_gesamt": 36.5,
  "aufstellung": [
   {
    "spieler_id": 1547,
@@ -13,20 +13,20 @@
    "pos": "goal",
    "preis": 4,
    "dt_pass": false,
-   "xp": 3.47,
+   "xp": 3.49,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": 0.8
   },
   {
-   "spieler_id": 1211,
-   "name": "Tobias Ancicka",
-   "team": "Augsburger Panther",
-   "team_id": 13,
+   "spieler_id": 516,
+   "name": "Felix Brückmann",
+   "team": "Kölner Haie",
+   "team_id": 11,
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 2.55,
-   "gegner": "Löwen Frankfurt",
+   "xp": 2.56,
+   "gegner": "Krefeld Pinguine",
    "p_start": 0.8
   },
   {
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.92,
+   "xp": 2.85,
    "gegner": "EHC Red Bull München",
    "p_start": null
   },
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.27,
+   "xp": 2.26,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": false,
-   "xp": 2.19,
+   "xp": 2.15,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -73,20 +73,8 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.11,
+   "xp": 2.12,
    "gegner": "Schwenninger Wild Wings",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1425,
-   "name": "Eric Mik",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "def",
-   "preis": 4,
-   "dt_pass": true,
-   "xp": 2.03,
-   "gegner": "Iserlohn Roosters",
    "p_start": null
   },
   {
@@ -114,6 +102,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 551,
+   "name": "Maximilian Kastner",
+   "team": "EHC Red Bull München",
+   "team_id": 12,
+   "pos": "def",
+   "preis": 2,
+   "dt_pass": true,
+   "xp": 1.05,
+   "gegner": "Adler Mannheim",
+   "p_start": null
+  },
+  {
    "spieler_id": 3410,
    "name": "Liam Kirk",
    "team": "Eisbären Berlin",
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 3.03,
+   "xp": 3.02,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.07,
+   "xp": 2.06,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -145,7 +145,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.02,
+   "xp": 2.01,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -157,7 +157,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.64,
+   "xp": 1.66,
    "gegner": "Straubing Tigers",
    "p_start": null
   },
@@ -169,8 +169,20 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.62,
+   "xp": 1.6,
    "gegner": "Krefeld Pinguine",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3579,
+   "name": "Tyler Spezia",
+   "team": "Nürnberg Ice Tigers",
+   "team_id": 14,
+   "pos": "for",
+   "preis": 3,
+   "dt_pass": false,
+   "xp": 1.55,
+   "gegner": "Straubing Tigers",
    "p_start": null
   },
   {
@@ -181,7 +193,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.21,
+   "xp": 1.23,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -229,32 +241,20 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.6,
+   "xp": 0.61,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
   {
-   "spieler_id": 3600,
-   "name": "C.J. Suess",
-   "team": "Krefeld Pinguine",
-   "team_id": 5,
-   "pos": "for",
-   "preis": 1,
-   "dt_pass": false,
-   "xp": 0.59,
-   "gegner": "Kölner Haie",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1856,
-   "name": "Lennard Nieleck",
-   "team": "Adler Mannheim",
-   "team_id": 2,
+   "spieler_id": 3323,
+   "name": "Vadim Schreiner",
+   "team": "Schwenninger Wild Wings",
+   "team_id": 15,
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
    "xp": 0.58,
-   "gegner": "EHC Red Bull München",
+   "gegner": "ERC Ingolstadt",
    "p_start": null
   }
  ]
