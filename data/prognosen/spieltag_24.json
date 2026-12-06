@@ -1,9 +1,9 @@
 {
  "spieltag": 24,
  "deadline": "Tue 08.12.2026 19:30",
- "erstellt": "06.12.2026 18:16",
+ "erstellt": "06.12.2026 20:16",
  "pucks": 60,
- "xp_gesamt": 36.5,
+ "xp_gesamt": 37.2,
  "aufstellung": [
   {
    "spieler_id": 1069,
@@ -18,15 +18,15 @@
    "p_start": 0.6
   },
   {
-   "spieler_id": 1211,
-   "name": "Tobias Ancicka",
-   "team": "Augsburger Panther",
-   "team_id": 13,
+   "spieler_id": 516,
+   "name": "Felix Brückmann",
+   "team": "Kölner Haie",
+   "team_id": 11,
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 2.52,
-   "gegner": "Löwen Frankfurt",
+   "xp": 2.85,
+   "gegner": "Krefeld Pinguine",
    "p_start": 0.8
   },
   {
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.87,
+   "xp": 3.01,
    "gegner": "EHC Red Bull München",
    "p_start": null
   },
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.26,
+   "xp": 2.4,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": false,
-   "xp": 2.15,
+   "xp": 2.19,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -73,7 +73,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.1,
+   "xp": 2.17,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -169,20 +169,8 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.59,
+   "xp": 1.62,
    "gegner": "Krefeld Pinguine",
-   "p_start": null
-  },
-  {
-   "spieler_id": 3579,
-   "name": "Tyler Spezia",
-   "team": "Nürnberg Ice Tigers",
-   "team_id": 14,
-   "pos": "for",
-   "preis": 3,
-   "dt_pass": false,
-   "xp": 1.53,
-   "gegner": "Straubing Tigers",
    "p_start": null
   },
   {
@@ -193,20 +181,32 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.22,
+   "xp": 1.16,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
   {
-   "spieler_id": 2133,
-   "name": "Philipp Krening",
-   "team": "EHC Red Bull München",
-   "team_id": 12,
+   "spieler_id": 2090,
+   "name": "Felix Maegaard Scheel",
+   "team": "Augsburger Panther",
+   "team_id": 13,
    "pos": "for",
-   "preis": 1,
+   "preis": 2,
    "dt_pass": true,
-   "xp": 0.72,
-   "gegner": "Adler Mannheim",
+   "xp": 1.09,
+   "gegner": "Löwen Frankfurt",
+   "p_start": null
+  },
+  {
+   "spieler_id": 4324,
+   "name": "Luke Toporowski",
+   "team": "Augsburger Panther",
+   "team_id": 13,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": false,
+   "xp": 1.08,
+   "gegner": "Löwen Frankfurt",
    "p_start": null
   },
   {
@@ -229,8 +229,20 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.67,
+   "xp": 0.71,
    "gegner": "Grizzlys Wolfsburg",
+   "p_start": null
+  },
+  {
+   "spieler_id": 2133,
+   "name": "Philipp Krening",
+   "team": "EHC Red Bull München",
+   "team_id": 12,
+   "pos": "for",
+   "preis": 1,
+   "dt_pass": true,
+   "xp": 0.68,
+   "gegner": "Adler Mannheim",
    "p_start": null
   },
   {
@@ -241,20 +253,8 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.6,
+   "xp": 0.63,
    "gegner": "Augsburger Panther",
-   "p_start": null
-  },
-  {
-   "spieler_id": 3323,
-   "name": "Vadim Schreiner",
-   "team": "Schwenninger Wild Wings",
-   "team_id": 15,
-   "pos": "for",
-   "preis": 1,
-   "dt_pass": true,
-   "xp": 0.58,
-   "gegner": "ERC Ingolstadt",
    "p_start": null
   }
  ]
