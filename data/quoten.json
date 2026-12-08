@@ -1,5 +1,5 @@
 {
- "stand": "06.12.2026 23:47",
+ "stand": "08.12.2026 01:30",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -12,51 +12,55 @@
    "beginn": "08.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.596,
-   "p_draw60": 0.205,
-   "p_away60": 0.198,
-   "p_home_inkl_ot": 0.713,
-   "total": 5.99
+   "p_home60": 0.623,
+   "p_draw60": 0.189,
+   "p_away60": 0.188,
+   "p_home_inkl_ot": 0.734,
+   "total": 6.02
   },
   "9-8": {
    "spiel": "Pinguins Bremerhaven - Grizzlys Wolfsburg",
    "beginn": "08.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.546,
-   "p_draw60": 0.211,
-   "p_away60": 0.243,
-   "p_home_inkl_ot": 0.665,
-   "total": 5.85
+   "p_home60": 0.572,
+   "p_draw60": 0.203,
+   "p_away60": 0.225,
+   "p_home_inkl_ot": 0.683,
+   "total": 5.78
   },
   "1-15": {
    "spiel": "ERC Ingolstadt - Schwenninger Wild Wings",
    "beginn": "08.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.496,
-   "p_draw60": 0.221,
-   "p_away60": 0.282,
-   "p_home_inkl_ot": 0.621,
-   "total": 6.14
+   "p_home60": 0.516,
+   "p_draw60": 0.212,
+   "p_away60": 0.272,
+   "p_home_inkl_ot": 0.631,
+   "total": 6.15
   },
   "6-14": {
    "spiel": "Straubing Tigers - Nürnberg Ice Tigers",
    "beginn": "08.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.465,
-   "p_draw60": 0.228,
-   "p_away60": 0.307,
-   "p_home_inkl_ot": 0.59,
+   "p_home60": 0.474,
+   "p_draw60": 0.218,
+   "p_away60": 0.308,
+   "p_home_inkl_ot": 0.591,
    "total": 5.93
   },
   "44-13": {
@@ -64,37 +68,41 @@
    "beginn": "09.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.292,
+   "p_home60": 0.303,
    "p_draw60": 0.224,
-   "p_away60": 0.484,
-   "p_home_inkl_ot": 0.394,
-   "total": 5.83
+   "p_away60": 0.472,
+   "p_home_inkl_ot": 0.409,
+   "total": 5.82
   },
   "3-7": {
    "spiel": "Eisbären Berlin - Iserlohn Roosters",
    "beginn": "09.12.2026 19:30",
    "buchmacher": [
-    "pinnacle"
+    "pinnacle",
+    "bet365",
+    "unibet"
    ],
-   "p_home60": 0.655,
-   "p_draw60": 0.192,
-   "p_away60": 0.153,
-   "p_home_inkl_ot": 0.77,
-   "total": 5.92
+   "p_home60": 0.678,
+   "p_draw60": 0.174,
+   "p_away60": 0.147,
+   "p_home_inkl_ot": 0.778,
+   "total": 5.93
   },
   "2-12": {
    "spiel": "Adler Mannheim - EHC Red Bull München",
    "beginn": "09.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.432,
-   "p_draw60": 0.23,
-   "p_away60": 0.338,
-   "p_home_inkl_ot": 0.553,
+   "p_home60": 0.44,
+   "p_draw60": 0.221,
+   "p_away60": 0.339,
+   "p_home_inkl_ot": 0.555,
    "total": 5.87
   }
  }
