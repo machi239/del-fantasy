@@ -1,7 +1,7 @@
 {
  "spieltag": 24,
  "deadline": "Tue 08.12.2026 19:30",
- "erstellt": "08.12.2026 01:49",
+ "erstellt": "08.12.2026 06:04",
  "budget": 60,
  "pucks": 60,
  "auslaender": 9,
@@ -42,10 +42,10 @@
    "datum": "2026-12-08",
    "uhrzeit": "19:30",
    "quelle": "Quoten",
-   "xg_heim": 3.23,
-   "xg_gast": 2.7,
-   "p_heim_60": 0.501,
-   "p_gast_60": 0.335
+   "xg_heim": 3.21,
+   "xg_gast": 2.72,
+   "p_heim_60": 0.497,
+   "p_gast_60": 0.338
   },
   {
    "spiel": "Adler Mannheim - EHC Red Bull München",
@@ -556,18 +556,18 @@
     "dt_pass": false,
     "gewaehlt_pct": 6.7,
     "spiele": 19,
-    "xp": 2.5,
+    "xp": 2.47,
     "gegner_id": 14,
     "heim": true,
     "hinweis": "Start bestaetigt",
     "p_start": 1.0,
     "p_sieg60": 0.5,
     "fangquote": 0.908,
-    "xga": 2.41,
+    "xga": 2.42,
     "xsv": 25.8,
     "team": "Straubing Tigers",
     "gegner": "Nürnberg Ice Tigers",
-    "wert_pro_puck": 0.83
+    "wert_pro_puck": 0.82
    },
    {
     "spieler_id": 1459,
@@ -753,7 +753,7 @@
     "dt_pass": true,
     "gewaehlt_pct": 15.8,
     "spiele": 24,
-    "xp": 2.1,
+    "xp": 2.11,
     "gegner_id": 6,
     "heim": false,
     "hinweis": "Eiszeit steigt",

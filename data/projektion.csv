@@ -4,13 +4,13 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 3410,Liam Kirk,Eisbären Berlin,for,5,False,2.95,0.59,Iserlohn Roosters,True,23,52.9,Eiszeit steigt,2.29,1.09,1.18,1,,,,
 2411,Nicolas Mattinen,Adler Mannheim,def,5,False,2.79,0.56,EHC Red Bull München,True,24,37.0,,2.51,1.07,1.04,1,,,,
 1211,Tobias Ancicka,Augsburger Panther,goal,2,True,2.63,1.31,Löwen Frankfurt,False,16,10.7,Startquote manuell,,,,,0.85,0.5,2.27,27.0
-4319,Jakub Skarek,Straubing Tigers,goal,3,False,2.5,0.83,Nürnberg Ice Tigers,True,19,6.7,Start bestaetigt,,,,,1.0,0.5,2.41,25.8
+4319,Jakub Skarek,Straubing Tigers,goal,3,False,2.47,0.82,Nürnberg Ice Tigers,True,19,6.7,Start bestaetigt,,,,,1.0,0.5,2.42,25.8
 1339,Phillip Bruggisser,Pinguins Bremerhaven,def,4,True,2.38,0.59,Grizzlys Wolfsburg,True,23,19.5,,2.22,0.97,1.1,1,,,,
 4251,Robin Press,Kölner Haie,def,4,False,2.33,0.58,Krefeld Pinguine,True,24,12.5,,1.87,1.07,1.16,1,,,,
 104,Marcel Brandt,Straubing Tigers,def,5,True,2.32,0.46,Nürnberg Ice Tigers,True,22,18.6,,2.22,0.99,1.06,1,,,,
 1459,Jonas Stettmer,ERC Ingolstadt,goal,3,True,2.17,0.72,Schwenninger Wild Wings,True,17,8.4,Startquote manuell,,,,,0.8,0.54,2.32,25.2
 2868,Sam Ruopp,ERC Ingolstadt,def,4,True,2.14,0.54,Schwenninger Wild Wings,True,21,3.2,Eiszeit steigt,1.61,1.19,1.11,1,,,,
-1863,Thomas Heigl,Nürnberg Ice Tigers,for,5,True,2.1,0.42,Straubing Tigers,False,24,15.8,Eiszeit steigt,1.89,1.16,0.96,1,,,,
+1863,Thomas Heigl,Nürnberg Ice Tigers,for,5,True,2.11,0.42,Straubing Tigers,False,24,15.8,Eiszeit steigt,1.89,1.16,0.96,1,,,,
 1069,Jonas Neffin,Eisbären Berlin,goal,3,True,2.04,0.68,Iserlohn Roosters,True,15,42.2,Startquote manuell,,,,,0.45,0.7,1.52,21.3
 1796,Markus Vikingstad,Eisbären Berlin,for,4,True,2.0,0.5,Iserlohn Roosters,True,23,4.6,,1.59,1.06,1.18,1,,,,
 648,Louis-Marc Aubry,Kölner Haie,for,5,True,1.94,0.39,Krefeld Pinguine,True,23,14.1,Eiszeit sinkt,1.89,0.89,1.16,1,,,,
@@ -29,8 +29,8 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 3870,Kyle Wood,Augsburger Panther,def,4,False,1.73,0.43,Löwen Frankfurt,False,23,1.5,,1.68,0.98,1.05,1,,,,
 3429,Kristian Reichel,Adler Mannheim,for,4,True,1.72,0.43,EHC Red Bull München,True,22,2.7,Eiszeit steigt,1.54,1.08,1.04,1,,,,
 130,Dominik Bokk,Kölner Haie,for,4,True,1.72,0.43,Krefeld Pinguine,True,16,6.7,,1.5,0.99,1.16,1,,,,
+3442,Samuel Dove-McFalls,Nürnberg Ice Tigers,for,5,True,1.71,0.34,Straubing Tigers,False,24,8.5,,1.68,1.06,0.96,1,,,,
 1750,Leon Hüttl,ERC Ingolstadt,def,5,True,1.7,0.34,Schwenninger Wild Wings,True,24,4.6,Eiszeit sinkt,1.72,0.89,1.11,1,,,,
-3442,Samuel Dove-McFalls,Nürnberg Ice Tigers,for,5,True,1.7,0.34,Straubing Tigers,False,24,8.5,,1.68,1.06,0.96,1,,,,
 3445,Owen Headrick,Nürnberg Ice Tigers,def,5,False,1.7,0.34,Straubing Tigers,False,24,4.9,Eiszeit sinkt,2.09,0.85,0.96,1.0,,,,
 4701,Brandon Davidson,Eisbären Berlin,def,3,False,1.7,0.57,Iserlohn Roosters,True,23,8.8,Eiszeit steigt,1.31,1.1,1.18,1,,,,
 3139,Valtteri Kemiläinen,Kölner Haie,def,5,False,1.67,0.33,Krefeld Pinguine,True,24,9.0,,1.54,0.93,1.16,1,,,,
@@ -56,23 +56,23 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 1404,Justin Schütz,Adler Mannheim,for,4,True,1.46,0.36,EHC Red Bull München,True,17,14.2,,1.39,1.01,1.04,1,,,,
 1347,Miha Verlic,Pinguins Bremerhaven,for,4,False,1.46,0.36,Grizzlys Wolfsburg,True,21,2.1,,1.43,0.93,1.1,1,,,,
 4308,Alexander Broadhurst,Pinguins Bremerhaven,for,3,False,1.46,0.49,Grizzlys Wolfsburg,True,15,0.9,,1.23,1.08,1.1,1,,,,
+1666,Julius Karrer,Nürnberg Ice Tigers,def,5,True,1.45,0.29,Straubing Tigers,False,23,3.5,"Eiszeit sinkt, Einsatzquote 96%",1.86,0.85,0.96,0.96,,,,
 4350,Jackson Cates,Nürnberg Ice Tigers,for,3,False,1.45,0.48,Straubing Tigers,False,24,12.9,Eiszeit steigt,1.33,1.14,0.96,1,,,,
 1644,Frederik Storm,Kölner Haie,for,3,True,1.44,0.48,Krefeld Pinguine,True,21,6.4,Eiszeit steigt,1.03,1.2,1.16,1,,,,
-1666,Julius Karrer,Nürnberg Ice Tigers,def,5,True,1.44,0.29,Straubing Tigers,False,23,3.5,"Eiszeit sinkt, Einsatzquote 96%",1.86,0.85,0.96,0.96,,,,
-1663,Adrian Klein,Straubing Tigers,def,4,True,1.43,0.36,Nürnberg Ice Tigers,True,23,2.7,Eiszeit steigt,1.19,1.13,1.06,1.0,,,,
+1663,Adrian Klein,Straubing Tigers,def,4,True,1.42,0.35,Nürnberg Ice Tigers,True,23,2.7,Eiszeit steigt,1.19,1.13,1.06,1.0,,,,
 3418,Alex Green,Straubing Tigers,def,4,False,1.38,0.34,Nürnberg Ice Tigers,True,23,2.4,,1.26,1.03,1.06,1.0,,,,
 2489,John Gilmour,Adler Mannheim,def,4,False,1.36,0.34,EHC Red Bull München,True,20,2.3,,1.38,0.95,1.04,1,,,,
 3565,Zachary Solow,Adler Mannheim,for,4,False,1.36,0.34,EHC Red Bull München,True,21,3.2,,1.29,1.02,1.04,1,,,,
 550,Dominik Kahun,EHC Red Bull München,for,4,True,1.35,0.34,Adler Mannheim,False,13,18.3,Eiszeit sinkt,1.56,0.89,0.97,1,,,,
 3426,Taro Hirose,EHC Red Bull München,for,5,False,1.35,0.27,Adler Mannheim,False,23,3.8,Eiszeit sinkt,1.6,0.87,0.97,1,,,,
+3579,Tyler Spezia,Nürnberg Ice Tigers,for,3,False,1.35,0.45,Straubing Tigers,False,24,3.9,Eiszeit steigt,1.26,1.12,0.96,1.0,,,,
 3560,Eric Martinsson,Schwenninger Wild Wings,def,4,False,1.35,0.34,ERC Ingolstadt,False,25,1.6,Eiszeit steigt,1.31,1.09,0.95,1,,,,
-2121,Jean-Christophe Beaudin,Straubing Tigers,for,4,False,1.35,0.34,Nürnberg Ice Tigers,True,21,14.4,Eiszeit sinkt,1.49,0.85,1.06,1,,,,
 3411,Gabriel Fontaine,Eisbären Berlin,for,3,False,1.34,0.45,Iserlohn Roosters,True,17,6.2,Eiszeit steigt,1.01,1.13,1.18,1,,,,
-3579,Tyler Spezia,Nürnberg Ice Tigers,for,3,False,1.34,0.45,Straubing Tigers,False,24,3.9,Eiszeit steigt,1.26,1.12,0.96,1.0,,,,
+2121,Jean-Christophe Beaudin,Straubing Tigers,for,4,False,1.34,0.34,Nürnberg Ice Tigers,True,21,14.4,Eiszeit sinkt,1.49,0.85,1.06,1,,,,
 487,Matthias Plachta,Adler Mannheim,for,4,True,1.33,0.33,EHC Red Bull München,True,22,11.6,,1.31,0.98,1.04,1,,,,
 3563,Dan Renouf,Adler Mannheim,def,4,False,1.33,0.33,EHC Red Bull München,True,24,1.6,,1.22,1.05,1.04,1.0,,,,
-3551,Tyler Madden,Straubing Tigers,for,4,False,1.32,0.33,Nürnberg Ice Tigers,True,16,1.4,,1.24,1.0,1.06,1,,,,
 2172,Ryan MacInnis,Kölner Haie,for,4,True,1.32,0.33,Krefeld Pinguine,True,15,0.9,Eiszeit sinkt,1.24,0.92,1.16,1,,,,
+3551,Tyler Madden,Straubing Tigers,for,4,False,1.31,0.33,Nürnberg Ice Tigers,True,16,1.4,,1.24,1.0,1.06,1,,,,
 442,Daniel Schmölz,ERC Ingolstadt,for,4,True,1.3,0.33,Schwenninger Wild Wings,True,22,4.7,Eiszeit sinkt,1.32,0.89,1.11,1,,,,
 1364,Markus Eisenschmid,EHC Red Bull München,for,4,True,1.3,0.33,Adler Mannheim,False,23,1.3,,1.34,0.99,0.97,1,,,,
 1738,Korbinian Geibel,Eisbären Berlin,def,3,True,1.29,0.43,Iserlohn Roosters,True,22,10.8,"Eiszeit steigt, Einsatzquote 96%",0.96,1.19,1.18,0.96,,,,
@@ -85,9 +85,9 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 554,Brooks Macek,Adler Mannheim,for,4,True,1.22,0.3,EHC Red Bull München,True,22,5.9,,1.17,1.01,1.04,1,,,,
 4333,Jérémie Poirier,Adler Mannheim,def,3,False,1.22,0.41,EHC Red Bull München,True,21,15.4,,1.2,0.98,1.04,1,,,,
 3275,Tobias Rieder,EHC Red Bull München,for,4,True,1.22,0.3,Adler Mannheim,False,23,4.6,Eiszeit sinkt,1.44,0.87,0.97,1,,,,
-4315,Joseph Duszak,Straubing Tigers,def,3,False,1.22,0.41,Nürnberg Ice Tigers,True,23,13.5,,1.1,1.04,1.06,1,,,,
 1846,Tyler Gaudet,Grizzlys Wolfsburg,for,4,False,1.21,0.3,Pinguins Bremerhaven,False,24,3.7,,1.42,0.97,0.88,1.0,,,,
 507,Marcel Noebels,Kölner Haie,for,3,True,1.21,0.4,Krefeld Pinguine,True,23,44.3,,1.09,0.96,1.16,1,,,,
+4315,Joseph Duszak,Straubing Tigers,def,3,False,1.21,0.4,Nürnberg Ice Tigers,True,23,13.5,,1.1,1.04,1.06,1,,,,
 1823,Manuel Wiederer,Eisbären Berlin,for,3,True,1.2,0.4,Iserlohn Roosters,True,23,18.6,,1.05,0.97,1.18,1,,,,
 1585,Max Görtz,Pinguins Bremerhaven,for,3,False,1.19,0.4,Grizzlys Wolfsburg,True,23,0.7,,1.12,0.96,1.1,1,,,,
 4327,Lukas Klok,EHC Red Bull München,def,3,True,1.19,0.4,Adler Mannheim,False,23,2.3,Eiszeit steigt,1.13,1.09,0.97,1,,,,
@@ -125,13 +125,13 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 539,Konrad Abeltshauser,Löwen Frankfurt,def,3,True,1.01,0.34,Augsburger Panther,True,23,6.8,,1.16,0.93,0.94,1,,,,
 1587,Julian Melchiori,Grizzlys Wolfsburg,def,4,False,1.0,0.25,Pinguins Bremerhaven,False,22,2.7,,1.14,1.0,0.88,1,,,,
 882,Marcel Müller,Krefeld Pinguine,for,3,True,0.99,0.33,Kölner Haie,False,24,5.7,Eiszeit steigt,1.04,1.1,0.87,1.0,,,,
+599,Niklas Treutle,Nürnberg Ice Tigers,goal,3,True,0.99,0.33,Straubing Tigers,False,19,21.7,,,,,,0.6,0.34,2.66,27.0
 2877,Myles Powell,ERC Ingolstadt,for,3,False,0.99,0.33,Schwenninger Wild Wings,True,23,0.6,,0.88,1.02,1.11,1,,,,
 4343,Stuart Percy,Krefeld Pinguine,def,3,False,0.98,0.33,Kölner Haie,False,23,9.2,,1.14,1.0,0.87,1,,,,
 2916,Linus Fröberg,Löwen Frankfurt,def,3,False,0.98,0.33,Augsburger Panther,True,22,2.0,,1.09,0.95,0.94,1,,,,
 4296,Peter Quenneville,Iserlohn Roosters,for,3,False,0.97,0.32,Eisbären Berlin,False,23,1.1,,1.18,1.01,0.81,1.0,,,,
 1306,Tim Wohlgemuth,Augsburger Panther,for,2,True,0.97,0.48,Löwen Frankfurt,False,23,8.7,,0.96,0.96,1.05,1,,,,
 4322,Cameron Wright,Augsburger Panther,for,3,False,0.97,0.32,Löwen Frankfurt,False,19,1.4,,0.93,0.98,1.05,1,,,,
-599,Niklas Treutle,Nürnberg Ice Tigers,goal,3,True,0.97,0.32,Straubing Tigers,False,19,21.7,,,,,,0.6,0.33,2.67,27.0
 1987,Davis Vandane,Krefeld Pinguine,def,3,False,0.97,0.32,Kölner Haie,False,24,33.2,,1.19,0.94,0.87,1,,,,
 2122,Tyler Morley,Grizzlys Wolfsburg,for,3,False,0.96,0.32,Pinguins Bremerhaven,False,18,0.9,,1.13,0.97,0.88,1,,,,
 2113,Brady Austin,Kölner Haie,def,5,False,0.96,0.19,Krefeld Pinguine,True,21,8.4,,1.75,0.94,1.16,0.5,,,,
@@ -141,9 +141,9 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 2174,Elis Hede,EHC Red Bull München,for,4,True,0.94,0.23,Adler Mannheim,False,23,1.3,,0.93,1.05,0.97,1,,,,
 2389,Cole Maier,Iserlohn Roosters,for,3,False,0.93,0.31,Eisbären Berlin,False,23,3.2,Eiszeit sinkt,1.25,0.92,0.81,1.0,,,,
 1397,Daniel Pfaffengut,Löwen Frankfurt,for,3,True,0.93,0.31,Augsburger Panther,True,16,3.4,,0.95,1.03,0.94,1,,,,
+1072,Ryan Jones,Nürnberg Ice Tigers,def,3,False,0.93,0.31,Straubing Tigers,False,24,7.9,Eiszeit sinkt,1.1,0.88,0.96,1,,,,
 426,Alex Trivellato,Schwenninger Wild Wings,def,3,True,0.92,0.31,ERC Ingolstadt,False,17,2.1,,0.98,0.99,0.95,1,,,,
 3582,Michael Joyaux,Löwen Frankfurt,def,3,False,0.92,0.31,Augsburger Panther,True,23,0.6,,0.99,0.98,0.94,1,,,,
-1072,Ryan Jones,Nürnberg Ice Tigers,def,3,False,0.92,0.31,Straubing Tigers,False,24,7.9,Eiszeit sinkt,1.1,0.88,0.96,1,,,,
 2125,Maximilian Heim,Adler Mannheim,for,3,True,0.9,0.3,EHC Red Bull München,True,21,1.5,Eiszeit steigt,0.78,1.1,1.04,1,,,,
 1615,Parker Tuomie,Pinguins Bremerhaven,for,3,True,0.9,0.3,Grizzlys Wolfsburg,True,22,4.3,Eiszeit sinkt,0.95,0.85,1.1,1,,,,
 1985,Jake Hildebrand,Adler Mannheim,goal,3,True,0.9,0.3,EHC Red Bull München,True,10,13.3,Startquote manuell,,,,,0.5,0.47,2.65,25.6
@@ -167,17 +167,17 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 2816,Johannes Krauß,Iserlohn Roosters,for,2,True,0.8,0.4,Eisbären Berlin,False,23,2.5,,0.99,0.99,0.81,1,,,,
 4,Constantin Braun,Nürnberg Ice Tigers,def,3,True,0.8,0.27,Straubing Tigers,False,24,4.3,Eiszeit sinkt,0.98,0.85,0.96,1.0,,,,
 527,Alexander Karachun,Schwenninger Wild Wings,for,3,True,0.79,0.26,ERC Ingolstadt,False,21,6.6,"Eiszeit sinkt, Einsatzquote 84%",1.07,0.92,0.95,0.84,,,,
+3578,Greg Meireles,Nürnberg Ice Tigers,for,2,False,0.77,0.39,Straubing Tigers,False,24,2.8,Eiszeit steigt,0.74,1.08,0.96,1.0,,,,
 235,Trevor Parkes,Augsburger Panther,for,2,True,0.77,0.39,Löwen Frankfurt,False,23,17.2,,0.7,1.04,1.05,1,,,,
 928,Mick Köhler,Krefeld Pinguine,def,2,True,0.76,0.38,Kölner Haie,False,24,3.0,Eiszeit steigt,0.74,1.19,0.87,1.0,,,,
-3578,Greg Meireles,Nürnberg Ice Tigers,for,2,False,0.76,0.38,Straubing Tigers,False,24,2.8,Eiszeit steigt,0.74,1.08,0.96,1.0,,,,
 4331,Emil Kvernmo Wasenden,ERC Ingolstadt,def,2,False,0.75,0.38,Schwenninger Wild Wings,True,23,3.4,,0.71,0.95,1.11,1,,,,
 2126,Eric Hördler,Eisbären Berlin,for,2,True,0.75,0.38,Iserlohn Roosters,True,23,13.3,,0.63,1.01,1.18,1.0,,,,
 4277,Mac Hollowell,Iserlohn Roosters,def,3,False,0.75,0.25,Eisbären Berlin,False,23,1.3,,0.88,1.05,0.81,1.0,,,,
 931,Philip Gogulla,Krefeld Pinguine,for,2,True,0.74,0.37,Kölner Haie,False,23,15.5,,0.84,1.03,0.87,1,,,,
 1564,Vladimir Eminger,Pinguins Bremerhaven,def,3,True,0.74,0.25,Grizzlys Wolfsburg,True,17,0.5,,0.68,0.98,1.1,1,,,,
-4346,William Dufour,Nürnberg Ice Tigers,for,2,False,0.72,0.36,Straubing Tigers,False,19,1.6,"Eiszeit steigt, Einsatzquote 79%",0.8,1.19,0.96,0.79,,,,
-4347,Luis Janett,Nürnberg Ice Tigers,goal,2,True,0.71,0.35,Straubing Tigers,False,5,0.9,,,,,,0.4,0.33,2.61,27.1
-4345,Noah Samanski,Nürnberg Ice Tigers,for,2,True,0.71,0.35,Straubing Tigers,False,24,20.1,Eiszeit sinkt,0.88,0.85,0.96,1.0,,,,
+4346,William Dufour,Nürnberg Ice Tigers,for,2,False,0.73,0.36,Straubing Tigers,False,19,1.6,"Eiszeit steigt, Einsatzquote 79%",0.8,1.19,0.96,0.79,,,,
+4347,Luis Janett,Nürnberg Ice Tigers,goal,2,True,0.72,0.36,Straubing Tigers,False,5,0.9,,,,,,0.4,0.34,2.6,27.0
+4345,Noah Samanski,Nürnberg Ice Tigers,for,2,True,0.72,0.36,Straubing Tigers,False,24,20.1,Eiszeit sinkt,0.88,0.85,0.96,1.0,,,,
 2213,Emil Johansson,Iserlohn Roosters,def,2,False,0.7,0.35,Eisbären Berlin,False,23,1.9,,0.8,1.07,0.81,1.0,,,,
 4897,Keean Washkurak,Pinguins Bremerhaven,for,2,False,0.69,0.34,Grizzlys Wolfsburg,True,14,0.2,Eiszeit sinkt,0.73,0.86,1.1,1,,,,
 3597,Madison Bowey,Grizzlys Wolfsburg,def,3,False,0.68,0.23,Pinguins Bremerhaven,False,23,2.3,Eiszeit sinkt,0.86,0.9,0.88,1,,,,
@@ -228,11 +228,11 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 107,Stephan Daschner,Straubing Tigers,def,3,True,0.44,0.15,Nürnberg Ice Tigers,True,22,1.9,Einsatzquote 96%,0.46,0.93,1.06,0.96,,,,
 4899,Joonas Nättinen,Iserlohn Roosters,for,3,False,0.44,0.15,Eisbären Berlin,False,15,0.3,Einsatzquote 65%,0.81,1.03,0.81,0.65,,,,
 2833,Lester Lancaster,Grizzlys Wolfsburg,def,2,False,0.43,0.21,Pinguins Bremerhaven,False,24,3.6,,0.52,0.95,0.88,1.0,,,,
-2028,Skyler McKenzie,Straubing Tigers,for,2,True,0.41,0.2,Nürnberg Ice Tigers,True,21,5.5,,0.76,1.01,1.06,0.5,,,,
 478,Dominik Bittner,Schwenninger Wild Wings,def,2,True,0.41,0.2,ERC Ingolstadt,False,16,3.6,Eiszeit sinkt,0.51,0.85,0.95,1,,,,
 595,Ross Mauermann,Grizzlys Wolfsburg,for,2,True,0.41,0.2,Pinguins Bremerhaven,False,24,2.2,,0.48,0.97,0.88,1.0,,,,
 1079,Eugen Alanov,Pinguins Bremerhaven,for,1,True,0.41,0.41,Grizzlys Wolfsburg,True,14,0.5,,0.35,1.06,1.1,1,,,,
 4157,Janne Juvonen,Kölner Haie,goal,4,False,0.41,0.1,Krefeld Pinguine,True,15,10.4,,,,,,0.2,0.65,2.63,24.1
+2028,Skyler McKenzie,Straubing Tigers,for,2,True,0.4,0.2,Nürnberg Ice Tigers,True,21,5.5,,0.76,1.01,1.06,0.5,,,,
 2020,Josef Eham,Nürnberg Ice Tigers,for,1,True,0.4,0.4,Straubing Tigers,False,24,2.3,Eiszeit steigt,0.35,1.2,0.96,1.0,,,,
 3575,Chris Jandric,Nürnberg Ice Tigers,def,1,False,0.4,0.4,Straubing Tigers,False,15,4.4,,0.39,1.06,0.96,1,,,,
 1168,Maximilian Daubner,EHC Red Bull München,def,1,True,0.4,0.4,Adler Mannheim,False,21,3.3,Eiszeit steigt,0.34,1.2,0.97,1,,,,
@@ -316,8 +316,8 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 3465,Ole Blumenkamp,Krefeld Pinguine,goal,1,True,-0.0,-0.0,Kölner Haie,False,0,0.3,,,,,,0.0,0.21,3.46,28.0
 4344,Kevin Wall,Krefeld Pinguine,for,2,False,0.0,0.0,Kölner Haie,False,0,1.2,faellt aus,0.67,1.0,0.87,0,,,,
 1901,Danjo Leonhardt,Straubing Tigers,for,3,True,0.0,0.0,Nürnberg Ice Tigers,True,2,2.3,faellt aus,0.96,1.0,1.06,0,,,,
-1904,Florian Bugl,Straubing Tigers,goal,1,True,0.0,0.0,Nürnberg Ice Tigers,True,2,1.9,faellt aus,,,,,0.0,0.5,2.56,25.6
-3548,Sebastian Wieber,Straubing Tigers,goal,1,True,0.0,0.0,Nürnberg Ice Tigers,True,1,0.4,,,,,,0.0,0.5,2.65,25.6
+1904,Florian Bugl,Straubing Tigers,goal,1,True,0.0,0.0,Nürnberg Ice Tigers,True,2,1.9,faellt aus,,,,,0.0,0.5,2.57,25.7
+3548,Sebastian Wieber,Straubing Tigers,goal,1,True,0.0,0.0,Nürnberg Ice Tigers,True,1,0.4,,,,,,0.0,0.5,2.66,25.6
 4316,Spencer Kersten,Straubing Tigers,for,2,False,0.0,0.0,Nürnberg Ice Tigers,True,15,2.7,faellt aus,0.91,0.95,1.06,0,,,,
 1675,Finn Becker,Iserlohn Roosters,goal,1,True,-0.0,-0.0,Eisbären Berlin,False,0,0.2,,,,,,0.0,0.17,3.58,26.8
 3199,Marian Bauer,Iserlohn Roosters,def,1,True,0.0,0.0,Eisbären Berlin,False,0,0.3,Einsatzquote 0%,0.25,1.0,0.81,0.0,,,,
@@ -368,9 +368,9 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 4705,Seonwoo Park,Nürnberg Ice Tigers,for,1,True,0.0,0.0,Straubing Tigers,False,0,0.1,Einsatzquote 0%,0.31,1.0,0.96,0.0,,,,
 4892,Maximilian Leister,Adler Mannheim,goal,1,True,0.0,0.0,EHC Red Bull München,True,0,0.1,,,,,,0.0,0.47,2.58,25.7
 4893,Oliver Elias Erthel,Grizzlys Wolfsburg,goal,1,True,0.0,0.0,Pinguins Bremerhaven,False,0,0.1,,,,,,0.0,0.25,3.19,27.7
-4894,Jonas Krautloher,Nürnberg Ice Tigers,goal,1,True,0.0,0.0,Straubing Tigers,False,0,0.1,,,,,,0.0,0.33,2.99,26.7
+4894,Jonas Krautloher,Nürnberg Ice Tigers,goal,1,True,0.0,0.0,Straubing Tigers,False,0,0.1,,,,,,0.0,0.34,2.98,26.7
 4898,Alrik Ehlers,Kölner Haie,goal,1,True,0.0,0.0,Krefeld Pinguine,True,0,0.0,,,,,,0.0,0.65,2.12,24.6
-486,Mirko Pantkowski,Straubing Tigers,goal,1,True,0.0,0.0,Nürnberg Ice Tigers,True,2,0.4,,,,,,0.0,0.5,2.55,25.7
+486,Mirko Pantkowski,Straubing Tigers,goal,1,True,0.0,0.0,Nürnberg Ice Tigers,True,2,0.4,,,,,,0.0,0.5,2.56,25.7
 4911,Andreas Grin,ERC Ingolstadt,for,1,True,0.0,0.0,Schwenninger Wild Wings,True,1,0.0,faellt aus,0.3,1.0,1.11,0,,,,
 3581,Fabio Kose,Löwen Frankfurt,def,1,True,0.0,0.0,Augsburger Panther,True,21,1.6,"Eiszeit steigt, faellt aus",0.24,1.2,0.94,0,,,,
 506,Jonas Müller,Eisbären Berlin,def,4,True,0.0,0.0,Iserlohn Roosters,True,16,40.9,faellt aus,1.68,1.04,1.18,0,,,,
