@@ -1,9 +1,9 @@
 {
  "spieltag": 25,
  "deadline": "Thu 10.12.2026 19:30",
- "erstellt": "08.12.2026 21:34",
+ "erstellt": "08.12.2026 23:22",
  "pucks": 60,
- "xp_gesamt": 34.1,
+ "xp_gesamt": 33.6,
  "aufstellung": [
   {
    "spieler_id": 4319,
@@ -18,16 +18,16 @@
    "p_start": 1.0
   },
   {
-   "spieler_id": 599,
-   "name": "Niklas Treutle",
-   "team": "Nürnberg Ice Tigers",
-   "team_id": 14,
+   "spieler_id": 516,
+   "name": "Felix Brückmann",
+   "team": "Kölner Haie",
+   "team_id": 11,
    "pos": "goal",
-   "preis": 3,
+   "preis": 2,
    "dt_pass": true,
-   "xp": 2.14,
-   "gegner": "ERC Ingolstadt",
-   "p_start": 0.6
+   "xp": 1.73,
+   "gegner": "Augsburger Panther",
+   "p_start": 0.8
   },
   {
    "spieler_id": 2411,
@@ -66,6 +66,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 2868,
+   "name": "Sam Ruopp",
+   "team": "ERC Ingolstadt",
+   "team_id": 1,
+   "pos": "def",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 1.9,
+   "gegner": "Nürnberg Ice Tigers",
+   "p_start": null
+  },
+  {
    "spieler_id": 1694,
    "name": "Jan Luca Sennhenn",
    "team": "Kölner Haie",
@@ -90,39 +102,15 @@
    "p_start": null
   },
   {
-   "spieler_id": 551,
-   "name": "Maximilian Kastner",
-   "team": "EHC Red Bull München",
-   "team_id": 12,
+   "spieler_id": 3931,
+   "name": "Zack Dybowski",
+   "team": "Krefeld Pinguine",
+   "team_id": 5,
    "pos": "def",
-   "preis": 2,
+   "preis": 1,
    "dt_pass": true,
-   "xp": 1.05,
-   "gegner": "Eisbären Berlin",
-   "p_start": null
-  },
-  {
-   "spieler_id": 2804,
-   "name": "Jakob Weber",
-   "team": "Nürnberg Ice Tigers",
-   "team_id": 14,
-   "pos": "def",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 1.04,
-   "gegner": "ERC Ingolstadt",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1863,
-   "name": "Thomas Heigl",
-   "team": "Nürnberg Ice Tigers",
-   "team_id": 14,
-   "pos": "for",
-   "preis": 5,
-   "dt_pass": true,
-   "xp": 2.59,
-   "gegner": "ERC Ingolstadt",
+   "xp": 0.64,
+   "gegner": "Löwen Frankfurt",
    "p_start": null
   },
   {
@@ -138,6 +126,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 1863,
+   "name": "Thomas Heigl",
+   "team": "Nürnberg Ice Tigers",
+   "team_id": 14,
+   "pos": "for",
+   "preis": 5,
+   "dt_pass": true,
+   "xp": 2.37,
+   "gegner": "ERC Ingolstadt",
+   "p_start": null
+  },
+  {
    "spieler_id": 3429,
    "name": "Kristian Reichel",
    "team": "Adler Mannheim",
@@ -147,18 +147,6 @@
    "dt_pass": true,
    "xp": 1.82,
    "gegner": "Schwenninger Wild Wings",
-   "p_start": null
-  },
-  {
-   "spieler_id": 4350,
-   "name": "Jackson Cates",
-   "team": "Nürnberg Ice Tigers",
-   "team_id": 14,
-   "pos": "for",
-   "preis": 3,
-   "dt_pass": false,
-   "xp": 1.78,
-   "gegner": "ERC Ingolstadt",
    "p_start": null
   },
   {
@@ -174,6 +162,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 4350,
+   "name": "Jackson Cates",
+   "team": "Nürnberg Ice Tigers",
+   "team_id": 14,
+   "pos": "for",
+   "preis": 3,
+   "dt_pass": false,
+   "xp": 1.63,
+   "gegner": "ERC Ingolstadt",
+   "p_start": null
+  },
+  {
    "spieler_id": 3579,
    "name": "Tyler Spezia",
    "team": "Nürnberg Ice Tigers",
@@ -181,7 +181,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.65,
+   "xp": 1.51,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
