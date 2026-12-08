@@ -1,9 +1,9 @@
 {
  "spieltag": 25,
  "deadline": "Thu 10.12.2026 19:30",
- "erstellt": "08.12.2026 19:51",
+ "erstellt": "08.12.2026 21:34",
  "pucks": 60,
- "xp_gesamt": 34.3,
+ "xp_gesamt": 34.1,
  "aufstellung": [
   {
    "spieler_id": 4319,
@@ -25,7 +25,7 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": true,
-   "xp": 2.29,
+   "xp": 2.14,
    "gegner": "ERC Ingolstadt",
    "p_start": 0.6
   },
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.93,
+   "xp": 2.96,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": false,
-   "xp": 2.24,
+   "xp": 2.22,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.09,
+   "xp": 2.07,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -73,7 +73,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.57,
+   "xp": 1.56,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -97,20 +97,20 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.07,
+   "xp": 1.05,
    "gegner": "Eisbären Berlin",
    "p_start": null
   },
   {
-   "spieler_id": 3931,
-   "name": "Zack Dybowski",
-   "team": "Krefeld Pinguine",
-   "team_id": 5,
+   "spieler_id": 2804,
+   "name": "Jakob Weber",
+   "team": "Nürnberg Ice Tigers",
+   "team_id": 14,
    "pos": "def",
-   "preis": 1,
+   "preis": 2,
    "dt_pass": true,
-   "xp": 0.64,
-   "gegner": "Löwen Frankfurt",
+   "xp": 1.04,
+   "gegner": "ERC Ingolstadt",
    "p_start": null
   },
   {
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.58,
+   "xp": 2.55,
    "gegner": "EHC Red Bull München",
    "p_start": null
   },
@@ -145,7 +145,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.8,
+   "xp": 1.82,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -157,7 +157,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.79,
+   "xp": 1.78,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -169,7 +169,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.67,
+   "xp": 1.66,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -193,7 +193,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.15,
+   "xp": 1.14,
    "gegner": "Kölner Haie",
    "p_start": null
   },
@@ -222,18 +222,6 @@
    "p_start": null
   },
   {
-   "spieler_id": 1306,
-   "name": "Tim Wohlgemuth",
-   "team": "Augsburger Panther",
-   "team_id": 13,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 0.98,
-   "gegner": "Kölner Haie",
-   "p_start": null
-  },
-  {
    "spieler_id": 2133,
    "name": "Philipp Krening",
    "team": "EHC Red Bull München",
@@ -241,7 +229,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.68,
+   "xp": 0.67,
    "gegner": "Eisbären Berlin",
    "p_start": null
   },
@@ -253,8 +241,20 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.6,
+   "xp": 0.59,
    "gegner": "Iserlohn Roosters",
+   "p_start": null
+  },
+  {
+   "spieler_id": 1856,
+   "name": "Lennard Nieleck",
+   "team": "Adler Mannheim",
+   "team_id": 2,
+   "pos": "for",
+   "preis": 1,
+   "dt_pass": true,
+   "xp": 0.58,
+   "gegner": "Schwenninger Wild Wings",
    "p_start": null
   }
  ]
