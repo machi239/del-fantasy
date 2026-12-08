@@ -20,7 +20,7 @@
   "130": 1,
   "2133": 1,
   "1075": 1,
-  "1404": 1,
+  "1404": 0.5,
   "1823": 1,
   "1360": 1,
   "513": 1,
@@ -58,7 +58,7 @@
   "4341": 0,
   "1903": 1,
   "4333": 1,
-  "426": 1,
+  "426": 0.5,
   "3530": 1,
   "1904": 0,
   "990": 1,
@@ -66,7 +66,7 @@
   "486": 0.5,
   "1430": 1,
   "4897": 1,
-  "4336": 0,
+  "4336": 1,
   "1887": 1,
   "3424": 1,
   "1594": 1,
@@ -96,10 +96,10 @@
   "4335": 1,
   "3585": 1,
   "1345": 1,
-  "88": 1,
+  "88": 0.5,
   "2411": 1,
-  "1611": 1,
-  "1525": 1,
+  "1611": 0.5,
+  "1525": 0.5,
   "2504": 1,
   "1856": 1,
   "1987": 1,
@@ -132,7 +132,7 @@
   "80": 1,
   "648": 1,
   "1684": 1,
-  "597": 1,
+  "597": 0.5,
   "3560": 1,
   "3559": 0.5,
   "4160": 0,
@@ -244,7 +244,7 @@
   "1580": 0,
   "1750": 1,
   "1785": 1,
-  "2874": 1,
+  "2874": 0.5,
   "2888": 1,
   "3704": 1,
   "4143": 0,
@@ -285,7 +285,7 @@
   "1836": 1,
   "3851": 0,
   "4260": 1,
-  "1705": 1,
+  "1705": 0.5,
   "4337": 1,
   "2605": 1,
   "1762": 0,
@@ -295,13 +295,14 @@
   "1658": 1,
   "2028": 0.5,
   "3597": 1,
-  "2387": 0.5,
+  "2387": 0,
   "2113": 0.5,
   "4314": 0.5,
   "3476": 0.5,
   "1425": 0.5,
   "1796": 1,
-  "546": 1
+  "546": 1,
+  "3584": 0.5
  },
  "goalie_start": {
   "516": 0.8,
@@ -336,19 +337,79 @@
   "2202": "fehlte zuletzt (auch 06.12.), Grund unbekannt",
   "2019": "fehlte zuletzt (auch 06.12.), Grund unbekannt",
   "2028": "fehlte zuletzt (auch 06.12.), Grund unbekannt",
-  "516": "startete 04. und 06.12. (96 % Fangquote in Berlin)",
+  "516": "startete 04. und 06.12. (96 % in Berlin); Haie-Vorbericht nennt keine Torhüteränderung",
   "1211": "startete 03. und 06.12. (97,2 % gegen Ingolstadt)",
-  "1547": "am 06.12. in München startete Hungerecker",
-  "1069": "startete 06.12.; Berlin rotiert mit LaFontaine"
+  "1547": "am 06.12. startete Hungerecker; Vertrag am 07.12. verlängert, Start gegen Wolfsburg wahrscheinlich, nicht bestätigt",
+  "1069": "startete 06.12.; Berlin rotiert mit LaFontaine",
+  "1611": "fehlte am 06.12. in Krefeld (nicht im Aufgebot), Grund unbekannt",
+  "1404": "fehlte am 06.12. in Krefeld (nicht im Aufgebot), Grund unbekannt",
+  "1525": "fehlte am 06.12. in Krefeld (nicht im Aufgebot), Grund unbekannt",
+  "88": "fehlte am 06.12. gegen Mannheim, Grund unbekannt",
+  "2874": "fehlte am 06.12. in Augsburg, Grund unbekannt",
+  "3584": "fehlte am 06.12. gegen Frankfurt, Grund unbekannt",
+  "1705": "am 06.12. gegen Nürnberg überzählig (Status Extra)",
+  "597": "am 06.12. gegen Nürnberg überzählig (Status Extra)",
+  "426": "am 06.12. gegen Nürnberg überzählig (Status Extra)",
+  "4336": "nach Blessur zurück, laut Wild-Wings-Vorbericht voraussichtlich in Ingolstadt dabei",
+  "2387": "drei Spiele Sperre (06., 08., 10.12.)",
+  "2121": "laut Straubing-Spielbericht 06.12. im Aufgebot (Strafe erhalten)"
  },
  "risiken": [
+  {
+   "text": "Last-Minute-Stand 18:17. Offizielle Aufstellungen berücksichtigt: keine.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Kölner Haie noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Krefeld Pinguine noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von ERC Ingolstadt noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Schwenninger Wild Wings noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Pinguins Bremerhaven noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Grizzlys Wolfsburg noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Straubing Tigers noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Nürnberg Ice Tigers noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Mannheim ohne Gawanke, Ehl und Justin Schütz in Krefeld. Alle drei fehlten am 06.12. beim 4:5 n.V. im Aufgebot, Grund nicht veröffentlicht; Einsatz gegen München am 09.12. offen. Kühnhackl wurde in Krefeld vom Schläger getroffen, spielte weiter.",
+   "schwer": true
+  },
+  {
+   "text": "Schwenningen: Dziambor, Trivellato und Uvira am 06.12. überzählig. Lebster kehrt voraussichtlich in Ingolstadt zurück, keine Sperre für Dominik Bittner; Hempel in Ravensburg.",
+   "schwer": false
+  },
+  {
+   "text": "Weitere Fehlende ohne Grund am 06.12. Mebus (Krefeld), Breton (Ingolstadt), Pasanen (Wolfsburg) fehlten, nachdem sie am 04.12. noch spielten.",
+   "schwer": false
+  },
   {
    "text": "Tobias Krestan (Berlin) und Timo Kose (Frankfurt) fehlen ab Mittwoch. Beide sind für die U20-WM-Vorbereitung nominiert, Lehrgang ab 09.12. in Hügelsheim, ab 12.12. in Kanada, WM 26.12.–05.01.; betrifft auch Griva, Stocker (Berlin), Fabio Kose (Frankfurt). Händel, Späth (Köln), Bleicher (Straubing), Hempel (Schwenningen), Willhöft (Wolfsburg) fehlen spätestens ab 09.12., Dienstag offen.",
    "schwer": true,
    "bis": "2027-01-05"
   },
   {
-   "text": "Ty Ronning (Berlin) fällt aus. Schwere Kopfverletzung nach Sturz auf den Hinterkopf am 04.12. in Nürnberg, fehlte am 06.12.; Dauer offen.",
+   "text": "Ty Ronning (Berlin) fällt aus. Kopfverletzung nach Sturz am 04.12. in Nürnberg, genäht, laut eishockeynews (05.12.) aus dem Krankenhaus entlassen; fehlte am 06.12., Dauer offen. Barratt (Nürnberg) dafür drei Spiele gesperrt.",
    "schwer": false,
    "bis": "2026-12-20"
   },
@@ -371,7 +432,7 @@
    "schwer": false
   },
   {
-   "text": "Bremerhaven: Hungerecker startete am 06.12. in München. Gudlevskis dürfte am Dienstag gegen Wolfsburg wieder im Tor stehen, nicht bestätigt.",
+   "text": "Bremerhaven: Gudlevskis dürfte gegen Wolfsburg zurück ins Tor. Am 06.12. startete Hungerecker in München; Gudlevskis verlängerte am 07.12. seinen Vertrag, Start nicht bestätigt.",
    "schwer": false
   },
   {
@@ -491,6 +552,74 @@
   }
  ],
  "quellen": [
+  {
+   "titel": "PENNY DEL Boxscore Köln – Krefeld 08.12. (noch leer)",
+   "url": "https://www.penny-del.org/statistik/spieldetails/08122026_koelner-haie_gg_krefeld-pinguine_4553/boxscore"
+  },
+  {
+   "titel": "PENNY DEL Boxscore Bremerhaven – Wolfsburg 08.12. (noch leer)",
+   "url": "https://www.penny-del.org/statistik/spieldetails/08122026_pinguins-bremerhaven_gg_grizzlys-wolfsburg_4554/boxscore"
+  },
+  {
+   "titel": "PENNY DEL Boxscore Ingolstadt – Schwenningen 08.12. (noch leer)",
+   "url": "https://www.penny-del.org/statistik/spieldetails/08122026_erc-ingolstadt_gg_schwenninger-wild-wings_4555/boxscore"
+  },
+  {
+   "titel": "PENNY DEL Boxscore Straubing – Nürnberg 08.12. (noch leer)",
+   "url": "https://www.penny-del.org/statistik/spieldetails/08122026_straubing-tigers_gg_nuernberg-ice-tigers_4556/boxscore"
+  },
+  {
+   "titel": "Haie: NRW-Duell gegen Krefeld (Vorbericht 07.12.)",
+   "url": "https://www.haie.de/news/nrw-duell-zwischen-koeln-und-krefeld-haie-treffen-am-dienstagabend-auf-pinguine/"
+  },
+  {
+   "titel": "Adler Mannheim: Ein Punkt in Krefeld (06.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/ein-punkt-in-krefeld"
+  },
+  {
+   "titel": "Adler Mannheim: Performance-Check München (07.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/performance-check-ehc-red-bull-muenchen"
+  },
+  {
+   "titel": "Fischtown Pinguins: Gudlevskis verlängert (07.12.)",
+   "url": "https://fischtown-pinguins.de/der-rueckhalt-bleibt-kristers-gudlevskis-verlaengert/"
+  },
+  {
+   "titel": "Grizzlys: Mauermanns erste Rückkehr nach Bremerhaven (07.12.)",
+   "url": "https://www.grizzlys.de/news_2871.html"
+  },
+  {
+   "titel": "Grizzlys: Overtime erkämpft, Spiel verloren (06.12.)",
+   "url": "https://www.grizzlys.de/news_2870.html"
+  },
+  {
+   "titel": "Wild Wings: Die Summe der kleinen Dinge (Vorbericht Ingolstadt)",
+   "url": "https://www.schwenninger-wildwings.de/aktuell/die-summe-der-kleinen-dinge/"
+  },
+  {
+   "titel": "Wild Wings: Drei Punkte als verdienter Lohn (06.12.)",
+   "url": "https://www.schwenninger-wildwings.de/spielbericht/drei-punkte-als-verdienter-lohn/"
+  },
+  {
+   "titel": "ERC Ingolstadt: Schwache Chancenverwertung in Augsburg (06.12.)",
+   "url": "https://www.erc-ingolstadt.de/saison/schwache-chancenverwertung-in-augsburg"
+  },
+  {
+   "titel": "AEV: Nächster Derbysieg (06.12.)",
+   "url": "https://www.aev-panther.de/artikel/naechster-derbysieg/01a24c00-b217-7dcd-9919-9be030cc85f9"
+  },
+  {
+   "titel": "Straubing: 0:2 in Iserlohn (06.12.)",
+   "url": "https://www.straubing-tigers.de/straubing-tigers-unterliegen-in-iserlohn-mit-02/"
+  },
+  {
+   "titel": "Krefeld Pinguine: Pinguine stutzen Adlern die Flügel (06.12.)",
+   "url": "https://krefeld-pinguine.de/news/pinguine-stutzen-adlern-die-fluegel/"
+  },
+  {
+   "titel": "eishockeynews: Drei Spiele Sperre für Barratt",
+   "url": "https://www.eishockeynews.de/artikel/nach-ronning-verletzung-drei-spiele-sperre-fuer-nuernbergs-barratt-1278089"
+  },
   {
    "titel": "Eisbären: Klassiker am Nikolaustag (05.12.)",
    "url": "https://www.eisbaeren.de/news/detail/klassiker-am-nikolaustag"
