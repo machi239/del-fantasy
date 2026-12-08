@@ -1,5 +1,5 @@
 {
- "spieltag": 24,
+ "spieltag": 25,
  "availability": {
   "2804": 1,
   "1753": 0,
@@ -304,105 +304,9 @@
   "546": 1,
   "3584": 0.5
  },
- "goalie_start": {
-  "516": 0.8,
-  "1211": 0.85,
-  "1547": 0.75,
-  "1069": 0.45,
-  "4312": 0.55,
-  "4319": 1.0,
-  "1459": 0.8,
-  "500": 0.5,
-  "1985": 0.5
- },
- "notizen": {
-  "4311": "U20-WM-Vorbereitung ab 09.12. (Hügelsheim, ab 12.12. Kanada), verpasst Spiel gegen Iserlohn",
-  "3580": "U20-WM-Vorbereitung ab 09.12., verpasst Spiel gegen Augsburg",
-  "3581": "U20-WM-Vorbereitung ab 09.12.",
-  "4310": "U20-WM-Vorbereitung ab 09.12.",
-  "4160": "U20-WM-Vorbereitung ab 09.12.",
-  "3592": "stand in U20-Vorbereitungskadern, fehlte am 06.12.",
-  "4243": "U20-WM-Vorbereitung ab 09.12., Einsatz am 08.12. offen",
-  "3433": "U20-WM-Vorbereitung ab 09.12., fehlte schon am 06.12.",
-  "4314": "U20-WM-Vorbereitung ab 09.12., Einsatz am 08.12. offen",
-  "3559": "U20-WM-Vorbereitung ab 09.12., Einsatz am 08.12. offen",
-  "3476": "U20-WM-Vorbereitung ab 09.12., Einsatz am 08.12. offen",
-  "1425": "fehlte am 06.12. gegen Köln, Grund unbekannt (spielte 04.12. noch)",
-  "2113": "fehlte 04. und 06.12., laut Haie-Liveticker krank",
-  "3432": "fehlte 04. und 06.12., laut Haie-Liveticker verletzt",
-  "1346": "fehlte zuletzt (auch 06.12.), Grund unbekannt",
-  "1674": "fehlte zuletzt (auch 06.12.), Grund unbekannt",
-  "3428": "fehlte zuletzt, Grund unbekannt",
-  "528": "fehlte zuletzt (auch 06.12.), Grund unbekannt",
-  "2202": "fehlte zuletzt (auch 06.12.), Grund unbekannt",
-  "2019": "fehlte zuletzt (auch 06.12.), Grund unbekannt",
-  "2028": "fehlte zuletzt (auch 06.12.), Grund unbekannt",
-  "516": "startete 04. und 06.12. (96 % in Berlin); Haie-Vorbericht nennt keine Torhüteränderung",
-  "1211": "startete 03. und 06.12. (97,2 % gegen Ingolstadt)",
-  "1547": "am 06.12. startete Hungerecker; Vertrag am 07.12. verlängert, Start gegen Wolfsburg wahrscheinlich, nicht bestätigt",
-  "1069": "startete 06.12.; Berlin rotiert mit LaFontaine",
-  "1611": "fehlte am 06.12. in Krefeld (nicht im Aufgebot), Grund unbekannt",
-  "1404": "fehlte am 06.12. in Krefeld (nicht im Aufgebot), Grund unbekannt",
-  "1525": "fehlte am 06.12. in Krefeld (nicht im Aufgebot), Grund unbekannt",
-  "88": "fehlte am 06.12. gegen Mannheim, Grund unbekannt",
-  "2874": "fehlte am 06.12. in Augsburg, Grund unbekannt",
-  "3584": "fehlte am 06.12. gegen Frankfurt, Grund unbekannt",
-  "1705": "am 06.12. gegen Nürnberg überzählig (Status Extra)",
-  "597": "am 06.12. gegen Nürnberg überzählig (Status Extra)",
-  "426": "am 06.12. gegen Nürnberg überzählig (Status Extra)",
-  "4336": "nach Blessur zurück, laut Wild-Wings-Vorbericht voraussichtlich in Ingolstadt dabei",
-  "2387": "drei Spiele Sperre (06., 08., 10.12.)",
-  "2121": "laut Straubing-Spielbericht 06.12. im Aufgebot (Strafe erhalten)"
- },
+ "goalie_start": {},
+ "notizen": {},
  "risiken": [
-  {
-   "text": "Last-Minute-Stand 18:17. Offizielle Aufstellungen berücksichtigt: keine.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Kölner Haie noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Krefeld Pinguine noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von ERC Ingolstadt noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Schwenninger Wild Wings noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Pinguins Bremerhaven noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Grizzlys Wolfsburg noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Straubing Tigers noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Nürnberg Ice Tigers noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Mannheim ohne Gawanke, Ehl und Justin Schütz in Krefeld. Alle drei fehlten am 06.12. beim 4:5 n.V. im Aufgebot, Grund nicht veröffentlicht; Einsatz gegen München am 09.12. offen. Kühnhackl wurde in Krefeld vom Schläger getroffen, spielte weiter.",
-   "schwer": true
-  },
-  {
-   "text": "Schwenningen: Dziambor, Trivellato und Uvira am 06.12. überzählig. Lebster kehrt voraussichtlich in Ingolstadt zurück, keine Sperre für Dominik Bittner; Hempel in Ravensburg.",
-   "schwer": false
-  },
-  {
-   "text": "Weitere Fehlende ohne Grund am 06.12. Mebus (Krefeld), Breton (Ingolstadt), Pasanen (Wolfsburg) fehlten, nachdem sie am 04.12. noch spielten.",
-   "schwer": false
-  },
   {
    "text": "Tobias Krestan (Berlin) und Timo Kose (Frankfurt) fehlen ab Mittwoch. Beide sind für die U20-WM-Vorbereitung nominiert, Lehrgang ab 09.12. in Hügelsheim, ab 12.12. in Kanada, WM 26.12.–05.01.; betrifft auch Griva, Stocker (Berlin), Fabio Kose (Frankfurt). Händel, Späth (Köln), Bleicher (Straubing), Hempel (Schwenningen), Willhöft (Wolfsburg) fehlen spätestens ab 09.12., Dienstag offen.",
    "schwer": true,
@@ -414,10 +318,6 @@
    "bis": "2026-12-20"
   },
   {
-   "text": "Eric Mik (Berlin) fraglich. Fehlte am 06.12. gegen Köln ohne genannten Grund, nachdem er am 04.12. noch spielte.",
-   "schwer": true
-  },
-  {
    "text": "Colt Conrad (Bremerhaven) fällt drei bis vier Wochen aus. Laut Nordsee-Zeitung vom 01.12.; Friesen fehlte am 06.12. erneut ohne Grund.",
    "schwer": false,
    "bis": "2026-12-27"
@@ -426,14 +326,6 @@
    "text": "Köln weiter ohne Tyrväinen und Austin. Laut Haie-Liveticker 06.12. Tyrväinen verletzt, Austin krank; Brückmann hielt 96 % beim 4:1 in Berlin.",
    "schwer": false,
    "bis": "2026-12-13"
-  },
-  {
-   "text": "Rückkehrer am 06.12. Greco, Esposito und Poirier (Mannheim), Eisenmenger (Iserlohn), Bowey (Wolfsburg), Peters und Bassen (Schwenningen) spielten wieder. Proske, Krupp, Schindler, Borzecki, McKenzie fehlten erneut ohne Grund.",
-   "schwer": false
-  },
-  {
-   "text": "Bremerhaven: Gudlevskis dürfte gegen Wolfsburg zurück ins Tor. Am 06.12. startete Hungerecker in München; Gudlevskis verlängerte am 07.12. seinen Vertrag, Start nicht bestätigt.",
-   "schwer": false
   },
   {
    "text": "Bremerhaven weiter ohne Reinwald und Bettahar. Verlic, Boos und Washkurak spielten am 04.12., Friesen fehlte zum zweiten Mal ohne Grund.",
