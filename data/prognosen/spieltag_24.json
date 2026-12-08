@@ -1,9 +1,9 @@
 {
  "spieltag": 24,
  "deadline": "Tue 08.12.2026 19:30",
- "erstellt": "07.12.2026 22:59",
+ "erstellt": "08.12.2026 01:30",
  "pucks": 60,
- "xp_gesamt": 36.3,
+ "xp_gesamt": 36.6,
  "aufstellung": [
   {
    "spieler_id": 516,
@@ -13,7 +13,7 @@
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 3.05,
+   "xp": 3.15,
    "gegner": "Krefeld Pinguine",
    "p_start": 0.8
   },
@@ -25,7 +25,7 @@
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 2.69,
+   "xp": 2.63,
    "gegner": "Löwen Frankfurt",
    "p_start": 0.85
   },
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.36,
+   "xp": 2.38,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": false,
-   "xp": 2.3,
+   "xp": 2.33,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -73,7 +73,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.12,
+   "xp": 2.14,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -85,7 +85,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.68,
+   "xp": 1.7,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -97,7 +97,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.62,
+   "xp": 1.63,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -109,7 +109,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.61,
+   "xp": 1.63,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.92,
+   "xp": 2.95,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.98,
+   "xp": 2.0,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -145,7 +145,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.71,
+   "xp": 1.73,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -157,7 +157,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.45,
+   "xp": 1.46,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -181,7 +181,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.42,
+   "xp": 1.44,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -193,7 +193,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.14,
+   "xp": 1.13,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -205,7 +205,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.07,
+   "xp": 1.06,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -217,7 +217,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.06,
+   "xp": 1.05,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -253,7 +253,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.54,
+   "xp": 0.55,
    "gegner": "EHC Red Bull München",
    "p_start": null
   }
