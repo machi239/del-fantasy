@@ -1,5 +1,5 @@
 {
- "stand": "08.12.2026 06:03",
+ "stand": "08.12.2026 23:21",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -7,62 +7,6 @@
   "unibet"
  ],
  "spiele": {
-  "11-5": {
-   "spiel": "Kölner Haie - Krefeld Pinguine",
-   "beginn": "08.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.623,
-   "p_draw60": 0.189,
-   "p_away60": 0.188,
-   "p_home_inkl_ot": 0.734,
-   "total": 6.02
-  },
-  "9-8": {
-   "spiel": "Pinguins Bremerhaven - Grizzlys Wolfsburg",
-   "beginn": "08.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.572,
-   "p_draw60": 0.203,
-   "p_away60": 0.225,
-   "p_home_inkl_ot": 0.683,
-   "total": 5.78
-  },
-  "1-15": {
-   "spiel": "ERC Ingolstadt - Schwenninger Wild Wings",
-   "beginn": "08.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.516,
-   "p_draw60": 0.212,
-   "p_away60": 0.272,
-   "p_home_inkl_ot": 0.631,
-   "total": 6.15
-  },
-  "6-14": {
-   "spiel": "Straubing Tigers - Nürnberg Ice Tigers",
-   "beginn": "08.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.469,
-   "p_draw60": 0.221,
-   "p_away60": 0.31,
-   "p_home_inkl_ot": 0.588,
-   "total": 5.93
-  },
   "44-13": {
    "spiel": "Löwen Frankfurt - Augsburger Panther",
    "beginn": "09.12.2026 19:30",
@@ -71,11 +15,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.303,
-   "p_draw60": 0.224,
-   "p_away60": 0.472,
-   "p_home_inkl_ot": 0.409,
-   "total": 5.82
+   "p_home60": 0.294,
+   "p_draw60": 0.222,
+   "p_away60": 0.484,
+   "p_home_inkl_ot": 0.4,
+   "total": 5.73
   },
   "3-7": {
    "spiel": "Eisbären Berlin - Iserlohn Roosters",
@@ -99,11 +43,24 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.44,
-   "p_draw60": 0.221,
-   "p_away60": 0.339,
-   "p_home_inkl_ot": 0.555,
+   "p_home60": 0.449,
+   "p_draw60": 0.222,
+   "p_away60": 0.329,
+   "p_home_inkl_ot": 0.568,
    "total": 5.87
+  },
+  "14-1": {
+   "spiel": "Nürnberg Ice Tigers - ERC Ingolstadt",
+   "beginn": "10.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle",
+    "unibet"
+   ],
+   "p_home60": 0.46,
+   "p_draw60": 0.22,
+   "p_away60": 0.32,
+   "p_home_inkl_ot": 0.577,
+   "total": 6.1
   }
  }
 }
