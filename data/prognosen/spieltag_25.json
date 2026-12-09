@@ -1,9 +1,9 @@
 {
  "spieltag": 25,
  "deadline": "Thu 10.12.2026 19:30",
- "erstellt": "08.12.2026 23:40",
+ "erstellt": "09.12.2026 02:53",
  "pucks": 60,
- "xp_gesamt": 33.6,
+ "xp_gesamt": 33.1,
  "aufstellung": [
   {
    "spieler_id": 4319,
@@ -13,7 +13,7 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": false,
-   "xp": 2.78,
+   "xp": 2.29,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": 1.0
   },
