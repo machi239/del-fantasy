@@ -1,5 +1,5 @@
 {
- "stand": "08.12.2026 23:21",
+ "stand": "09.12.2026 02:52",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -61,6 +61,18 @@
    "p_away60": 0.32,
    "p_home_inkl_ot": 0.577,
    "total": 6.1
+  },
+  "8-6": {
+   "spiel": "Grizzlys Wolfsburg - Straubing Tigers",
+   "beginn": "11.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle"
+   ],
+   "p_home60": 0.37,
+   "p_draw60": 0.243,
+   "p_away60": 0.387,
+   "p_home_inkl_ot": 0.49,
+   "total": 5.77
   }
  }
 }
