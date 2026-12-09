@@ -1,10 +1,10 @@
 {
  "spieltag": 25,
  "availability": {
-  "2804": 1,
+  "2804": 0.5,
   "1753": 0,
   "4308": 1,
-  "1704": 1,
+  "1704": 0.5,
   "3391": 1,
   "1790": 0,
   "1763": 0,
@@ -66,7 +66,7 @@
   "486": 0.5,
   "1430": 1,
   "4897": 1,
-  "4336": 1,
+  "4336": 0.5,
   "1887": 1,
   "3424": 1,
   "1594": 1,
@@ -80,13 +80,13 @@
   "3528": 0.5,
   "3553": 0.5,
   "1644": 1,
-  "4243": 0.5,
+  "4243": 0,
   "2172": 1,
   "1678": 1,
   "1799": 1,
   "3569": 0,
   "550": 1,
-  "3309": 1,
+  "3309": 0,
   "4324": 1,
   "2194": 0,
   "4349": 1,
@@ -108,7 +108,7 @@
   "506": 0,
   "3410": 1,
   "2209": 0,
-  "2121": 1,
+  "2121": 0,
   "4318": 1,
   "1811": 1,
   "3557": 0,
@@ -134,7 +134,7 @@
   "1684": 1,
   "597": 0.5,
   "3560": 1,
-  "3559": 0.5,
+  "3559": 0,
   "4160": 0,
   "4312": 1,
   "3072": 1,
@@ -145,7 +145,7 @@
   "3581": 0,
   "102": 1,
   "4342": 1,
-  "4347": 1,
+  "4347": 0.5,
   "1211": 1,
   "3593": 1,
   "2351": 1,
@@ -153,7 +153,7 @@
   "1451": 1,
   "2468": 0,
   "3432": 0,
-  "3433": 0.5,
+  "3433": 0,
   "3567": 1,
   "1985": 1,
   "500": 1,
@@ -168,7 +168,7 @@
   "1896": 0,
   "1998": 1,
   "2090": 1,
-  "3592": 0.5,
+  "3592": 0,
   "3594": 1,
   "3870": 1,
   "4321": 1,
@@ -216,7 +216,7 @@
   "115": 1,
   "2131": 1,
   "3307": 1,
-  "4325": 0.5,
+  "4325": 0,
   "139": 1,
   "3600": 1,
   "2816": 1,
@@ -244,7 +244,7 @@
   "1580": 0,
   "1750": 1,
   "1785": 1,
-  "2874": 0.5,
+  "2874": 1,
   "2888": 1,
   "3704": 1,
   "4143": 0,
@@ -263,29 +263,29 @@
   "3426": 1,
   "3446": 1,
   "4142": 1,
-  "4326": 1,
+  "4326": 0,
   "4327": 1,
   "4328": 1,
   "4329": 1,
   "3556": 1,
   "1347": 1,
   "1547": 1,
-  "1585": 1,
+  "1585": 0,
   "1615": 1,
-  "1795": 1,
+  "1795": 0.5,
   "3546": 1,
   "4149": 1,
   "4171": 1,
   "1079": 1,
   "2689": 1,
-  "1346": 0.5,
+  "1346": 1,
   "1339": 1,
   "3407": 1,
   "1681": 0,
   "1836": 1,
   "3851": 0,
   "4260": 1,
-  "1705": 0.5,
+  "1705": 1,
   "4337": 1,
   "2605": 1,
   "1762": 0,
@@ -296,44 +296,105 @@
   "2028": 0.5,
   "3597": 1,
   "2387": 0,
-  "2113": 0.5,
-  "4314": 0.5,
-  "3476": 0.5,
+  "2113": 0,
+  "4314": 0,
+  "3476": 0,
   "1425": 0.5,
   "1796": 1,
   "546": 1,
-  "3584": 0.5
+  "3584": 1,
+  "3465": 0,
+  "4346": 0.5,
+  "2020": 0.5
  },
- "goalie_start": {},
- "notizen": {},
+ "goalie_start": {
+  "599": 0.85,
+  "4347": 0.1,
+  "1459": 0.7,
+  "2351": 0.3,
+  "4154": 0.7,
+  "2831": 0.3,
+  "1069": 0.6,
+  "4312": 0.4,
+  "416": 0.75,
+  "157": 0.25,
+  "4319": 0.95,
+  "1547": 0.7,
+  "1451": 0.3,
+  "102": 0.6,
+  "4342": 0.4,
+  "4338": 0.7,
+  "1825": 0.3,
+  "516": 0.85,
+  "4157": 0.15,
+  "1211": 0.85,
+  "1594": 0.75,
+  "3424": 0.25,
+  "500": 0.5,
+  "1985": 0.5
+ },
+ "notizen": {
+  "1704": "Laut Nordsee-Zeitung krank, fehlte am 08.12.",
+  "1795": "Wejse (Kapitän) musste am 08.12. im 2. Drittel verletzt raus, Diagnose offen",
+  "2028": "Fehlte 06. und 08.12. ohne genannten Grund",
+  "1425": "Am 06.12. krank, laut dpa (07.12.) evtl. am 09.12. wieder dabei",
+  "88": "Fehlte 06. und 08.12., Grund unbekannt",
+  "1674": "Fehlte zuletzt, Grund unbekannt",
+  "2202": "Fehlte 06. und 08.12., Grund unbekannt",
+  "2019": "Fehlte zuletzt, Grund unbekannt",
+  "1611": "Fehlte am 06.12. in Krefeld, Grund unbekannt",
+  "1404": "Fehlte am 06.12. in Krefeld, Grund unbekannt",
+  "1525": "Fehlte am 06.12. in Krefeld, Grund unbekannt",
+  "597": "Am 08.12. als 'Extra' (überzählig) geführt",
+  "426": "Am 08.12. als 'Extra' (überzählig) geführt",
+  "528": "Oberkörper, laut eishockeynews Einsatz fraglich",
+  "4336": "Angeschlagen, Einsatz fraglich",
+  "2804": "Krank, laut eishockeynews Einsatz unwahrscheinlich; fehlte 08.12.",
+  "4346": "Krank, fehlte 08.12.",
+  "2020": "Krank, Einsatz unwahrscheinlich",
+  "4347": "Krank, Treutle startete 06. und 08.12.",
+  "3418": "Am 08.12. beim Schussblock im Gesicht getroffen, Status offen",
+  "3122": "Am 08.12. ohne Eiszeit",
+  "2121": "Verletzt seit 03.12. (Augsburg), fehlte 06. und 08.12.",
+  "4342": "Bick startete 06. und 08.12. (97,3 % gegen Köln)",
+  "1459": "Williams startete am 08.12.; Stettmer zuvor fünfmal in Folge"
+ },
  "risiken": [
   {
-   "text": "Tobias Krestan (Berlin) und Timo Kose (Frankfurt) fehlen ab Mittwoch. Beide sind für die U20-WM-Vorbereitung nominiert, Lehrgang ab 09.12. in Hügelsheim, ab 12.12. in Kanada, WM 26.12.–05.01.; betrifft auch Griva, Stocker (Berlin), Fabio Kose (Frankfurt). Händel, Späth (Köln), Bleicher (Straubing), Hempel (Schwenningen), Willhöft (Wolfsburg) fehlen spätestens ab 09.12., Dienstag offen.",
+   "text": "Jatkola (Krefeld) ist als Starter unsicher. Bick spielte 06. und 08.12. und hielt beim 4:1 in Köln 36 von 37 Schüssen; Startchance Jatkola gegen Frankfurt nur etwa 40 %. Alternative gleichen Preises: Felix Brückmann (Köln, 2 Pucks, Start ca. 85 %, gegen Augsburg).",
+   "schwer": true
+  },
+  {
+   "text": "Roman Kechter (Bremerhaven) ist krank. Fehlte am 08.12. laut Nordsee-Zeitung krankheitsbedingt, Einsatz am 11.12. in Iserlohn offen.",
+   "schwer": false
+  },
+  {
+   "text": "U20-Spieler fehlen bis Anfang Januar. Ab 09.12. Lehrgang, WM 26.12.–05.01.: Krestan, Griva, Stocker (Berlin), Fabio und Timo Kose (Frankfurt), Händel, Späth (Köln), Bleicher (Straubing), Willhöft (Wolfsburg), Bolle, Warnecke, Becker (München), Radionovs (Iserlohn), Blumenkamp (Krefeld), Zwickl (Augsburg), Schwarz (Mannheim); Hempel (Schwenningen) an Ravensburg verliehen.",
    "schwer": true,
    "bis": "2027-01-05"
   },
   {
-   "text": "Ty Ronning (Berlin) fällt aus. Kopfverletzung nach Sturz am 04.12. in Nürnberg, genäht, laut eishockeynews (05.12.) aus dem Krankenhaus entlassen; fehlte am 06.12., Dauer offen. Barratt (Nürnberg) dafür drei Spiele gesperrt.",
+   "text": "Ty Ronning (Berlin) fällt weiter aus. Kopfverletzung vom 04.12., laut eishockeynews Einsatz unwahrscheinlich; Eric Mik nach Krankheit evtl. am 09.12. zurück, Kretzschmar vor Rückkehr.",
    "schwer": false,
    "bis": "2026-12-20"
   },
   {
-   "text": "Colt Conrad (Bremerhaven) fällt drei bis vier Wochen aus. Laut Nordsee-Zeitung vom 01.12.; Friesen fehlte am 06.12. erneut ohne Grund.",
+   "text": "Colt Conrad (Bremerhaven) fällt drei bis vier Wochen aus. Laut Nordsee-Zeitung vom 01.12.; Friesen spielte am 08.12. wieder.",
    "schwer": false,
    "bis": "2026-12-27"
   },
   {
-   "text": "Köln weiter ohne Tyrväinen und Austin. Laut Haie-Liveticker 06.12. Tyrväinen verletzt, Austin krank; Brückmann hielt 96 % beim 4:1 in Berlin.",
+   "text": "Köln weiter ohne Tyrväinen und Austin. Beide fehlten auch beim 1:4 gegen Krefeld am 08.12. (Tyrväinen angeschlagen, Austin krank); Brückmann hielt nur 14 von 17 Schüssen.",
    "schwer": false,
    "bis": "2026-12-13"
   },
   {
-   "text": "Bremerhaven weiter ohne Reinwald und Bettahar. Verlic, Boos und Washkurak spielten am 04.12., Friesen fehlte zum zweiten Mal ohne Grund.",
-   "schwer": false,
-   "bis": "2026-12-13"
+   "text": "Bremerhaven ohne Max Görtz für Wochen. Görtz verdrehte sich am 08.12. das Knie (laut Sportdirektor Furchner 'wochenlang'), Kapitän Wejse ebenfalls verletzt raus, Kechter krank; dazu Reinwald, Bettahar, Conrad, Roßmy, Rausch, Krämmer.",
+   "schwer": true,
+   "bis": "2027-01-10"
   },
   {
-   "text": "Straubing weiter ohne Kersten, Leonhardt und Torhüter Bugl. Kukuk und McKenzie fehlten am 03.12. ohne Grund, Varejcka wieder fit.",
+   "text": "Straubing weiter ohne Kersten, Leonhardt, J.-C. Beaudin und Torhüter Bugl. McKenzie fehlte am 08.12. erneut ohne Grund, Alex Green am 08.12. im Gesicht getroffen; Elynuik-Hattrick beim 4:2 gegen Nürnberg.",
    "schwer": false,
    "bis": "2026-12-13"
   },
@@ -398,9 +459,9 @@
    "bis": "2026-12-31"
   },
   {
-   "text": "Maksim Matushkin (Frankfurt) fällt weiter aus. Unterkörperverletzung; laut Radio Frankfurt (27.11.) Rückkehr schon im Dezember möglich.",
+   "text": "Maksim Matushkin (Frankfurt) fällt weiter aus. Unterkörperverletzung; laut eishockeynews noch bis Februar, Frankfurter Vorschau (08.12.): Biro, Matushkin, Wirt fehlen weiter.",
    "schwer": false,
-   "bis": "2026-12-31"
+   "bis": "2027-01-26"
   },
   {
    "text": "Rio Kaiser (München) fällt bis Anfang 2027 aus. Unterkörperverletzung, zugezogen beim Einsatz für Riessersee, Meldung vom 30.10.",
@@ -433,8 +494,8 @@
    "bis": "2027-02-28"
   },
   {
-   "text": "Jakob Ustorf (Nürnberg) fällt auf unbestimmte Zeit aus. Oberkörperverletzung, fehlte auch am 04.12.; Merkl und Nikolaus Heigl fehlten ebenfalls.",
-   "schwer": false,
+   "text": "Nürnberg mit Krankheitswelle. Laut eishockeynews Janett, Jakob Weber, Dufour und Eham krank, dazu Ustorf verletzt und Barratt am 10.12. letztmals gesperrt; am 08.12. nur neun Stürmer, Treutle wahrscheinlicher Starter gegen Ingolstadt.",
+   "schwer": true,
    "bis": "2026-12-13"
   },
   {
@@ -443,26 +504,94 @@
    "bis": "2026-12-13"
   },
   {
+   "text": "Ingolstadt wechselte am 08.12. den Torhüter. Devin Williams startete statt Stettmer (vorher fünf Starts in Folge); für Nürnberg am 10.12. ist Stettmer wahrscheinlicher, aber nicht sicher.",
+   "schwer": false
+  },
+  {
+   "text": "Mannheim fehlten in Krefeld Gawanke, Schütz und Ehl. Gründe nicht veröffentlicht; Mattinen, Reichel und Nieleck spielten am 06.12.",
+   "schwer": false
+  },
+  {
    "text": "Evan Barratt gesperrt. 3 Spiel(e) laut DEL-Strafbank (gemeldet 2026-12-05), letztes gesperrtes Spiel am 2026-12-10.",
    "schwer": true
   }
  ],
  "quellen": [
   {
-   "titel": "PENNY DEL Boxscore Köln – Krefeld 08.12. (noch leer)",
+   "titel": "PENNY DEL Boxscore Köln – Krefeld 08.12.",
    "url": "https://www.penny-del.org/statistik/spieldetails/08122026_koelner-haie_gg_krefeld-pinguine_4553/boxscore"
   },
   {
-   "titel": "PENNY DEL Boxscore Bremerhaven – Wolfsburg 08.12. (noch leer)",
-   "url": "https://www.penny-del.org/statistik/spieldetails/08122026_pinguins-bremerhaven_gg_grizzlys-wolfsburg_4554/boxscore"
+   "titel": "PENNY DEL Boxscore Straubing – Nürnberg 08.12.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/08122026_straubing-tigers_gg_nuernberg-ice-tigers_4556/boxscore"
   },
   {
-   "titel": "PENNY DEL Boxscore Ingolstadt – Schwenningen 08.12. (noch leer)",
+   "titel": "PENNY DEL Boxscore Ingolstadt – Schwenningen 08.12.",
    "url": "https://www.penny-del.org/statistik/spieldetails/08122026_erc-ingolstadt_gg_schwenninger-wild-wings_4555/boxscore"
   },
   {
-   "titel": "PENNY DEL Boxscore Straubing – Nürnberg 08.12. (noch leer)",
-   "url": "https://www.penny-del.org/statistik/spieldetails/08122026_straubing-tigers_gg_nuernberg-ice-tigers_4556/boxscore"
+   "titel": "PENNY DEL Boxscore Bremerhaven – Wolfsburg 08.12.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/08122026_pinguins-bremerhaven_gg_grizzlys-wolfsburg_4554/boxscore"
+  },
+  {
+   "titel": "PENNY DEL Boxscore Krefeld – Mannheim 06.12.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/06122026_krefeld-pinguine_gg_adler-mannheim_4547/boxscore"
+  },
+  {
+   "titel": "Straubing: Elynuik-Hattrick, 4:2 gegen Nürnberg (08.12.)",
+   "url": "https://www.straubing-tigers.de/elynuik-hattrick-beendet-negativserie-tigers-schlagen-nuernberg-mit-42/"
+  },
+  {
+   "titel": "Fischtown Pinguins: Bitteres Shootout-Aus (08.12.)",
+   "url": "https://fischtown-pinguins.de/bitteres-shootout-aus-nach-nordderby-krimi/"
+  },
+  {
+   "titel": "Nordsee-Zeitung: Heimserie gerissen (08.12.)",
+   "url": "https://www.nordsee-zeitung.de/sport/die-heimserie-ist-gerissen-pinguins-verlieren-das-nordderby-436471.html"
+  },
+  {
+   "titel": "buten un binnen: Pinguins verlieren Nordduell",
+   "url": "https://www.butenunbinnen.de/sport/eishockey-del-pinguins-wolfsburg-120.html"
+  },
+  {
+   "titel": "Krefeld Pinguine: Derbysieg (09.12.)",
+   "url": "https://krefeld-pinguine.de/news/derbysieg-krefeld-gewinnt-auf-dem-eis-und-auf-den-raengen/"
+  },
+  {
+   "titel": "Kölner Haie: 1:4 im NRW-Duell (09.12.)",
+   "url": "https://www.haie.de/news/24-14-im-nrw-duell-haie-unterliegen-krefeld/"
+  },
+  {
+   "titel": "Wild Wings: Zu wenig daraus gemacht (08.12.)",
+   "url": "https://www.schwenninger-wildwings.de/spielbericht/zu-wenig-daraus-gemacht/"
+  },
+  {
+   "titel": "Adler Mannheim: Spitzenspiel, Landesduell und Platzkampf (08.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/spitzenspiel-landesduell-und-platzkampf"
+  },
+  {
+   "titel": "Tagesspiegel/dpa: Eisbären auf dem Zahnfleisch (07.12.)",
+   "url": "https://www.tagesspiegel.de/berlin/dpa-deutsche-eishockey-liga-eisbaren-auf-dem-zahnfleisch-versuchen-spieler-zu-finden-16377166.html"
+  },
+  {
+   "titel": "Löwen Frankfurt: Vorschau Augsburg (08.12.)",
+   "url": "https://www.loewen-frankfurt.de/saison/aktuelles/details/vorschau-loewen-frankfurt-augsburger-panther-dezember"
+  },
+  {
+   "titel": "Red Bull München: Vorschau 24. Spieltag Mannheim",
+   "url": "https://www.redbullmuenchen.de/de/news/del-vorschau-24-spieltag-red-bull-muenchen-zu-gast-bei-den-adler-mannheim"
+  },
+  {
+   "titel": "Grizzlys: Bremerhaven nach Penalties niedergerungen",
+   "url": "https://www.grizzlys.de/news_2874.html"
+  },
+  {
+   "titel": "petzpowerplay: DEL-Verletzungsreport (03.12.)",
+   "url": "https://petzpowerplay.de/del-verletzungsreport"
+  },
+  {
+   "titel": "Oddsportal: DEL-Quoten (Freitagsspiele noch ohne Quoten)",
+   "url": "https://www.oddsportal.com/hockey/germany/del/"
   },
   {
    "titel": "Haie: NRW-Duell gegen Krefeld (Vorbericht 07.12.)",
@@ -783,10 +912,6 @@
   {
    "titel": "PENNY DEL: Haie melden sich zurück (24.11.)",
    "url": "https://www.penny-del.org/news/detail/haie-melden-sich-zurueck"
-  },
-  {
-   "titel": "Oddsportal: DEL-Quoten",
-   "url": "https://www.oddsportal.com/hockey/germany/del/"
   },
   {
    "titel": "PENNY DEL Boxscore Ingolstadt – München 22.11.",
@@ -1191,682 +1316,6 @@
   {
    "titel": "EHC München Liveblog 22.11.",
    "url": "https://www.redbullmuenchen.de/de/spiel/6bhPPY3FkUR5a3R5aAqpyN/blog"
-  },
-  {
-   "titel": "ERC: Vorschau Berlin (Ausfälle)",
-   "url": "https://www.erc-ingolstadt.de/saison/erc-tritt-in-berlin-an"
-  },
-  {
-   "titel": "Straubing: Niederlage gegen Berlin",
-   "url": "https://www.straubing-tigers.de/brandt-hattrick-reicht-nicht-tigers-unterliegen-berlin-mit-46/"
-  },
-  {
-   "titel": "Presseportal Nürnberg–Bremerhaven",
-   "url": "https://www.presseportal.de/pm/147981/6395563"
-  },
-  {
-   "titel": "Sportschau Aufstellung Krefeld–Wolfsburg",
-   "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189727/krefeld-pinguine_grizzlys-wolfsburg/taktische-aufstellung"
-  },
-  {
-   "titel": "AEV: Philipp Krauß fehlt Panthern in den kommenden Wochen (23.11.)",
-   "url": "https://www.aev-panther.de/artikel/philipp-krauss-fehlt-panthern-in-den-kommenden-wochen/01a208c2-e9ca-7f64-979c-bd5467a9936f"
-  },
-  {
-   "titel": "Radio Schwaben: Panther müssen auf Philipp Krauß verzichten",
-   "url": "https://www.radioschwaben.de/panther-muessen-auf-philipp-krauss-verzichten-818202/"
-  },
-  {
-   "titel": "Eisbären: Löwen zu Gast an der Spree (23.11.)",
-   "url": "https://www.eisbaeren.de/news/detail/loewen-zu-gast-an-der-spree"
-  },
-  {
-   "titel": "Haie: Auftakt in bayrische Heimspielwoche (23.11.)",
-   "url": "https://www.haie.de/news/auftakt-in-bayrische-heimspielwoche-haie-am-dienstag-gegen-nuernberg-im-einsatz/"
-  },
-  {
-   "titel": "ERC: Auftakt in Pinguine-Woche (23.11.)",
-   "url": "https://www.erc-ingolstadt.de/saison/auftakt-in-pinguine-woche"
-  },
-  {
-   "titel": "Tipsterio: Ingolstadt – Bremerhaven Vorschau 24.11.",
-   "url": "https://tipsterio.de/sportwetten-tipps/erc-ingolstadt-vs-fischtown-pinguins-wett-tipp-prognose-24-11-2026"
-  },
-  {
-   "titel": "Tipsterio: Berlin – Frankfurt Vorschau 24.11.",
-   "url": "https://tipsterio.de/sportwetten-tipps/eisbaeren-berlin-vs-loewen-frankfurt-wett-tipp-prognose-24-11-2026"
-  },
-  {
-   "titel": "PENNY DEL Boxscore Berlin – Frankfurt",
-   "url": "https://www.penny-del.org/statistik/spieldetails/24112026_eisbaeren-berlin_gg_loewen-frankfurt_4518/boxscore"
-  },
-  {
-   "titel": "PENNY DEL Boxscore Augsburg – Krefeld",
-   "url": "https://www.penny-del.org/statistik/spieldetails/24112026_augsburger-panther_gg_krefeld-pinguine_4519/boxscore"
-  },
-  {
-   "titel": "PENNY DEL Boxscore Ingolstadt – Bremerhaven",
-   "url": "https://www.penny-del.org/statistik/spieldetails/24112026_erc-ingolstadt_gg_pinguins-bremerhaven_4520/boxscore"
-  },
-  {
-   "titel": "PENNY DEL Boxscore Straubing – Mannheim",
-   "url": "https://www.penny-del.org/statistik/spieldetails/24112026_straubing-tigers_gg_adler-mannheim_4521/boxscore"
-  },
-  {
-   "titel": "PENNY DEL Boxscore Köln – Nürnberg",
-   "url": "https://www.penny-del.org/statistik/spieldetails/24112026_koelner-haie_gg_nuernberg-ice-tigers_4522/boxscore"
-  },
-  {
-   "titel": "Straubing Tigers: Drei Spiele in sechs Tagen (24.11.)",
-   "url": "https://www.straubing-tigers.de/drei-spiele-in-sechs-tagen-tigers-treffen-auf-mannheim-koeln-und-muenchen/"
-  },
-  {
-   "titel": "Löwen Frankfurt: Vorschau Auswärts gefordert (24.11.)",
-   "url": "https://www.loewen-frankfurt.de/saison/aktuelles/details/vorschau-auswaerts-gefordert-derby-im-loewenkaefig"
-  },
-  {
-   "titel": "Eisbären Berlin Startseite",
-   "url": "https://www.eisbaeren.de/"
-  },
-  {
-   "titel": "Kölner Haie Startseite",
-   "url": "https://www.haie.de/"
-  },
-  {
-   "titel": "Sportschau Kader Berlin – Frankfurt (19. Spieltag)",
-   "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189730/eisbaeren-berlin_loewen-frankfurt/spiel-kader"
-  },
-  {
-   "titel": "Sportschau Kader Köln – Nürnberg (19. Spieltag)",
-   "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189742/koelner-haie_nuernberg-ice-tigers/spiel-kader"
-  },
-  {
-   "titel": "Sportschau Kader Straubing – Mannheim (19. Spieltag)",
-   "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189739/straubing-tigers_adler-mannheim/spiel-kader"
-  },
-  {
-   "titel": "Red Bull München: 4:2 gegen Wolfsburg, Kahun-Comeback (25.11.)",
-   "url": "https://www.redbullmuenchen.de/de/news/del-19-spieltag-ehc-red-bull-muenchen-gewinnt-gegen-die-grizzlys-wolfsburg"
-  },
-  {
-   "titel": "eishockey-online: München schlägt Wolfsburg (25.11.)",
-   "url": "https://www.eishockey-online.news/del/2026/11/25/ehc-red-bull-muenchen-laesst-sich-auch-von-wolfsburg-nicht-aufhalten-und-marschiert-weiter-richtung-tabellenspitze/"
-  },
-  {
-   "titel": "Sport1: München springt auf Platz zwei (25.11.)",
-   "url": "https://www.sport1.de/news/eishockey/del/2026/11/del-red-bull-muenchen-springt-auf-platz-zwei"
-  },
-  {
-   "titel": "Iserlohn Roosters: Rabenschwarzer Abend, 1:6 in Schwenningen (25.11.)",
-   "url": "https://iserlohn-roosters.de/2026/11/25/rabenschwarzer-abend-16-in-schwenningen/"
-  },
-  {
-   "titel": "Iserlohn Roosters: Spieltag 19 Vorschau Schwenningen",
-   "url": "https://iserlohn-roosters.de/2026/11/25/spieltag-19-roosters-schwenningen-2/"
-  },
-  {
-   "titel": "Wild Wings: Torpremieren und drei Punkte (25.11.)",
-   "url": "https://www.schwenninger-wildwings.de/spielbericht/torpremieren-und-drei-punkte/"
-  },
-  {
-   "titel": "PENNY DEL Boxscore Frankfurt – Mannheim 26.11. (noch leer)",
-   "url": "https://www.penny-del.org/statistik/spieldetails/26112026_loewen-frankfurt_gg_adler-mannheim_4525/boxscore"
-  },
-  {
-   "titel": "Löwen Frankfurt: Vorschau Derby im Löwenkäfig (24.11.)",
-   "url": "https://www.loewen-frankfurt.de/saison/aktuelles/details/vorschau-auswaerts-gefordert-derby-im-loewenkaefig"
-  },
-  {
-   "titel": "PENNY DEL Aufstellung Frankfurt – Mannheim 26.11. (noch leer)",
-   "url": "https://www.penny-del.org/statistik/spieldetails/26112026_loewen-frankfurt_gg_adler-mannheim_4525/lineup"
-  },
-  {
-   "titel": "Löwen Frankfurt: Liveticker",
-   "url": "https://www.loewen-frankfurt.de/live/live-ticker"
-  },
-  {
-   "titel": "Wild Wings: Vier Reihen haben ihren Wert (26.11.)",
-   "url": "https://www.schwenninger-wildwings.de/aktuell/vier-reihen-haben-ihren-wert/"
-  },
-  {
-   "titel": "Schwäbische: Wild Wings zerlegen Iserlohn mit 6:1",
-   "url": "https://www.schwaebische.de/sport/regionalsport/wild-wings-zerlegen-iserlohn-cornel-trifft-doppelt-gegen-ex-klub-5039398"
-  },
-  {
-   "titel": "Iserlohn Roosters: Spieltag 20 Roosters vs. München",
-   "url": "https://iserlohn-roosters.de/2026/11/27/spieltag-20-roosters-vs-muenchen/"
-  },
-  {
-   "titel": "Radio MK: Iserlohn Roosters in Schwenningen gefordert",
-   "url": "https://www.radiomk.de/artikel/iserlohn-roosters-in-schwenningen-gefordert-2815858"
-  },
-  {
-   "titel": "eishockey.info: Kreuzbandverletzung bei Julian Chrobot",
-   "url": "https://www.eishockey.info/eishockey/del/story/kreuzbandverletzung-bei-julian-chrobot/61852"
-  },
-  {
-   "titel": "petzpowerplay: DEL Verletzungsreport",
-   "url": "https://petzpowerplay.de/del-verletzungsreport"
-  },
-  {
-   "titel": "Red Bull München: Vorschau 20. Spieltag Iserlohn",
-   "url": "https://www.redbullmuenchen.de/de/news/del-vorschau-20-spieltag-red-bull-muenchen-zu-gast-bei-iserlohn-roosters"
-  },
-  {
-   "titel": "Straubing: 2:1 n. P. in Mannheim (24.11.)",
-   "url": "https://www.straubing-tigers.de/straubing-tigers-ringen-adler-mannheim-mit-21-n-p-nieder/"
-  },
-  {
-   "titel": "Kölner Haie: Gamecenter Köln–Nürnberg 24.11.",
-   "url": "https://haie.de/gamecenter/kec-vs-nit-24-11-2026/?tab=liveticker"
-  },
-  {
-   "titel": "Kölner Haie: Vorschau Straubing",
-   "url": "https://www.haie.de/news/heimspiel-gegen-straubing-kec-trifft-freitagabend-vor-17-500-fans-auf-die-tigers/"
-  },
-  {
-   "titel": "ERC Ingolstadt: ERC verliert Torspektakel",
-   "url": "https://www.erc-ingolstadt.de/saison/erc-verliert-torspektakel"
-  },
-  {
-   "titel": "eishockeynews: Nürnberg stoppt Bremerhavens Serie",
-   "url": "https://www.eishockeynews.de/artikel/13-tore-spektakel-im-oberbayern-derby-nuernberg-stoppt-bremerhavens-serie-1273810"
-  },
-  {
-   "titel": "Löwen Frankfurt: Löwen ohne Chance gegen Mannheim (26.11.)",
-   "url": "https://www.loewen-frankfurt.de/saison/aktuelles/details/loewen-ohne-chance-gegen-mannheim"
-  },
-  {
-   "titel": "Adler Mannheim: Auch in Frankfurt ohne Gegentor (26.11.)",
-   "url": "https://www.adler-mannheim.de/aktuelles/2026/11/auch-in-frankfurt-ohne-gegentor"
-  },
-  {
-   "titel": "Adler Mannheim: Performance-Check Frankfurt",
-   "url": "https://www.adler-mannheim.de/aktuelles/2026/11/performance-check-loewen-frankfurt"
-  },
-  {
-   "titel": "Wochenblatt-Reporter: Calce-Abgang und 4:0-Derbysieg",
-   "url": "https://www.wochenblatt-reporter.de/mannheim/c-sport/adler-mannheim-dem-abgang-von-max-calce-in-die-ohl-folgt-der-40-derbysieg-in-frankfurt_a951719"
-  },
-  {
-   "titel": "RNZ: Adler verlieren gegen Straubing im Penaltyschießen (24.11.)",
-   "url": "https://www.rnz.de/sport/sportregional_artikel,-Adler-Mannheim-gegen-Straubing-Adler-verlieren-gegen-die-Tigers-im-Penaltyschiessen-Abgang-von-Max-_arid,2493156.html"
-  },
-  {
-   "titel": "Eisbären: Retro-Spiel in der Fuggerstadt (Vorschau)",
-   "url": "https://www.eisbaeren.de/news/detail/retro-spiel-in-der-fuggerstadt"
-  },
-  {
-   "titel": "Radio Frankfurt: Bidoul nach Memmingen, Biro fällt auf unbestimmte Zeit aus",
-   "url": "https://radiofrankfurt.de/loewen-frankfurt-bidoul-geht-nach-memmingen-biro-faellt-auf-unbestimmte-zeit-aus/"
-  },
-  {
-   "titel": "face-off.nl: Mannheim sloopt Frankfurt",
-   "url": "https://www.face-off.nl/2026/11/27/mannheim-sloopt-frankfurt/"
-  },
-  {
-   "titel": "Fischtown Pinguins: Späte Antwort bringt Auswärtspunkt (24.11.)",
-   "url": "https://fischtown-pinguins.de/spaete-antwort-bringt-einen-auswaertspunkt/"
-  },
-  {
-   "titel": "Fischtown Pinguins: Weitere Hiobsbotschaften",
-   "url": "https://fischtown-pinguins.de/weitere-hiobsbotschaften-fuer-die-pinguins-keean-washkurak-verstaerkt-fischtown/"
-  },
-  {
-   "titel": "Eisbären: Hoher Auswärtssieg in der Brechtstadt (27.11.)",
-   "url": "https://www.eisbaeren.de/news/detail/hoher-auswaertssieg-in-der-brechtstadt"
-  },
-  {
-   "titel": "sport1: Eisbären-Stürmer Veilleux fällt langfristig aus",
-   "url": "https://www.sport1.de/news/eishockey/del/2026/11/del-eisbaeren-stuermer-veilleux-faellt-langfristig-aus"
-  },
-  {
-   "titel": "eishockeynews: Veilleux fällt langfristig aus",
-   "url": "https://www.eishockeynews.de/artikel/bei-kantersieg-verletzt-eisbaeren-stuermer-veilleux-faellt-langfristig-aus-1275655"
-  },
-  {
-   "titel": "eishockeynews: Die Verletztenliste der DEL",
-   "url": "https://eishockeynews.de/artikel/die-verletztenliste-der-deutschen-eishockey-liga-1270796"
-  },
-  {
-   "titel": "eishockey-online: Ty Ronning bald in den Bergen?",
-   "url": "https://www.eishockey-online.news/del/2026/11/27/ty-ronning-bald-in-den-bergen/"
-  },
-  {
-   "titel": "buten un binnen: Pinguins schlagen Schwenningen (27.11.)",
-   "url": "https://www.butenunbinnen.de/sport/eishockey-fischtown-pinguins-schwenningen-del-spielbericht-100.html"
-  },
-  {
-   "titel": "RNZ: Ungefährdeter Derbysieg in Frankfurt (26.11.)",
-   "url": "https://www.rnz.de/sport/sportregional_artikel,-Adler-Mannheim-bei-den-Frankfurter-Loewen-Kurpfaelzern-gelingt-ein-ungefaehrdeter-Derbysieg-_arid,2494691.html"
-  },
-  {
-   "titel": "AEV: Duell der Traditionsclubs (27.11.)",
-   "url": "https://www.aev-panther.de/artikel/duell-der-traditionsclubs-im-ausverkauften-cfs/01a218b2-cafc-78f8-b359-4cab3df2ddc0"
-  },
-  {
-   "titel": "Haie-Liveticker KEC–STR 27.11.",
-   "url": "https://www.haie.de/gamecenter/kec-vs-str-27-11-2026/?tab=liveticker"
-  },
-  {
-   "titel": "Haie: Russell entscheidet die Verlängerung",
-   "url": "https://www.haie.de/news/20-russell-entscheidet-die-verlaengerung-haie-gewinnen-32-gegen-straubing/"
-  },
-  {
-   "titel": "ERC: Daheim gegen DEL-Rückkehrer (26.11.)",
-   "url": "https://www.erc-ingolstadt.de/saison/daheim-gegen-del-rueckkehrer"
-  },
-  {
-   "titel": "ERC: Zwei Unterzahltore zum Sieg (27.11.)",
-   "url": "https://www.erc-ingolstadt.de/saison/zwei-unterzahltore-zum-sieg"
-  },
-  {
-   "titel": "RBM: Red Bulls holen einen Punkt in Iserlohn (27.11.)",
-   "url": "https://www.redbullmuenchen.de/de/news/del-20-spieltag-ehc-red-bull-muenchen-verliert-gegen-iserlohn-roosters"
-  },
-  {
-   "titel": "RBM: Gage Quinney wechselt nach München",
-   "url": "https://www.redbullmuenchen.de/de/news/gage-quinney-wechselt-zum-ehc-red-bull-muenchen"
-  },
-  {
-   "titel": "Straubing Tigers: Tigers nehmen einen Punkt aus Köln mit (27.11.)",
-   "url": "https://www.straubing-tigers.de/tigers-nehmen-einen-punkt-aus-koeln-mit/"
-  },
-  {
-   "titel": "PENNY DEL Boxscore Wolfsburg–Nürnberg 27.11.",
-   "url": "https://www.penny-del.org/statistik/spieldetails/27112026_grizzlys-wolfsburg_gg_nuernberg-ice-tigers_4531/boxscore"
-  },
-  {
-   "titel": "PENNY DEL Boxscore Ingolstadt–Krefeld 27.11.",
-   "url": "https://www.penny-del.org/statistik/spieldetails/27112026_erc-ingolstadt_gg_krefeld-pinguine_4529/boxscore"
-  },
-  {
-   "titel": "PENNY DEL Boxscore Iserlohn–München 27.11.",
-   "url": "https://www.penny-del.org/statistik/spieldetails/27112026_iserlohn-roosters_gg_ehc-red-bull-muenchen_4530/boxscore"
-  },
-  {
-   "titel": "Füchse Duisburg: Füchse in Erfurt mit 2 Rückkehrern",
-   "url": "https://fuechse-duisburg.de/news/fuechse-in-erfurt-mit-2-rueckkehrern/"
-  },
-  {
-   "titel": "Krefeld Pinguine: Powerplay-Pannen (27.11.)",
-   "url": "https://krefeld-pinguine.de/news/powerplay-pannen-bringen-pinguine-um-verdiente-punkte/"
-  },
-  {
-   "titel": "Löwen Frankfurt: Bidoul-Vertragsauflösung und Verletzungsupdate (27.11.)",
-   "url": "https://www.loewen-frankfurt.de/saison/aktuelles/details/loewen-frankfurt-und-philipp-bidoul-einigen-sich-auf-vertragsaufloesung"
-  },
-  {
-   "titel": "hessenschau: Bei den Löwen rumort es (25.11.)",
-   "url": "https://www.hessenschau.de/sport/eishockey/bei-den-loewen-frankfurt-rumort-es-vor-dem-derby-gegen-mannheim-v1,lowen-pleiten-ohne-ende-100.html"
-  },
-  {
-   "titel": "ran: Ticker Frankfurt–Mannheim 26.11.",
-   "url": "https://ran.joyn.de/sports/ticker/ma12189751-loewen-frankfurt-adler-mannheim"
-  },
-  {
-   "titel": "Wild Wings: Zu wenig Durchschlagskraft (27.11.)",
-   "url": "https://www.schwenninger-wildwings.de/spielbericht/zu-wenig-durchschlagskraft/"
-  },
-  {
-   "titel": "Schwäbische: Wild Wings ohne Biss",
-   "url": "https://www.schwaebische.de/regional/zollernalb/wild-wings-ohne-biss-bremerhaven-laesst-schwenningen-keine-chance-5044835"
-  },
-  {
-   "titel": "BZ via newslocker: Grizzlys vorerst ohne Tyler Morley",
-   "url": "https://www.newslocker.com/de-de/region/braunschweig/nach-bsem-check-in-mnchen-grizzlys-mssen-vorerst-auf-tyler-morley-verzichten/"
-  },
-  {
-   "titel": "ran: Ticker Wolfsburg–Nürnberg 27.11.",
-   "url": "https://ran.joyn.de/sports/ticker/ma12189769-grizzlys-wolfsburg-nuernberg-ice-tigers"
-  },
-  {
-   "titel": "MagentaSport-Pressemitteilung 20. Spieltag",
-   "url": "https://www.presseportal.de/pm/147981/6399594"
-  },
-  {
-   "titel": "tipsterio: Vorschau Nürnberg–Frankfurt 29.11.",
-   "url": "https://tipsterio.de/sportwetten-tipps/nuernberg-ice-tigers-vs-loewen-frankfurt-wett-tipp-prognose-29-11-2026"
-  },
-  {
-   "titel": "PENNY DEL Aufstellung Mannheim – Augsburg 29.11.2026",
-   "url": "https://www.penny-del.org/statistik/spieldetails/29112026_adler-mannheim_gg_augsburger-panther_4535/lineup"
-  },
-  {
-   "titel": "PENNY DEL Aufstellung Köln – Ingolstadt 29.11.2026",
-   "url": "https://www.penny-del.org/statistik/spieldetails/29112026_koelner-haie_gg_erc-ingolstadt_4532/lineup"
-  },
-  {
-   "titel": "Red Bulls feiern Derbysieg gegen Straubing (29.11.)",
-   "url": "https://www.redbullmuenchen.de/de/news/del-21-spieltag-ehc-red-bull-muenchen-gewinnt-gegen-straubing-tigers"
-  },
-  {
-   "titel": "Straubing: Keine Punkte in der Landeshauptstadt (29.11.)",
-   "url": "https://www.straubing-tigers.de/keine-punkte-in-der-landeshauptstadt-straubing-tigers-unterliegen-mit-04-in-muenchen/"
-  },
-  {
-   "titel": "ERC: Drei Punkte in Köln (29.11.)",
-   "url": "https://www.erc-ingolstadt.de/saison/drei-punkte-in-koeln?from=news"
-  },
-  {
-   "titel": "ERC: Daheim gegen DEL-Rückkehrer",
-   "url": "https://www.erc-ingolstadt.de/saison/daheim-gegen-del-rueckkehrer?from=news"
-  },
-  {
-   "titel": "sportschau: Aufstellung Köln–Ingolstadt",
-   "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189772/koelner-haie_erc-ingolstadt/taktische-aufstellung"
-  },
-  {
-   "titel": "sportschau: Aufstellung Nürnberg–Frankfurt",
-   "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189781/nuernberg-ice-tigers_loewen-frankfurt/taktische-aufstellung"
-  },
-  {
-   "titel": "sportschau: Aufstellung Krefeld–Iserlohn",
-   "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189787/krefeld-pinguine_iserlohn-roosters/taktische-aufstellung"
-  },
-  {
-   "titel": "sportschau: Aufstellung Schwenningen–Wolfsburg",
-   "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189790/schwenninger-wild-wings_grizzlys-wolfsburg/taktische-aufstellung"
-  },
-  {
-   "titel": "Iserlohn: Erster Auswärtssieg der Saison (29.11.)",
-   "url": "https://iserlohn-roosters.de/2026/11/29/mit-dem-noetigen-quaentchen-glueck-erster-auswaertssieg-der-saison/"
-  },
-  {
-   "titel": "Schwäbische: SERC zeigt sein zweites Gesicht",
-   "url": "https://www.schwaebische.de/sport/regionalsport/serc-zeigt-sein-zweites-gesicht-emotionaler-sieg-gegen-die-grizzlys-5047376"
-  },
-  {
-   "titel": "Schwarzwälder Bote: Wild Wings gegen Wolfsburg",
-   "url": "https://www.schwarzwaelder-bote.de/sport/schwenninger-wild-wings/schwenninger-wild-wings-gegen-wolfsburg-im-mitteldrittel-gas-gegeben-und-nun-auch-die-haie-im-rueckspiegel-79796984.html"
-  },
-  {
-   "titel": "Eishockey News: Frankfurt – Bidoul nach Memmingen, Biro fällt aus",
-   "url": "https://www.eishockeynews.de/artikel/frankfurt-bidoul-geht-nach-memmingen-biro-faellt-auf-unbestimmte-zeit-aus-1275558"
-  },
-  {
-   "titel": "HR: Löwen Frankfurt beenden Negativserie in Nürnberg",
-   "url": "https://www.sportschau.de/regional/hr/hr-loewen-frankfurt-beenden-negativserie-in-nuernberg-naechste-pleite-fuer-kassel-100.html"
-  },
-  {
-   "titel": "Fischtown: Starke Leistung zumindest mit einem Punkt belohnt (29.11.)",
-   "url": "https://fischtown-pinguins.de/starke-leistung-zumindest-mit-einem-punkt-belohnt/"
-  },
-  {
-   "titel": "Fischtown: Pinguine sichern drei Heimpunkte (27.11.)",
-   "url": "https://fischtown-pinguins.de/pinguine-sichern-drei-heimpunkte-shutout-verpasst-sieg-eingefahren/"
-  },
-  {
-   "titel": "Nordsee-Zeitung: Pinguins scheitern an Berliner Schreckgespenst",
-   "url": "https://www.nordsee-zeitung.de/sport/pinguins-scheitern-an-ihrem-berliner-schreckgespenst-434261.html"
-  },
-  {
-   "titel": "Krefeld: Pinguine verlieren Sechs-Punkte-Spiel gegen die Roosters",
-   "url": "https://krefeld-pinguine.de/news/pinguine-verlieren-sechs-punkte-spiel-gegen-die-roosters/"
-  },
-  {
-   "titel": "Adler: Keine Punkte gegen Augsburg",
-   "url": "https://www.adler-mannheim.de/aktuelles/2026/11/keine-punkte-gegen-augsburg"
-  },
-  {
-   "titel": "PENNY DEL: Spieldetails Mannheim–Augsburg 29.11.",
-   "url": "https://www.penny-del.org/statistik/spieldetails/29112026_adler-mannheim_gg_augsburger-panther_4535"
-  },
-  {
-   "titel": "RNZ: Adler – Enttäuschende 1:3-Heimpleite",
-   "url": "https://www.rnz.de/sport/sportregional_artikel,-Adler-Mannheim-gegen-Augsburger-Panther-Enttaeuschende-13-Heimpleite-am-Familientag-_arid,2496754.html"
-  },
-  {
-   "titel": "Eisbären: Verletzung Veilleux",
-   "url": "https://www.eisbaeren.de/news/detail/verletzung-veilleux"
-  },
-  {
-   "titel": "Eisbären: Penaltysieg am Sonntagnachmittag",
-   "url": "https://www.eisbaeren.de/news/detail/penaltysieg-am-sonntagnachmittag"
-  },
-  {
-   "titel": "Haie: 1:4-Heimniederlage gegen Ingolstadt",
-   "url": "https://www.haie.de/news/21-14-heimniederlage-gegen-den-erc-ingolstadt/"
-  },
-  {
-   "titel": "headtopics: Kölner Haie besiegen Straubing in der Verlängerung",
-   "url": "https://de.headtopics.com/news/kolner-haie-besiegen-straubing-tigers-in-der-verlangerung-90250742"
-  },
-  {
-   "titel": "Adler: Performance-Check Augsburger Panther",
-   "url": "https://www.adler-mannheim.de/aktuelles/2026/11/performance-check-augsburger-panther-2"
-  },
-  {
-   "titel": "Red Bull München: So lief der November (30.11.)",
-   "url": "https://www.redbullmuenchen.de/de/news/ehc-red-bull-muenchen-so-lief-der-november-bei-den-red-bulls"
-  },
-  {
-   "titel": "eishockeynews: Grizzlys rufen Abstiegskampf aus (29.11.)",
-   "url": "https://www.eishockeynews.de/artikel/fliegauf-bemaengelt-die-einstellung-grizzlys-rufen-abstiegskampf-aus-1276359"
-  },
-  {
-   "titel": "Adler Mannheim: Spieltermine CHL-Viertelfinale",
-   "url": "https://www.adler-mannheim.de/aktuelles/2026/11/die-spieltermine-fuer-das-chl-viertelfinale"
-  },
-  {
-   "titel": "AEV: Pleite gegen den Meister (27.11.)",
-   "url": "https://www.aev-panther.de/artikel/pleite-gegen-den-meister/01a21ed9-5150-7822-8655-2e8d66e0d6c5"
-  },
-  {
-   "titel": "AEV: Drei Punkte in Mannheim (29.11.)",
-   "url": "https://www.aev-panther.de/artikel/aev-holt-drei-punkte-in-mannheim/01a22800-7765-7a2a-93d8-18015eae2678"
-  },
-  {
-   "titel": "ERC Ingolstadt: Drei Punkte in Köln",
-   "url": "https://www.erc-ingolstadt.de/saison/drei-punkte-in-koeln"
-  },
-  {
-   "titel": "Kölner Haie: CHL-Hinspiel in Göteborg",
-   "url": "https://www.haie.de/news/chl-viertelfinale-haie-gastieren-am-dienstag-zum-hinspiel-in-goeteborg/"
-  },
-  {
-   "titel": "ran-Ticker Köln – Ingolstadt 29.11.",
-   "url": "https://ran.joyn.de/sports/ticker/ma12189772-koelner-haie-erc-ingolstadt"
-  },
-  {
-   "titel": "ran-Ticker Nürnberg – Frankfurt 29.11.",
-   "url": "https://ran.joyn.de/sports/ticker/ma12189781-nuernberg-ice-tigers-loewen-frankfurt"
-  },
-  {
-   "titel": "ran-Ticker Krefeld – Iserlohn 29.11.",
-   "url": "https://ran.joyn.de/sports/ticker/ma12189787-krefeld-pinguine-iserlohn-roosters"
-  },
-  {
-   "titel": "Löwen Frankfurt: Auswärtssieg in Nürnberg (29.11.)",
-   "url": "https://www.loewen-frankfurt.de/saison/aktuelles/details/doppelschlag-mit-loewen-charakter-auswaertssieg-in-nuernberg"
-  },
-  {
-   "titel": "Towerstars: Schindler und Pul per Förderlizenz",
-   "url": "https://www.towerstars.de/nicolas-schindler-und-elias-pul-vom-erc-ingolstadt-per-foerderlizenz-spielberechtigt"
-  },
-  {
-   "titel": "rv-news: Towerstars in Crimmitschau (29.11.)",
-   "url": "https://www.rv-news.de/towerstars-siegesserie-reisst-in-crimmitschau/"
-  },
-  {
-   "titel": "fanradar: Förderlizenzspieler Iserlohn",
-   "url": "https://fanradar.de/posts/2026-08-21-forderlizenzspieler-iserlohn-roosters/"
-  },
-  {
-   "titel": "PENNY DEL Spieldetails Nürnberg – Frankfurt 29.11.",
-   "url": "https://www.penny-del.org/statistik/spieldetails/29112026_nuernberg-ice-tigers_gg_loewen-frankfurt_4534"
-  },
-  {
-   "titel": "Towerstars: Kader mit Saffran und Farkas erweitert",
-   "url": "https://www.towerstars.de/towerstars-erweitern-kader-mit-noel-saffran-und-bence-farkas"
-  },
-  {
-   "titel": "Lausitzer Füchse: Spiel 29.11.",
-   "url": "https://lausitzer-fuechse.de/saison/spielplan/spiel/2026-11-29"
-  },
-  {
-   "titel": "Kölner Haie: 2:6 im CHL-Hinspiel in Göteborg (01.12.)",
-   "url": "https://www.haie.de/news/haie-verlieren-viertelfinal-hinspiel-bei-froelunda-goeteborg-mit-26/"
-  },
-  {
-   "titel": "Adler Mannheim: Adler mit Sieg nach Davos (01.12.)",
-   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/adler-mit-sieg-nach-davos"
-  },
-  {
-   "titel": "Eisbären: Meister-Duell ums Halbfinale (01.12.)",
-   "url": "https://www.eisbaeren.de/news/detail/meister-duell-ums-halbfinale"
-  },
-  {
-   "titel": "PENNY DEL: Adler überzeugen, Haie unterliegen (01.12.)",
-   "url": "https://www.penny-del.org/news/detail/adler-ueberzeugen-haie-unterliegen"
-  },
-  {
-   "titel": "Fischtown: Bruggisser verlängert (30.11.)",
-   "url": "https://fischtown-pinguins.de/ein-starkes-zeichen-fuer-die-zukunft/"
-  },
-  {
-   "titel": "Löwen Frankfurt: Eric Uba bleibt (30.11.)",
-   "url": "https://www.loewen-frankfurt.de/saison/aktuelles/details/eric-uba-verlaengert-bei-den-loewen-frankfurt"
-  },
-  {
-   "titel": "Sportschau: Kader Straubing – Augsburg (22. Spieltag)",
-   "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189793/straubing-tigers_augsburger-panther/spiel-kader"
-  },
-  {
-   "titel": "AEV-Gamecenter Straubing – Augsburg 03.12.2026 (Aufstellung)",
-   "url": "https://www.aev-panther.de/panther/spiel/del-2026-27/str-vs-aev/019f0326-da1d-7b05-8e9e-99012bb77693"
-  },
-  {
-   "titel": "PENNY DEL Boxscore Straubing – Augsburg 03.12.2026",
-   "url": "https://www.penny-del.org/statistik/spieldetails/03122026_straubing-tigers_gg_augsburger-panther_4539/boxscore"
-  },
-  {
-   "titel": "PENNY DEL Aufstellung Straubing – Augsburg 03.12.2026",
-   "url": "https://www.penny-del.org/statistik/spieldetails/03122026_straubing-tigers_gg_augsburger-panther_4539/lineup"
-  },
-  {
-   "titel": "Straubing Tigers Startseite",
-   "url": "https://www.straubing-tigers.de/"
-  },
-  {
-   "titel": "ran-Ticker Straubing – Augsburg 03.12.2026",
-   "url": "https://ran.joyn.de/sports/ticker/ma12189793-straubing-tigers-augsburger-panther"
-  },
-  {
-   "titel": "eishockeynews: Erste Entwarnung bei Ronning",
-   "url": "https://www.eishockeynews.de/artikel/aus-krankenhaus-entlassen-erste-entwarnung-bei-del-star-ronning-1278009"
-  },
-  {
-   "titel": "eishockeynews: Vorschau 23. Spieltag",
-   "url": "https://www.eishockeynews.de/artikel/muenchen-fuehlt-sich-super-lobeshymnen-fuer-pietta-und-in-wolfsburg-wird-es-brisant-1278078"
-  },
-  {
-   "titel": "hockeyweb: Ronning aus dem Krankenhaus entlassen",
-   "url": "https://www.hockeyweb.de/del/topst%C3%BCrmer-ty-ronning-aus-dem-krankenhaus-entlassen-115866"
-  },
-  {
-   "titel": "Kölner Haie",
-   "url": "https://www.haie.de"
-  },
-  {
-   "titel": "Krefeld Pinguine",
-   "url": "https://www.krefeld-pinguine.de"
-  },
-  {
-   "titel": "Fischtown Pinguins",
-   "url": "https://www.fischtown-pinguins.de"
-  },
-  {
-   "titel": "Löwen Frankfurt",
-   "url": "https://www.loewen-frankfurt.de"
-  },
-  {
-   "titel": "Straubing Tigers",
-   "url": "https://www.straubing-tigers.de"
-  },
-  {
-   "titel": "PENNY DEL Boxscore Augsburger Panther – ERC Ingolstadt (06.12.2026)",
-   "url": "https://www.penny-del.org/statistik/spieldetails/06122026_augsburger-panther_gg_erc-ingolstadt_4548/boxscore"
-  },
-  {
-   "titel": "PENNY DEL Boxscore Schwenninger Wild Wings – Nürnberg Ice Tigers (06.12.2026)",
-   "url": "https://www.penny-del.org/statistik/spieldetails/06122026_schwenninger-wild-wings_gg_nuernberg-ice-tigers_4550/boxscore"
-  },
-  {
-   "titel": "Sportschau Kader Augsburg – Ingolstadt, 23. Spieltag",
-   "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189814/augsburger-panther_erc-ingolstadt/spiel-kader"
-  },
-  {
-   "titel": "PENNY DEL Aufstellung Augsburger Panther – ERC Ingolstadt (06.12.2026)",
-   "url": "https://www.penny-del.org/statistik/spieldetails/06122026_augsburger-panther_gg_erc-ingolstadt_4548/lineup"
-  },
-  {
-   "titel": "PENNY DEL Aufstellung Schwenninger Wild Wings – Nürnberg Ice Tigers (06.12.2026)",
-   "url": "https://www.penny-del.org/statistik/spieldetails/06122026_schwenninger-wild-wings_gg_nuernberg-ice-tigers_4550/lineup"
-  },
-  {
-   "titel": "ERC Ingolstadt Matchcenter Augsburg – Ingolstadt",
-   "url": "https://www.erc-ingolstadt.de/spielplan/4548"
-  },
-  {
-   "titel": "eishockeynews: Abstreiter beruft Kader für WM-Vorbereitung",
-   "url": "https://www.eishockeynews.de/artikel/sextett-mit-world-juniors-erfahrung-abstreiter-beruft-kader-fuer-wm-vorbereitung-1277470"
-  },
-  {
-   "titel": "DEB: U20-Nationalmannschaft",
-   "url": "https://www.deb-online.de/u20-maenner-nationalmannschaft/"
-  },
-  {
-   "titel": "Presseportal MagentaSport: 23. Spieltag",
-   "url": "https://www.presseportal.de/pm/147981/6404693"
-  },
-  {
-   "titel": "Haie: 4:1-Sieg in Berlin",
-   "url": "https://www.haie.de/news/23-41-sieg-in-berlin-starker-brueckmann-und-spaete-tore-sichern-drei-punkte/"
-  },
-  {
-   "titel": "Haie Gamecenter EBB vs. KEC 06.12.2026",
-   "url": "https://www.haie.de/gamecenter/ebb-vs-kec-06-12-2026/?tab=liveticker"
-  },
-  {
-   "titel": "Eisbären: Keine Punkte gegen bissige Haie",
-   "url": "https://www.eisbaeren.de/en/news/detail/keine-punkte-gegen-bissige-haie"
-  },
-  {
-   "titel": "eishockeynews: Berlin verliert ohne Ronning gegen Köln",
-   "url": "https://www.eishockeynews.de/artikel/berlin-verliert-ohne-ronning-gegen-koeln-krefeld-ueberrascht-gegen-mannheim-1278036"
-  },
-  {
-   "titel": "eishockeynews: Powerplay sichert Augsburgs Top-Sechs-Platz",
-   "url": "https://www.eishockeynews.de/artikel/powerplay-sichert-augsburgs-top-sechs-platz-schwenningen-ringt-nuernberg-nieder-1278036"
-  },
-  {
-   "titel": "PENNY DEL Aufstellung Berlin–Köln 06.12.",
-   "url": "https://www.penny-del.org/statistik/spieldetails/06122026_eisbaeren-berlin_gg_koelner-haie_4546/lineup"
-  },
-  {
-   "titel": "PENNY DEL Aufstellung München–Bremerhaven 06.12.",
-   "url": "https://www.penny-del.org/statistik/spieldetails/06122026_ehc-red-bull-muenchen_gg_pinguins-bremerhaven_4552/lineup"
-  },
-  {
-   "titel": "PENNY DEL Aufstellung Wolfsburg–Frankfurt 06.12.",
-   "url": "https://www.penny-del.org/statistik/spieldetails/06122026_grizzlys-wolfsburg_gg_loewen-frankfurt_4551/lineup"
-  },
-  {
-   "titel": "PENNY DEL Aufstellung Iserlohn–Straubing 06.12.",
-   "url": "https://www.penny-del.org/statistik/spieldetails/06122026_iserlohn-roosters_gg_straubing-tigers_4549/lineup"
-  },
-  {
-   "titel": "PENNY DEL Aufstellung Krefeld–Mannheim 06.12.",
-   "url": "https://www.penny-del.org/statistik/spieldetails/06122026_krefeld-pinguine_gg_adler-mannheim_4547/lineup"
-  },
-  {
-   "titel": "RNZ: Adler verlieren in Krefeld 4:5 n.V.",
-   "url": "https://www.rnz.de/sport/sportregional_artikel,-Die-Stabilitaet-fehlt-weiterhin-Adler-Mannheim-verlieren-bei-Krefeld-Pinguinen-45-nach-Verlaengerung-_arid,2504006.html"
-  },
-  {
-   "titel": "Nordsee-Zeitung: Colt Conrad verletzt",
-   "url": "https://www.nordsee-zeitung.de/sport/naechster-schmerzhafter-ausfall-bei-den-fischtown-pinguins-434651.html"
   },
   {
    "titel": "DEL-Strafbank: Drei Spiele Sperre für Nürnbergs Evan Barratt",

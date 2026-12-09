@@ -1,31 +1,31 @@
 {
  "spieltag": 25,
  "deadline": "Thu 10.12.2026 19:30",
- "erstellt": "09.12.2026 02:53",
+ "erstellt": "09.12.2026 20:38",
  "pucks": 60,
- "xp_gesamt": 33.1,
+ "xp_gesamt": 33.7,
  "aufstellung": [
   {
-   "spieler_id": 4319,
-   "name": "Jakub Skarek",
-   "team": "Straubing Tigers",
-   "team_id": 6,
+   "spieler_id": 599,
+   "name": "Niklas Treutle",
+   "team": "Nürnberg Ice Tigers",
+   "team_id": 14,
    "pos": "goal",
    "preis": 3,
-   "dt_pass": false,
-   "xp": 2.29,
-   "gegner": "Grizzlys Wolfsburg",
-   "p_start": 1.0
+   "dt_pass": true,
+   "xp": 2.38,
+   "gegner": "ERC Ingolstadt",
+   "p_start": 0.85
   },
   {
-   "spieler_id": 4342,
-   "name": "Juha Jatkola",
+   "spieler_id": 102,
+   "name": "Felix Bick",
    "team": "Krefeld Pinguine",
    "team_id": 5,
    "pos": "goal",
    "preis": 2,
-   "dt_pass": false,
-   "xp": 1.8,
+   "dt_pass": true,
+   "xp": 2.21,
    "gegner": "Löwen Frankfurt",
    "p_start": 0.6
   },
@@ -90,15 +90,15 @@
    "p_start": null
   },
   {
-   "spieler_id": 551,
-   "name": "Maximilian Kastner",
-   "team": "EHC Red Bull München",
-   "team_id": 12,
+   "spieler_id": 4321,
+   "name": "Noel Hoefenmayer",
+   "team": "Augsburger Panther",
+   "team_id": 13,
    "pos": "def",
    "preis": 2,
-   "dt_pass": true,
-   "xp": 1.05,
-   "gegner": "Eisbären Berlin",
+   "dt_pass": false,
+   "xp": 1.13,
+   "gegner": "Kölner Haie",
    "p_start": null
   },
   {
@@ -234,15 +234,15 @@
    "p_start": null
   },
   {
-   "spieler_id": 1704,
-   "name": "Roman Kechter",
-   "team": "Pinguins Bremerhaven",
-   "team_id": 9,
+   "spieler_id": 3600,
+   "name": "C.J. Suess",
+   "team": "Krefeld Pinguine",
+   "team_id": 5,
    "pos": "for",
    "preis": 1,
-   "dt_pass": true,
-   "xp": 0.59,
-   "gegner": "Iserlohn Roosters",
+   "dt_pass": false,
+   "xp": 0.6,
+   "gegner": "Löwen Frankfurt",
    "p_start": null
   },
   {
