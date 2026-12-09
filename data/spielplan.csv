@@ -164,13 +164,13 @@ spieltag,datum,uhrzeit,heim,gast,heim_id,gast_id,tore_heim,tore_gast,entscheidun
 23,2026-12-06,16:30,Grizzlys Wolfsburg,Löwen Frankfurt,8,44,3,4,OT,beendet,4551,/statistik/spieldetails/06122026_grizzlys-wolfsburg_gg_loewen-frankfurt_4551,ja
 23,2026-12-06,16:30,Krefeld Pinguine,Adler Mannheim,5,2,5,4,OT,beendet,4547,/statistik/spieldetails/06122026_krefeld-pinguine_gg_adler-mannheim_4547,ja
 23,2026-12-06,19:00,Iserlohn Roosters,Straubing Tigers,7,6,2,0,REG,beendet,4549,/statistik/spieldetails/06122026_iserlohn-roosters_gg_straubing-tigers_4549,ja
-24,2026-12-08,19:30,ERC Ingolstadt,Schwenninger Wild Wings,1,15,5,2,REG,beendet,4555,/statistik/spieldetails/08122026_erc-ingolstadt_gg_schwenninger-wild-wings_4555,
-24,2026-12-08,19:30,Kölner Haie,Krefeld Pinguine,11,5,1,4,REG,beendet,4553,/statistik/spieldetails/08122026_koelner-haie_gg_krefeld-pinguine_4553,
-24,2026-12-08,19:30,Pinguins Bremerhaven,Grizzlys Wolfsburg,9,8,1,2,SO,beendet,4554,/statistik/spieldetails/08122026_pinguins-bremerhaven_gg_grizzlys-wolfsburg_4554,
-24,2026-12-08,19:30,Straubing Tigers,Nürnberg Ice Tigers,6,14,4,2,REG,beendet,4556,/statistik/spieldetails/08122026_straubing-tigers_gg_nuernberg-ice-tigers_4556,
-24,2026-12-09,19:30,Adler Mannheim,EHC Red Bull München,2,12,,,,offen,,,
-24,2026-12-09,19:30,Eisbären Berlin,Iserlohn Roosters,3,7,,,,offen,,,
-24,2026-12-09,19:30,Löwen Frankfurt,Augsburger Panther,44,13,,,,offen,,,
+24,2026-12-08,19:30,ERC Ingolstadt,Schwenninger Wild Wings,1,15,5,2,REG,beendet,4555,/statistik/spieldetails/08122026_erc-ingolstadt_gg_schwenninger-wild-wings_4555,ja
+24,2026-12-08,19:30,Kölner Haie,Krefeld Pinguine,11,5,1,4,REG,beendet,4553,/statistik/spieldetails/08122026_koelner-haie_gg_krefeld-pinguine_4553,ja
+24,2026-12-08,19:30,Pinguins Bremerhaven,Grizzlys Wolfsburg,9,8,1,2,SO,beendet,4554,/statistik/spieldetails/08122026_pinguins-bremerhaven_gg_grizzlys-wolfsburg_4554,ja
+24,2026-12-08,19:30,Straubing Tigers,Nürnberg Ice Tigers,6,14,4,2,REG,beendet,4556,/statistik/spieldetails/08122026_straubing-tigers_gg_nuernberg-ice-tigers_4556,ja
+24,2026-12-09,19:30,Adler Mannheim,EHC Red Bull München,2,12,3,4,REG,beendet,4559,/statistik/spieldetails/09122026_adler-mannheim_gg_ehc-red-bull-muenchen_4559,
+24,2026-12-09,19:30,Eisbären Berlin,Iserlohn Roosters,3,7,3,2,OT,beendet,4558,/statistik/spieldetails/09122026_eisbaeren-berlin_gg_iserlohn-roosters_4558,
+24,2026-12-09,19:30,Löwen Frankfurt,Augsburger Panther,44,13,5,4,OT,beendet,4557,/statistik/spieldetails/09122026_loewen-frankfurt_gg_augsburger-panther_4557,
 25,2026-12-10,19:30,Nürnberg Ice Tigers,ERC Ingolstadt,14,1,,,,offen,,,
 25,2026-12-11,19:30,EHC Red Bull München,Eisbären Berlin,12,3,,,,offen,,,
 25,2026-12-11,19:30,Grizzlys Wolfsburg,Straubing Tigers,8,6,,,,offen,,,
