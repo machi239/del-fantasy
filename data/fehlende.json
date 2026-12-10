@@ -1,15 +1,21 @@
 {
- "1425": {
-  "name": "Eric Mik",
+ "4310": {
+  "name": "Rihards Griva",
   "team_id": "3",
-  "zuletzt_gespielt": "2026-12-04",
-  "verpasst": "2026-12-06"
+  "zuletzt_gespielt": "2026-12-06",
+  "verpasst": "2026-12-09"
+ },
+ "4311": {
+  "name": "Tobias Krestan",
+  "team_id": "3",
+  "zuletzt_gespielt": "2026-12-06",
+  "verpasst": "2026-12-09"
  },
  "2209": {
   "name": "Ty Ronning",
   "team_id": "3",
   "zuletzt_gespielt": "2026-12-04",
-  "verpasst": "2026-12-06"
+  "verpasst": "2026-12-09"
  },
  "2121": {
   "name": "Jean-Christophe Beaudin",
@@ -105,25 +111,31 @@
   "name": "Jakub Borzecki",
   "team_id": "7",
   "zuletzt_gespielt": "2026-11-29",
-  "verpasst": "2026-12-06"
+  "verpasst": "2026-12-09"
  },
- "1611": {
-  "name": "Leon Gawanke",
-  "team_id": "2",
-  "zuletzt_gespielt": "2026-12-04",
-  "verpasst": "2026-12-06"
+ "3309": {
+  "name": "Moritz Warnecke",
+  "team_id": "12",
+  "zuletzt_gespielt": "2026-12-06",
+  "verpasst": "2026-12-09"
  },
- "1404": {
-  "name": "Justin Schütz",
+ "1903": {
+  "name": "Hayden Shaw",
   "team_id": "2",
-  "zuletzt_gespielt": "2026-12-04",
-  "verpasst": "2026-12-06"
+  "zuletzt_gespielt": "2026-12-06",
+  "verpasst": "2026-12-09"
  },
  "1525": {
   "name": "Alexander Ehl",
   "team_id": "2",
   "zuletzt_gespielt": "2026-12-04",
-  "verpasst": "2026-12-06"
+  "verpasst": "2026-12-09"
+ },
+ "554": {
+  "name": "Brooks Macek",
+  "team_id": "2",
+  "zuletzt_gespielt": "2026-12-06",
+  "verpasst": "2026-12-09"
  },
  "426": {
   "name": "Alex Trivellato",
@@ -141,6 +153,18 @@
   "name": "Björn Krupp",
   "team_id": "44",
   "zuletzt_gespielt": "2026-11-29",
-  "verpasst": "2026-12-06"
+  "verpasst": "2026-12-09"
+ },
+ "3581": {
+  "name": "Fabio Kose",
+  "team_id": "44",
+  "zuletzt_gespielt": "2026-12-06",
+  "verpasst": "2026-12-09"
+ },
+ "3580": {
+  "name": "Timo Kose",
+  "team_id": "44",
+  "zuletzt_gespielt": "2026-12-06",
+  "verpasst": "2026-12-09"
  }
 }

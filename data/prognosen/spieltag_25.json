@@ -1,9 +1,9 @@
 {
  "spieltag": 25,
  "deadline": "Thu 10.12.2026 19:30",
- "erstellt": "10.12.2026 07:17",
+ "erstellt": "10.12.2026 09:42",
  "pucks": 60,
- "xp_gesamt": 34.5,
+ "xp_gesamt": 34.8,
  "aufstellung": [
   {
    "spieler_id": 516,
@@ -13,7 +13,7 @@
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 2.62,
+   "xp": 2.64,
    "gegner": "Augsburger Panther",
    "p_start": 0.85
   },
@@ -25,7 +25,7 @@
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 2.07,
+   "xp": 2.05,
    "gegner": "Löwen Frankfurt",
    "p_start": 0.6
   },
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.85,
+   "xp": 2.89,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -97,7 +97,7 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.15,
+   "xp": 1.12,
    "gegner": "Eisbären Berlin",
    "p_start": null
   },
@@ -109,7 +109,7 @@
    "pos": "def",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.67,
+   "xp": 0.68,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.48,
+   "xp": 2.56,
    "gegner": "EHC Red Bull München",
    "p_start": null
   },
@@ -145,7 +145,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.91,
+   "xp": 1.88,
    "gegner": "Eisbären Berlin",
    "p_start": null
   },
@@ -186,18 +186,6 @@
    "p_start": null
   },
   {
-   "spieler_id": 4308,
-   "name": "Alexander Broadhurst",
-   "team": "Pinguins Bremerhaven",
-   "team_id": 9,
-   "pos": "for",
-   "preis": 3,
-   "dt_pass": false,
-   "xp": 1.43,
-   "gegner": "Iserlohn Roosters",
-   "p_start": null
-  },
-  {
    "spieler_id": 4317,
    "name": "Hudson Elynuik",
    "team": "Straubing Tigers",
@@ -205,8 +193,20 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.16,
+   "xp": 1.17,
    "gegner": "Grizzlys Wolfsburg",
+   "p_start": null
+  },
+  {
+   "spieler_id": 4324,
+   "name": "Luke Toporowski",
+   "team": "Augsburger Panther",
+   "team_id": 13,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": false,
+   "xp": 1.09,
+   "gegner": "Kölner Haie",
    "p_start": null
   },
   {
@@ -222,6 +222,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 1850,
+   "name": "Philip Feist",
+   "team": "Schwenninger Wild Wings",
+   "team_id": 15,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": true,
+   "xp": 0.96,
+   "gegner": "Adler Mannheim",
+   "p_start": null
+  },
+  {
    "spieler_id": 2133,
    "name": "Philipp Krening",
    "team": "EHC Red Bull München",
@@ -229,7 +241,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.73,
+   "xp": 0.86,
    "gegner": "Eisbären Berlin",
    "p_start": null
   },
@@ -243,18 +255,6 @@
    "dt_pass": false,
    "xp": 0.64,
    "gegner": "Löwen Frankfurt",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1856,
-   "name": "Lennard Nieleck",
-   "team": "Adler Mannheim",
-   "team_id": 2,
-   "pos": "for",
-   "preis": 1,
-   "dt_pass": true,
-   "xp": 0.56,
-   "gegner": "Schwenninger Wild Wings",
    "p_start": null
   }
  ]
