@@ -1,10 +1,22 @@
 {
  "spieltag": 25,
  "deadline": "Thu 10.12.2026 19:30",
- "erstellt": "10.12.2026 00:31",
+ "erstellt": "10.12.2026 02:29",
  "pucks": 60,
- "xp_gesamt": 33.9,
+ "xp_gesamt": 34.5,
  "aufstellung": [
+  {
+   "spieler_id": 516,
+   "name": "Felix Brückmann",
+   "team": "Kölner Haie",
+   "team_id": 11,
+   "pos": "goal",
+   "preis": 2,
+   "dt_pass": true,
+   "xp": 2.62,
+   "gegner": "Augsburger Panther",
+   "p_start": 0.85
+  },
   {
    "spieler_id": 102,
    "name": "Felix Bick",
@@ -13,21 +25,9 @@
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 2.28,
+   "xp": 2.07,
    "gegner": "Löwen Frankfurt",
    "p_start": 0.6
-  },
-  {
-   "spieler_id": 599,
-   "name": "Niklas Treutle",
-   "team": "Nürnberg Ice Tigers",
-   "team_id": 14,
-   "pos": "goal",
-   "preis": 3,
-   "dt_pass": true,
-   "xp": 2.26,
-   "gegner": "ERC Ingolstadt",
-   "p_start": 0.85
   },
   {
    "spieler_id": 2411,
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.95,
+   "xp": 2.85,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": false,
-   "xp": 2.37,
+   "xp": 2.4,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.09,
+   "xp": 2.24,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -73,7 +73,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.93,
+   "xp": 1.92,
    "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
@@ -85,20 +85,8 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.64,
+   "xp": 1.66,
    "gegner": "Augsburger Panther",
-   "p_start": null
-  },
-  {
-   "spieler_id": 4321,
-   "name": "Noel Hoefenmayer",
-   "team": "Augsburger Panther",
-   "team_id": 13,
-   "pos": "def",
-   "preis": 2,
-   "dt_pass": false,
-   "xp": 1.14,
-   "gegner": "Kölner Haie",
    "p_start": null
   },
   {
@@ -109,8 +97,20 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.05,
+   "xp": 1.15,
    "gegner": "Eisbären Berlin",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3931,
+   "name": "Zack Dybowski",
+   "team": "Krefeld Pinguine",
+   "team_id": 5,
+   "pos": "def",
+   "preis": 1,
+   "dt_pass": true,
+   "xp": 0.67,
+   "gegner": "Löwen Frankfurt",
    "p_start": null
   },
   {
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.52,
+   "xp": 2.48,
    "gegner": "EHC Red Bull München",
    "p_start": null
   },
@@ -133,8 +133,20 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.36,
+   "xp": 2.37,
    "gegner": "ERC Ingolstadt",
+   "p_start": null
+  },
+  {
+   "spieler_id": 80,
+   "name": "Yasin Ehliz",
+   "team": "EHC Red Bull München",
+   "team_id": 12,
+   "pos": "for",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 1.91,
+   "gegner": "Eisbären Berlin",
    "p_start": null
   },
   {
@@ -145,7 +157,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.68,
+   "xp": 1.69,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -157,7 +169,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.52,
+   "xp": 1.54,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -174,15 +186,15 @@
    "p_start": null
   },
   {
-   "spieler_id": 4324,
-   "name": "Luke Toporowski",
-   "team": "Augsburger Panther",
-   "team_id": 13,
+   "spieler_id": 4308,
+   "name": "Alexander Broadhurst",
+   "team": "Pinguins Bremerhaven",
+   "team_id": 9,
    "pos": "for",
-   "preis": 2,
+   "preis": 3,
    "dt_pass": false,
-   "xp": 1.15,
-   "gegner": "Kölner Haie",
+   "xp": 1.43,
+   "gegner": "Iserlohn Roosters",
    "p_start": null
   },
   {
@@ -193,32 +205,8 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.14,
+   "xp": 1.16,
    "gegner": "Grizzlys Wolfsburg",
-   "p_start": null
-  },
-  {
-   "spieler_id": 2090,
-   "name": "Felix Maegaard Scheel",
-   "team": "Augsburger Panther",
-   "team_id": 13,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 1.09,
-   "gegner": "Kölner Haie",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1850,
-   "name": "Philip Feist",
-   "team": "Schwenninger Wild Wings",
-   "team_id": 15,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 1.03,
-   "gegner": "Adler Mannheim",
    "p_start": null
   },
   {
@@ -241,8 +229,20 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.68,
+   "xp": 0.73,
    "gegner": "Eisbären Berlin",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3600,
+   "name": "C.J. Suess",
+   "team": "Krefeld Pinguine",
+   "team_id": 5,
+   "pos": "for",
+   "preis": 1,
+   "dt_pass": false,
+   "xp": 0.64,
+   "gegner": "Löwen Frankfurt",
    "p_start": null
   },
   {
@@ -253,7 +253,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.59,
+   "xp": 0.56,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   }
