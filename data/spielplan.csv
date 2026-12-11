@@ -171,13 +171,13 @@ spieltag,datum,uhrzeit,heim,gast,heim_id,gast_id,tore_heim,tore_gast,entscheidun
 24,2026-12-09,19:30,Adler Mannheim,EHC Red Bull München,2,12,3,4,REG,beendet,4559,/statistik/spieldetails/09122026_adler-mannheim_gg_ehc-red-bull-muenchen_4559,ja
 24,2026-12-09,19:30,Eisbären Berlin,Iserlohn Roosters,3,7,3,2,OT,beendet,4558,/statistik/spieldetails/09122026_eisbaeren-berlin_gg_iserlohn-roosters_4558,ja
 24,2026-12-09,19:30,Löwen Frankfurt,Augsburger Panther,44,13,5,4,OT,beendet,4557,/statistik/spieldetails/09122026_loewen-frankfurt_gg_augsburger-panther_4557,ja
-25,2026-12-10,19:30,Nürnberg Ice Tigers,ERC Ingolstadt,14,1,3,1,REG,beendet,4560,/statistik/spieldetails/10122026_nuernberg-ice-tigers_gg_erc-ingolstadt_4560,
-25,2026-12-11,19:30,EHC Red Bull München,Eisbären Berlin,12,3,,,,offen,,,
-25,2026-12-11,19:30,Grizzlys Wolfsburg,Straubing Tigers,8,6,,,,offen,,,
-25,2026-12-11,19:30,Iserlohn Roosters,Pinguins Bremerhaven,7,9,,,,offen,,,
-25,2026-12-11,19:30,Krefeld Pinguine,Löwen Frankfurt,5,44,,,,offen,,,
-25,2026-12-11,19:30,Kölner Haie,Augsburger Panther,11,13,,,,offen,,,
-25,2026-12-11,19:30,Schwenninger Wild Wings,Adler Mannheim,15,2,,,,offen,,,
+25,2026-12-10,19:30,Nürnberg Ice Tigers,ERC Ingolstadt,14,1,3,1,REG,beendet,4560,/statistik/spieldetails/10122026_nuernberg-ice-tigers_gg_erc-ingolstadt_4560,ja
+25,2026-12-11,19:30,EHC Red Bull München,Eisbären Berlin,12,3,5,2,REG,beendet,4564,/statistik/spieldetails/11122026_ehc-red-bull-muenchen_gg_eisbaeren-berlin_4564,
+25,2026-12-11,19:30,Grizzlys Wolfsburg,Straubing Tigers,8,6,0,1,REG,beendet,4566,/statistik/spieldetails/11122026_grizzlys-wolfsburg_gg_straubing-tigers_4566,
+25,2026-12-11,19:30,Iserlohn Roosters,Pinguins Bremerhaven,7,9,4,3,SO,beendet,4563,/statistik/spieldetails/11122026_iserlohn-roosters_gg_pinguins-bremerhaven_4563,
+25,2026-12-11,19:30,Krefeld Pinguine,Löwen Frankfurt,5,44,3,2,OT,beendet,4562,/statistik/spieldetails/11122026_krefeld-pinguine_gg_loewen-frankfurt_4562,
+25,2026-12-11,19:30,Kölner Haie,Augsburger Panther,11,13,8,3,REG,beendet,4561,/statistik/spieldetails/11122026_koelner-haie_gg_augsburger-panther_4561,
+25,2026-12-11,19:30,Schwenninger Wild Wings,Adler Mannheim,15,2,3,5,REG,beendet,4565,/statistik/spieldetails/11122026_schwenninger-wild-wings_gg_adler-mannheim_4565,
 26,2026-12-13,14:00,ERC Ingolstadt,Grizzlys Wolfsburg,1,8,,,,offen,,,
 26,2026-12-13,14:00,Eisbären Berlin,Krefeld Pinguine,3,5,,,,offen,,,
 26,2026-12-13,14:00,Pinguins Bremerhaven,Kölner Haie,9,11,,,,offen,,,
