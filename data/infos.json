@@ -1,7 +1,7 @@
 {
  "spieltag": 26,
  "availability": {
-  "2804": 0.5,
+  "2804": 1,
   "1753": 0,
   "4308": 1,
   "1704": 0.5,
@@ -47,7 +47,7 @@
   "3950": 1,
   "3411": 1,
   "1168": 1,
-  "1313": 0,
+  "1313": 1,
   "1491": 1,
   "1587": 1,
   "3128": 0.5,
@@ -145,7 +145,7 @@
   "3581": 0,
   "102": 1,
   "4342": 1,
-  "4347": 0.5,
+  "4347": 1,
   "1211": 1,
   "3593": 1,
   "2351": 1,
@@ -175,7 +175,7 @@
   "4322": 1,
   "528": 0.5,
   "539": 1,
-  "1088": 1,
+  "1088": 0,
   "1677": 1,
   "2367": 1,
   "2463": 1,
@@ -199,7 +199,7 @@
   "3551": 1,
   "4310": 0,
   "2817": 0,
-  "2868": 1,
+  "2868": 0.5,
   "2202": 0.5,
   "3565": 1,
   "3442": 1,
@@ -250,7 +250,7 @@
   "4143": 0,
   "4146": 0,
   "4330": 1,
-  "4331": 0.5,
+  "4331": 1,
   "4911": 0,
   "2813": 1,
   "2877": 1,
@@ -295,7 +295,7 @@
   "1658": 1,
   "2028": 0.5,
   "3597": 1,
-  "2387": 0,
+  "2387": 1,
   "2113": 0,
   "4314": 0,
   "3476": 0,
@@ -305,14 +305,43 @@
   "3584": 1,
   "3465": 0,
   "4346": 0.5,
-  "2020": 0.5,
+  "2020": 1,
   "3931": 1,
   "3579": 1,
   "4345": 1
  },
  "goalie_start": {},
- "notizen": {},
+ "notizen": {
+  "2868": "Puck am 10.12. in Nürnberg an Hinterkopf/Helm, ins Krankenhaus; laut ERC 'den Umständen entsprechend gut', Einsatz Sonntag offen",
+  "4346": "fehlte auch am 10.12. (krank)",
+  "2387": "Sperre mit dem Spiel am 10.12. abgesessen, ab 11.12. wieder spielberechtigt",
+  "1313": "spielte am 10.12. wieder",
+  "2804": "spielte am 10.12. wieder",
+  "2020": "spielte am 10.12. wieder",
+  "4347": "zurück, stand am 10.12. im Tor (3:1 gegen Ingolstadt)",
+  "4331": "spielte am 10.12. wieder",
+  "2028": "fehlte zuletzt, Grund unbekannt",
+  "1360": "fehlte zuletzt, Grund unbekannt",
+  "88": "fehlte zuletzt, Grund unbekannt",
+  "1674": "fehlte zuletzt, Grund unbekannt",
+  "1704": "fehlte am 08.12. krank",
+  "990": "fehlte zuletzt, Grund unbekannt",
+  "2019": "fehlte zuletzt, Grund unbekannt",
+  "1903": "fehlte zuletzt, Grund unbekannt",
+  "554": "fehlte zuletzt, Grund unbekannt",
+  "426": "fehlte zuletzt, Grund unbekannt",
+  "597": "fehlte zuletzt, Grund unbekannt",
+  "528": "Oberkörper; Rückkehr laut Löwen-Vorschau (10.12.) gegen Krefeld erhofft",
+  "4336": "laut Adler-Performance-Check (10.12.) Rückkehr zum Derby am 11.12. unklar",
+  "1088": "fehlt laut eishockeynews aus persönlichen Gründen auf unbestimmte Zeit",
+  "1211": "Augsburg spielt Fr in Köln und So gegen Iserlohn; beim letzten Fr/So-Doppel (27./29.11.) startete Peyton Jones am Sonntag",
+  "1069": "laut Münchner Vorschau (11.12.) derzeit Nr. 1 vor LaFontaine"
+ },
  "risiken": [
+  {
+   "text": "Sam Ruopp (Ingolstadt) nach Kopftreffer fraglich. Puck traf ihn am 10.12. in Nürnberg am Hinterkopf, Krankenhaus zur Vorsicht; laut ERC geht es ihm den Umständen entsprechend gut. Steht in der Aufstellung; Einsatz am 13.12. gegen Wolfsburg offen.",
+   "schwer": true
+  },
   {
    "text": "Alexander Ehl (Mannheim) fällt rund sechs Wochen aus. Beinverletzung aus dem Spiel gegen Wolfsburg am 04.12., laut Vereinsmeldung vom 09.12. bei optimalem Verlauf sechs Wochen.",
    "schwer": false,
@@ -419,7 +448,7 @@
    "bis": "2027-01-15"
   },
   {
-   "text": "Nathan Burns und Nicolas Appendino (Ingolstadt) fallen weiter aus. Burns Gehirnerschütterung, Appendino Unterkörper, beide unbestimmt; fehlten 27. und 29.11. Powell und Wasenden sind zurück.",
+   "text": "Nathan Burns und Nicolas Appendino (Ingolstadt) fallen weiter aus. Burns Gehirnerschütterung, Appendino Unterkörper, beide unbestimmt; fehlten auch am 10.12. Wasenden ist zurück.",
    "schwer": false,
    "bis": "2026-12-13"
   },
@@ -444,8 +473,8 @@
    "bis": "2027-02-28"
   },
   {
-   "text": "Nürnberg mit Krankheitswelle. Laut eishockeynews Janett, Jakob Weber, Dufour und Eham krank, dazu Ustorf verletzt und Barratt am 10.12. letztmals gesperrt; am 08.12. nur neun Stürmer, Treutle wahrscheinlicher Starter gegen Ingolstadt.",
-   "schwer": true,
+   "text": "Nürnberg fast wieder komplett. Beim 3:1 gegen Ingolstadt am 10.12. spielten Janett (im Tor), Jakob Weber, Eham und Ustorf wieder; nur Dufour fehlte weiter, Barratts Sperre ist abgesessen.",
+   "schwer": false,
    "bis": "2026-12-13"
   },
   {
@@ -456,8 +485,52 @@
  ],
  "quellen": [
   {
-   "titel": "PENNY DEL Boxscore Nürnberg – Ingolstadt 10.12. (um 18:51 noch leer)",
+   "titel": "Sport1: Ingolstadts Ruopp nach Kopftreffer im Krankenhaus (10.12.)",
+   "url": "https://www.sport1.de/news/eishockey/del/2026/12/del-ingolstadts-ruopp-nach-kopftreffer-im-krankenhaus"
+  },
+  {
+   "titel": "ERC Ingolstadt: Punktlos in Nürnberg (10.12.)",
+   "url": "https://www.erc-ingolstadt.de/saison/punktlos-in-nuernberg"
+  },
+  {
+   "titel": "eishockeynews: Nürnberg – Ingolstadt Spielbericht (10.12.)",
+   "url": "https://www.eishockeynews.de/spiel/nuernberg-gegen-ingolstadt-2026-del-5229167/bericht"
+  },
+  {
+   "titel": "PENNY DEL Boxscore Nürnberg – Ingolstadt 10.12.",
    "url": "https://www.penny-del.org/statistik/spieldetails/10122026_nuernberg-ice-tigers_gg_erc-ingolstadt_4560/boxscore"
+  },
+  {
+   "titel": "eishockeynews: Verletztenliste der DEL",
+   "url": "https://www.eishockeynews.de/artikel/die-verletztenliste-der-deutschen-eishockey-league-1270796"
+  },
+  {
+   "titel": "Red Bull München: Vorschau 25. Spieltag gegen Berlin",
+   "url": "https://www.redbullmuenchen.de/de/news/del-vorschau-25-spieltag-red-bull-muenchen-empfaengt-die-eisbaeren-berlin"
+  },
+  {
+   "titel": "Red Bull München: Hackert und Bauer rücken in DEL-Kader",
+   "url": "https://www.redbullmuenchen.de/de/news/ehc-red-bull-muenchen-moussa-hackert-und-bastian-bauer-ruecken-in-del-kader"
+  },
+  {
+   "titel": "Eisbären: Spitzenspiel an der Isar (10.12.)",
+   "url": "https://www.eisbaeren.de/news/detail/spitzenspiel-an-der-isar"
+  },
+  {
+   "titel": "Adler Mannheim: Performance-Check Schwenningen (10.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/performance-check-schwenninger-wild-wings"
+  },
+  {
+   "titel": "Löwen Frankfurt: Vorschau Krefeld und München (10.12.)",
+   "url": "https://www.loewen-frankfurt.de/saison/aktuelles/details/vorschau-loewen-treffen-auf-krefeld-und-muenchen"
+  },
+  {
+   "titel": "AEV: Später Punkt in Frankfurt (09.12.)",
+   "url": "https://www.aev-panther.de/artikel/aev-holt-ganz-spaeten-punkt-in-frankfurt/01a25c6f-ef7e-7d81-892f-a5ebfc0e291b"
+  },
+  {
+   "titel": "Kölner Haie: Heimspiel gegen Augsburg (10.12.)",
+   "url": "https://www.haie.de/news/haie-gegen-panther-heimspiel-am-freitag-gegen-augsburg-vor-ueber-17-000-fans/"
   },
   {
    "titel": "ran Liveticker Nürnberg – Ingolstadt 10.12.",
