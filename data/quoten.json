@@ -1,5 +1,5 @@
 {
- "stand": "10.12.2026 07:16",
+ "stand": "11.12.2026 05:22",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -7,44 +7,32 @@
   "unibet"
  ],
  "spiele": {
-  "14-1": {
-   "spiel": "Nürnberg Ice Tigers - ERC Ingolstadt",
-   "beginn": "10.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.468,
-   "p_draw60": 0.215,
-   "p_away60": 0.316,
-   "p_home_inkl_ot": 0.582,
-   "total": 6.09
-  },
   "11-13": {
    "spiel": "Kölner Haie - Augsburger Panther",
    "beginn": "11.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.543,
-   "p_draw60": 0.21,
-   "p_away60": 0.247,
-   "p_home_inkl_ot": 0.66,
-   "total": 6.18
+   "p_home60": 0.545,
+   "p_draw60": 0.203,
+   "p_away60": 0.252,
+   "p_home_inkl_ot": 0.657,
+   "total": 6.13
   },
   "5-44": {
    "spiel": "Krefeld Pinguine - Löwen Frankfurt",
    "beginn": "11.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.469,
-   "p_draw60": 0.233,
-   "p_away60": 0.298,
-   "p_home_inkl_ot": 0.592,
+   "p_home60": 0.465,
+   "p_draw60": 0.228,
+   "p_away60": 0.306,
+   "p_home_inkl_ot": 0.584,
    "total": 5.57
   },
   "7-9": {
@@ -52,25 +40,27 @@
    "beginn": "11.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.319,
-   "p_draw60": 0.235,
-   "p_away60": 0.445,
-   "p_home_inkl_ot": 0.43,
-   "total": 5.66
+   "p_home60": 0.334,
+   "p_draw60": 0.23,
+   "p_away60": 0.436,
+   "p_home_inkl_ot": 0.448,
+   "total": 5.67
   },
   "12-3": {
    "spiel": "EHC Red Bull München - Eisbären Berlin",
    "beginn": "11.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.424,
+   "p_home60": 0.416,
    "p_draw60": 0.225,
-   "p_away60": 0.351,
-   "p_home_inkl_ot": 0.54,
+   "p_away60": 0.359,
+   "p_home_inkl_ot": 0.525,
    "total": 6.05
   },
   "15-2": {
@@ -78,13 +68,14 @@
    "beginn": "11.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.263,
-   "p_draw60": 0.216,
-   "p_away60": 0.52,
-   "p_home_inkl_ot": 0.362,
-   "total": 5.6
+   "p_home60": 0.273,
+   "p_draw60": 0.214,
+   "p_away60": 0.512,
+   "p_home_inkl_ot": 0.372,
+   "total": 5.46
   },
   "8-6": {
    "spiel": "Grizzlys Wolfsburg - Straubing Tigers",
@@ -94,9 +85,9 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.343,
+   "p_home60": 0.344,
    "p_draw60": 0.23,
-   "p_away60": 0.427,
+   "p_away60": 0.426,
    "p_home_inkl_ot": 0.456,
    "total": 5.77
   }
