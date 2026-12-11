@@ -1,10 +1,22 @@
 {
  "spieltag": 26,
  "deadline": "Sun 13.12.2026 14:00",
- "erstellt": "11.12.2026 23:38",
+ "erstellt": "12.12.2026 00:46",
  "pucks": 60,
- "xp_gesamt": 35.1,
+ "xp_gesamt": 35.2,
  "aufstellung": [
+  {
+   "spieler_id": 4319,
+   "name": "Jakub Skarek",
+   "team": "Straubing Tigers",
+   "team_id": 6,
+   "pos": "goal",
+   "preis": 3,
+   "dt_pass": false,
+   "xp": 2.79,
+   "gegner": "Schwenninger Wild Wings",
+   "p_start": 1.0
+  },
   {
    "spieler_id": 1459,
    "name": "Jonas Stettmer",
@@ -13,20 +25,8 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": true,
-   "xp": 2.59,
+   "xp": 2.76,
    "gegner": "Grizzlys Wolfsburg",
-   "p_start": 0.8
-  },
-  {
-   "spieler_id": 1211,
-   "name": "Tobias Ancicka",
-   "team": "Augsburger Panther",
-   "team_id": 13,
-   "pos": "goal",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 2.17,
-   "gegner": "Iserlohn Roosters",
    "p_start": 0.8
   },
   {
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.71,
+   "xp": 2.72,
    "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.77,
+   "xp": 1.73,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -73,19 +73,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.69,
-   "gegner": "Krefeld Pinguine",
-   "p_start": null
-  },
-  {
-   "spieler_id": 3412,
-   "name": "Mitchell Reinke",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "def",
-   "preis": 3,
-   "dt_pass": false,
-   "xp": 1.65,
+   "xp": 1.66,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -97,7 +85,7 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.26,
+   "xp": 1.25,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -109,8 +97,20 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.13,
+   "xp": 1.14,
    "gegner": "Löwen Frankfurt",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3931,
+   "name": "Zack Dybowski",
+   "team": "Krefeld Pinguine",
+   "team_id": 5,
+   "pos": "def",
+   "preis": 1,
+   "dt_pass": true,
+   "xp": 0.54,
+   "gegner": "Eisbären Berlin",
    "p_start": null
   },
   {
@@ -121,8 +121,20 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.95,
+   "xp": 2.9,
    "gegner": "Krefeld Pinguine",
+   "p_start": null
+  },
+  {
+   "spieler_id": 1863,
+   "name": "Thomas Heigl",
+   "team": "Nürnberg Ice Tigers",
+   "team_id": 14,
+   "pos": "for",
+   "preis": 5,
+   "dt_pass": true,
+   "xp": 2.4,
+   "gegner": "Adler Mannheim",
    "p_start": null
   },
   {
@@ -133,19 +145,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.96,
-   "gegner": "Krefeld Pinguine",
-   "p_start": null
-  },
-  {
-   "spieler_id": 92,
-   "name": "Leonhard Pföderl",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "for",
-   "preis": 4,
-   "dt_pass": true,
-   "xp": 1.95,
+   "xp": 1.93,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -157,7 +157,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.9,
+   "xp": 1.92,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -169,7 +169,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.59,
+   "xp": 1.6,
    "gegner": "Adler Mannheim",
    "p_start": null
   },
@@ -181,7 +181,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.33,
+   "xp": 1.32,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -205,7 +205,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.1,
+   "xp": 1.09,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -222,18 +222,6 @@
    "p_start": null
   },
   {
-   "spieler_id": 1850,
-   "name": "Philip Feist",
-   "team": "Schwenninger Wild Wings",
-   "team_id": 15,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 1.02,
-   "gegner": "Straubing Tigers",
-   "p_start": null
-  },
-  {
    "spieler_id": 4345,
    "name": "Noah Samanski",
    "team": "Nürnberg Ice Tigers",
@@ -241,8 +229,20 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 0.92,
+   "xp": 1.06,
    "gegner": "Adler Mannheim",
+   "p_start": null
+  },
+  {
+   "spieler_id": 1850,
+   "name": "Philip Feist",
+   "team": "Schwenninger Wild Wings",
+   "team_id": 15,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": true,
+   "xp": 1.0,
+   "gegner": "Straubing Tigers",
    "p_start": null
   },
   {

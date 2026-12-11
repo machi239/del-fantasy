@@ -14,8 +14,8 @@
      "spiele": 15,
      "schnitt": 5.49,
      "summe": 82.4,
-     "median_stufe": 24.6,
-     "abstand": 3.08,
+     "median_stufe": 27.2,
+     "abstand": 2.93,
      "fair": 4,
      "sicherheit": "deutlich"
     },
@@ -28,10 +28,10 @@
      "spiele": 17,
      "schnitt": 2.54,
      "summe": 43.2,
-     "median_stufe": 18.2,
-     "abstand": 1.33,
+     "median_stufe": 20.4,
+     "abstand": 1.21,
      "fair": 3,
-     "sicherheit": "deutlich"
+     "sicherheit": "knapp"
     }
    ],
    "abwertung": [
@@ -45,7 +45,7 @@
      "schnitt": -1.48,
      "summe": -17.8,
      "median_stufe": 47.4,
-     "abstand": 3.48,
+     "abstand": 3.46,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -58,8 +58,8 @@
      "spiele": 9,
      "schnitt": -1.29,
      "summe": -11.6,
-     "median_stufe": 24.6,
-     "abstand": 1.93,
+     "median_stufe": 27.2,
+     "abstand": 2.06,
      "fair": 2,
      "sicherheit": "deutlich"
     },
@@ -72,10 +72,10 @@
      "spiele": 5,
      "schnitt": -0.72,
      "summe": -3.6,
-     "median_stufe": 18.2,
-     "abstand": 1.16,
+     "median_stufe": 20.4,
+     "abstand": 1.27,
      "fair": 1,
-     "sicherheit": "knapp"
+     "sicherheit": "deutlich"
     },
     {
      "id": "4342",
@@ -86,8 +86,8 @@
      "spiele": 15,
      "schnitt": -0.23,
      "summe": -3.4,
-     "median_stufe": 18.2,
-     "abstand": 1.15,
+     "median_stufe": 20.4,
+     "abstand": 1.26,
      "fair": 1,
      "sicherheit": "knapp"
     }
@@ -134,7 +134,7 @@
      "schnitt": 2.34,
      "summe": 56.1,
      "median_stufe": 30.4,
-     "abstand": 1.48,
+     "abstand": 1.47,
      "fair": 5,
      "sicherheit": "deutlich"
     },
@@ -162,7 +162,7 @@
      "schnitt": 0.87,
      "summe": 21.0,
      "median_stufe": 0.7,
-     "abstand": 1.17,
+     "abstand": 1.16,
      "fair": 2,
      "sicherheit": "knapp"
     },
@@ -176,7 +176,7 @@
      "schnitt": 0.78,
      "summe": 18.6,
      "median_stufe": 0.7,
-     "abstand": 1.03,
+     "abstand": 1.02,
      "fair": 2,
      "sicherheit": "knapp"
     },
@@ -220,7 +220,7 @@
      "schnitt": 0.54,
      "summe": 3.8,
      "median_stufe": 30.4,
-     "abstand": 1.53,
+     "abstand": 1.52,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -262,7 +262,7 @@
      "schnitt": 0.17,
      "summe": 3.1,
      "median_stufe": 25.7,
-     "abstand": 1.3,
+     "abstand": 1.29,
      "fair": 2,
      "sicherheit": "deutlich"
     },
@@ -303,8 +303,8 @@
      "spiele": 22,
      "schnitt": 1.12,
      "summe": 24.6,
-     "median_stufe": 40.5,
-     "abstand": 0.91,
+     "median_stufe": 39.9,
+     "abstand": 0.88,
      "fair": 4,
      "sicherheit": "knapp"
     }
@@ -323,7 +323,7 @@
      "schnitt": 2.58,
      "summe": 61.9,
      "median_stufe": 31.1,
-     "abstand": 1.98,
+     "abstand": 1.96,
      "fair": 5,
      "sicherheit": "deutlich"
     },
@@ -337,7 +337,7 @@
      "schnitt": 1.79,
      "summe": 43.0,
      "median_stufe": 15.7,
-     "abstand": 1.75,
+     "abstand": 1.73,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -351,8 +351,22 @@
      "schnitt": 2.4,
      "summe": 57.6,
      "median_stufe": 31.1,
-     "abstand": 1.71,
+     "abstand": 1.69,
      "fair": 5,
+     "sicherheit": "deutlich"
+    },
+    {
+     "id": "4350",
+     "name": "Jackson Cates",
+     "team_id": "14",
+     "preis": 3,
+     "dt_pass": false,
+     "spiele": 25,
+     "schnitt": 1.86,
+     "summe": 46.4,
+     "median_stufe": 19.9,
+     "abstand": 1.69,
+     "fair": 4,
      "sicherheit": "deutlich"
     },
     {
@@ -365,7 +379,7 @@
      "schnitt": 1.85,
      "summe": 44.3,
      "median_stufe": 19.9,
-     "abstand": 1.57,
+     "abstand": 1.55,
      "fair": 4,
      "sicherheit": "deutlich"
     },
@@ -379,22 +393,8 @@
      "schnitt": 1.0,
      "summe": 24.0,
      "median_stufe": 1.4,
-     "abstand": 1.45,
+     "abstand": 1.43,
      "fair": 2,
-     "sicherheit": "deutlich"
-    },
-    {
-     "id": "4350",
-     "name": "Jackson Cates",
-     "team_id": "14",
-     "preis": 3,
-     "dt_pass": false,
-     "spiele": 24,
-     "schnitt": 1.72,
-     "summe": 41.4,
-     "median_stufe": 19.9,
-     "abstand": 1.38,
-     "fair": 4,
      "sicherheit": "deutlich"
     },
     {
@@ -407,7 +407,7 @@
      "schnitt": 2.28,
      "summe": 22.8,
      "median_stufe": 1.4,
-     "abstand": 1.37,
+     "abstand": 1.36,
      "fair": 2,
      "sicherheit": "deutlich"
     },
@@ -421,7 +421,7 @@
      "schnitt": 0.97,
      "summe": 22.3,
      "median_stufe": 1.4,
-     "abstand": 1.34,
+     "abstand": 1.33,
      "fair": 2,
      "sicherheit": "deutlich"
     },
@@ -435,7 +435,7 @@
      "schnitt": 1.65,
      "summe": 39.7,
      "median_stufe": 19.9,
-     "abstand": 1.27,
+     "abstand": 1.26,
      "fair": 4,
      "sicherheit": "deutlich"
     },
@@ -449,7 +449,7 @@
      "schnitt": 1.84,
      "summe": 35.0,
      "median_stufe": 15.7,
-     "abstand": 1.24,
+     "abstand": 1.22,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -463,7 +463,7 @@
      "schnitt": 0.89,
      "summe": 20.5,
      "median_stufe": 1.4,
-     "abstand": 1.23,
+     "abstand": 1.21,
      "fair": 2,
      "sicherheit": "deutlich"
     },
@@ -477,7 +477,7 @@
      "schnitt": 2.12,
      "summe": 48.8,
      "median_stufe": 31.1,
-     "abstand": 1.14,
+     "abstand": 1.13,
      "fair": 5,
      "sicherheit": "knapp"
     },
@@ -491,7 +491,7 @@
      "schnitt": 0.79,
      "summe": 19.0,
      "median_stufe": 1.4,
-     "abstand": 1.13,
+     "abstand": 1.12,
      "fair": 2,
      "sicherheit": "knapp"
     },
@@ -505,7 +505,7 @@
      "schnitt": 2.31,
      "summe": 48.5,
      "median_stufe": 31.1,
-     "abstand": 1.12,
+     "abstand": 1.11,
      "fair": 5,
      "sicherheit": "knapp"
     },
@@ -519,22 +519,8 @@
      "schnitt": 1.35,
      "summe": 32.4,
      "median_stufe": 15.7,
-     "abstand": 1.07,
+     "abstand": 1.06,
      "fair": 3,
-     "sicherheit": "knapp"
-    },
-    {
-     "id": "3950",
-     "name": "Mathew Santos",
-     "team_id": "5",
-     "preis": 3,
-     "dt_pass": false,
-     "spiele": 23,
-     "schnitt": 1.57,
-     "summe": 36.0,
-     "median_stufe": 19.9,
-     "abstand": 1.04,
-     "fair": 4,
      "sicherheit": "knapp"
     }
    ],
@@ -549,7 +535,7 @@
      "schnitt": -0.07,
      "summe": -1.5,
      "median_stufe": 31.1,
-     "abstand": 2.1,
+     "abstand": 2.07,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -563,7 +549,7 @@
      "schnitt": 3.3,
      "summe": 3.3,
      "median_stufe": 31.1,
-     "abstand": 1.79,
+     "abstand": 1.77,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -577,7 +563,7 @@
      "schnitt": 0.21,
      "summe": 5.1,
      "median_stufe": 31.1,
-     "abstand": 1.67,
+     "abstand": 1.65,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -591,7 +577,7 @@
      "schnitt": -0.43,
      "summe": -8.6,
      "median_stufe": 15.7,
-     "abstand": 1.57,
+     "abstand": 1.55,
      "fair": 1,
      "sicherheit": "deutlich"
     },
@@ -605,7 +591,7 @@
      "schnitt": 0.36,
      "summe": 8.7,
      "median_stufe": 31.1,
-     "abstand": 1.44,
+     "abstand": 1.43,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -619,7 +605,7 @@
      "schnitt": 0.1,
      "summe": 0.2,
      "median_stufe": 19.9,
-     "abstand": 1.27,
+     "abstand": 1.25,
      "fair": 2,
      "sicherheit": "deutlich"
     },
@@ -633,7 +619,7 @@
      "schnitt": 0.5,
      "summe": 2.5,
      "median_stufe": 19.9,
-     "abstand": 1.12,
+     "abstand": 1.11,
      "fair": 2,
      "sicherheit": "knapp"
     },
@@ -647,7 +633,7 @@
      "schnitt": 0.83,
      "summe": 17.4,
      "median_stufe": 34.0,
-     "abstand": 1.07,
+     "abstand": 1.06,
      "fair": 4,
      "sicherheit": "knapp"
     },
@@ -661,8 +647,22 @@
      "schnitt": -0.03,
      "summe": -0.7,
      "median_stufe": 15.7,
-     "abstand": 1.06,
+     "abstand": 1.05,
      "fair": 1,
+     "sicherheit": "knapp"
+    },
+    {
+     "id": "3432",
+     "name": "Juhani Tyrväinen",
+     "team_id": "11",
+     "preis": 3,
+     "dt_pass": false,
+     "spiele": 20,
+     "schnitt": 0.19,
+     "summe": 3.7,
+     "median_stufe": 19.9,
+     "abstand": 1.03,
+     "fair": 2,
      "sicherheit": "knapp"
     }
    ],
