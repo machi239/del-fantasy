@@ -1,5 +1,5 @@
 {
- "stand": "11.12.2026 05:22",
+ "stand": "11.12.2026 09:04",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -15,11 +15,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.545,
-   "p_draw60": 0.203,
+   "p_home60": 0.544,
+   "p_draw60": 0.204,
    "p_away60": 0.252,
-   "p_home_inkl_ot": 0.657,
-   "total": 6.13
+   "p_home_inkl_ot": 0.656,
+   "total": 6.1
   },
   "5-44": {
    "spiel": "Krefeld Pinguine - Löwen Frankfurt",
@@ -43,11 +43,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.334,
-   "p_draw60": 0.23,
-   "p_away60": 0.436,
-   "p_home_inkl_ot": 0.448,
-   "total": 5.67
+   "p_home60": 0.331,
+   "p_draw60": 0.231,
+   "p_away60": 0.438,
+   "p_home_inkl_ot": 0.445,
+   "total": 5.71
   },
   "12-3": {
    "spiel": "EHC Red Bull München - Eisbären Berlin",
@@ -57,11 +57,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.416,
+   "p_home60": 0.433,
    "p_draw60": 0.225,
-   "p_away60": 0.359,
-   "p_home_inkl_ot": 0.525,
-   "total": 6.05
+   "p_away60": 0.342,
+   "p_home_inkl_ot": 0.549,
+   "total": 6.03
   },
   "15-2": {
    "spiel": "Schwenninger Wild Wings - Adler Mannheim",
@@ -73,9 +73,9 @@
    ],
    "p_home60": 0.273,
    "p_draw60": 0.214,
-   "p_away60": 0.512,
+   "p_away60": 0.513,
    "p_home_inkl_ot": 0.372,
-   "total": 5.46
+   "total": 5.48
   },
   "8-6": {
    "spiel": "Grizzlys Wolfsburg - Straubing Tigers",
