@@ -1,9 +1,9 @@
 {
  "spieltag": 26,
  "deadline": "Sun 13.12.2026 14:00",
- "erstellt": "12.12.2026 09:14",
+ "erstellt": "12.12.2026 16:41",
  "pucks": 60,
- "xp_gesamt": 36.0,
+ "xp_gesamt": 36.6,
  "aufstellung": [
   {
    "spieler_id": 4319,
@@ -13,9 +13,9 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": false,
-   "xp": 2.96,
+   "xp": 3.01,
    "gegner": "Schwenninger Wild Wings",
-   "p_start": 1.0
+   "p_start": 0.95
   },
   {
    "spieler_id": 1211,
@@ -25,9 +25,9 @@
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 2.23,
+   "xp": 2.37,
    "gegner": "Iserlohn Roosters",
-   "p_start": 0.8
+   "p_start": 0.85
   },
   {
    "spieler_id": 2411,
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.94,
+   "xp": 2.92,
    "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
@@ -49,20 +49,20 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.11,
+   "xp": 2.16,
    "gegner": "Kölner Haie",
    "p_start": null
   },
   {
-   "spieler_id": 4701,
-   "name": "Brandon Davidson",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
+   "spieler_id": 4251,
+   "name": "Robin Press",
+   "team": "Kölner Haie",
+   "team_id": 11,
    "pos": "def",
-   "preis": 3,
+   "preis": 4,
    "dt_pass": false,
-   "xp": 1.83,
-   "gegner": "Krefeld Pinguine",
+   "xp": 2.15,
+   "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
   {
@@ -73,7 +73,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.76,
+   "xp": 1.81,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -85,7 +85,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.72,
+   "xp": 1.66,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -97,7 +97,7 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.2,
+   "xp": 1.24,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -121,19 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 3.07,
-   "gegner": "Krefeld Pinguine",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1796,
-   "name": "Markus Vikingstad",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "for",
-   "preis": 4,
-   "dt_pass": true,
-   "xp": 2.04,
+   "xp": 3.26,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -145,7 +133,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.03,
+   "xp": 2.21,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -157,8 +145,20 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.01,
+   "xp": 2.06,
    "gegner": "Löwen Frankfurt",
+   "p_start": null
+  },
+  {
+   "spieler_id": 1796,
+   "name": "Markus Vikingstad",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
+   "pos": "for",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 2.03,
+   "gegner": "Krefeld Pinguine",
    "p_start": null
   },
   {
@@ -169,7 +169,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.94,
+   "xp": 1.9,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -181,7 +181,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.27,
+   "xp": 1.34,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -193,7 +193,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.24,
+   "xp": 1.22,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -205,32 +205,8 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.05,
+   "xp": 1.0,
    "gegner": "Iserlohn Roosters",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1306,
-   "name": "Tim Wohlgemuth",
-   "team": "Augsburger Panther",
-   "team_id": 13,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 1.01,
-   "gegner": "Iserlohn Roosters",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1850,
-   "name": "Philip Feist",
-   "team": "Schwenninger Wild Wings",
-   "team_id": 15,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 0.97,
-   "gegner": "Straubing Tigers",
    "p_start": null
   },
   {
@@ -241,20 +217,44 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.92,
+   "xp": 0.99,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
   {
-   "spieler_id": 1856,
-   "name": "Lennard Nieleck",
-   "team": "Adler Mannheim",
-   "team_id": 2,
+   "spieler_id": 1850,
+   "name": "Philip Feist",
+   "team": "Schwenninger Wild Wings",
+   "team_id": 15,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": true,
+   "xp": 0.98,
+   "gegner": "Straubing Tigers",
+   "p_start": null
+  },
+  {
+   "spieler_id": 1704,
+   "name": "Roman Kechter",
+   "team": "Pinguins Bremerhaven",
+   "team_id": 9,
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.54,
-   "gegner": "Nürnberg Ice Tigers",
+   "xp": 0.56,
+   "gegner": "Kölner Haie",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3323,
+   "name": "Vadim Schreiner",
+   "team": "Schwenninger Wild Wings",
+   "team_id": 15,
+   "pos": "for",
+   "preis": 1,
+   "dt_pass": true,
+   "xp": 0.56,
+   "gegner": "Straubing Tigers",
    "p_start": null
   }
  ]

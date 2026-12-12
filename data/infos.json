@@ -4,7 +4,7 @@
   "2804": 1,
   "1753": 0,
   "4308": 1,
-  "1704": 0.5,
+  "1704": 1,
   "3391": 1,
   "1790": 0,
   "1763": 0,
@@ -61,12 +61,12 @@
   "426": 0.5,
   "3530": 1,
   "1904": 0,
-  "990": 0.5,
+  "990": 1,
   "4319": 1,
   "486": 0.5,
   "1430": 1,
   "4897": 1,
-  "4336": 0.5,
+  "4336": 1,
   "1887": 1,
   "3424": 1,
   "1594": 1,
@@ -108,7 +108,7 @@
   "506": 0,
   "3410": 1,
   "2209": 0,
-  "2121": 0,
+  "2121": 1,
   "4318": 1,
   "1811": 1,
   "3557": 0,
@@ -132,7 +132,7 @@
   "80": 1,
   "648": 1,
   "1684": 1,
-  "597": 0.5,
+  "597": 1,
   "3560": 1,
   "3559": 0,
   "4160": 0,
@@ -195,7 +195,7 @@
   "1825": 1,
   "2521": 0,
   "1694": 1,
-  "4307": 0,
+  "4307": 1,
   "3551": 1,
   "4310": 0,
   "2817": 0,
@@ -208,7 +208,7 @@
   "3586": 0,
   "16": 0,
   "2801": 0.5,
-  "554": 0.5,
+  "554": 1,
   "2798": 1,
   "1441": 1,
   "4157": 1,
@@ -222,7 +222,7 @@
   "2816": 1,
   "4251": 1,
   "3562": 0,
-  "4701": 1,
+  "4701": 0.5,
   "3533": 1,
   "4311": 0,
   "487": 1,
@@ -252,7 +252,7 @@
   "4330": 1,
   "4331": 1,
   "4911": 0,
-  "2813": 1,
+  "2813": 0.5,
   "2877": 1,
   "551": 1,
   "1364": 1,
@@ -272,7 +272,7 @@
   "1547": 1,
   "1585": 0,
   "1615": 1,
-  "1795": 0.5,
+  "1795": 0,
   "3546": 1,
   "4149": 1,
   "4171": 1,
@@ -296,7 +296,7 @@
   "2028": 0.5,
   "3597": 1,
   "2387": 1,
-  "2113": 0,
+  "2113": 1,
   "4314": 0,
   "3476": 0,
   "1425": 1,
@@ -310,9 +310,21 @@
   "3579": 1,
   "4345": 1
  },
- "goalie_start": {},
+ "goalie_start": {
+  "4319": 0.95,
+  "1211": 0.85,
+  "3593": 0.15,
+  "1069": 0.35,
+  "4312": 0.65,
+  "516": 0.85,
+  "4157": 0.15,
+  "4154": 0.95,
+  "1459": 0.85,
+  "500": 0.7,
+  "1985": 0.3
+ },
  "notizen": {
-  "2868": "Puck am 10.12. in Nürnberg an Hinterkopf/Helm, ins Krankenhaus; laut ERC 'den Umständen entsprechend gut', Einsatz Sonntag offen",
+  "2868": "Puck am 10.12. in Nürnberg an den Helm, Krankenhaus; kein neuer Stand, Einsatz Sonntag offen",
   "4346": "fehlte auch am 10.12. (krank)",
   "2387": "Sperre mit dem Spiel am 10.12. abgesessen, ab 11.12. wieder spielberechtigt",
   "1313": "spielte am 10.12. wieder",
@@ -320,26 +332,41 @@
   "2020": "spielte am 10.12. wieder",
   "4347": "zurück, stand am 10.12. im Tor (3:1 gegen Ingolstadt)",
   "4331": "spielte am 10.12. wieder",
-  "2028": "fehlte zuletzt, Grund unbekannt",
+  "2028": "fehlte auch am 11.12. in Wolfsburg, Grund unbekannt",
   "1360": "fehlte zuletzt, Grund unbekannt",
   "88": "fehlte zuletzt, Grund unbekannt",
   "1674": "fehlte zuletzt, Grund unbekannt",
-  "1704": "fehlte am 08.12. krank",
-  "990": "fehlte zuletzt, Grund unbekannt",
   "2019": "fehlte zuletzt, Grund unbekannt",
   "1903": "fehlte zuletzt, Grund unbekannt",
-  "554": "fehlte zuletzt, Grund unbekannt",
   "426": "fehlte zuletzt, Grund unbekannt",
-  "597": "fehlte zuletzt, Grund unbekannt",
   "528": "Oberkörper; Rückkehr laut Löwen-Vorschau (10.12.) gegen Krefeld erhofft",
-  "4336": "laut Adler-Performance-Check (10.12.) Rückkehr zum Derby am 11.12. unklar",
   "1088": "fehlt laut eishockeynews aus persönlichen Gründen auf unbestimmte Zeit",
-  "1211": "Augsburg spielt Fr in Köln und So gegen Iserlohn; beim letzten Fr/So-Doppel (27./29.11.) startete Peyton Jones am Sonntag",
-  "1069": "laut Münchner Vorschau (11.12.) derzeit Nr. 1 vor LaFontaine"
+  "1211": "Peyton Jones stand am 11.12. in Köln im Tor (laut AEV einziger Wechsel); Ancicka damit klarer Kandidat für Sonntag",
+  "1069": "stand am 11.12. in München im Tor; zuletzt Wechsel mit LaFontaine (04. LaF, 06. Neffin, 09. LaF, 11. Neffin)",
+  "2113": "spielte am 11.12. beim 8:3 gegen Augsburg wieder (Vorlage)",
+  "1704": "spielte am 11.12. in Iserlohn wieder",
+  "990": "spielte am 11.12. in Iserlohn wieder",
+  "4307": "spielte am 11.12. in Iserlohn wieder",
+  "2121": "stand am 11.12. in Wolfsburg wieder im Kader",
+  "554": "spielte am 11.12. in Schwenningen wieder (3 Vorlagen)",
+  "597": "spielte am 11.12. gegen Mannheim wieder (2 Vorlagen)",
+  "4336": "laut Wild-Wings-Vorschau (10.12.) Rückkehr am 11.12.",
+  "1795": "Kapitän am 08.12. gegen Wolfsburg verletzt ausgeschieden, fehlte am 11.12.",
+  "4701": "fehlte am 11.12. in München (Grund unbekannt; Berlin mit Krankheitswelle)",
+  "2813": "fehlte am 10.12. in Nürnberg, Grund unbekannt",
+  "550": "spielte am 11.12. gegen Berlin (Vorlage)",
+  "4312": "nach Neffins Einsatz am Freitag Favorit für Sonntag gegen Krefeld",
+  "516": "Juvonen hielt am 11.12. gegen Augsburg; Brückmann sonst Stammtorhüter, daher Favorit in Bremerhaven",
+  "4319": "Shutout am 11.12. in Wolfsburg (30 Paraden)",
+  "500": "Hildebrand stand am 11.12. in Schwenningen im Tor; zuletzt Wechsel, daher Franzreb Favorit gegen Nürnberg"
  },
  "risiken": [
   {
-   "text": "Sam Ruopp (Ingolstadt) nach Kopftreffer fraglich. Puck traf ihn am 10.12. in Nürnberg am Hinterkopf, Krankenhaus zur Vorsicht; laut ERC geht es ihm den Umständen entsprechend gut. Steht in der Aufstellung; Einsatz am 13.12. gegen Wolfsburg offen.",
+   "text": "Brandon Davidson (Berlin) fraglich. Er fehlte am 11.12. beim 2:5 in München ohne genannten Grund; Berlin spricht von Verletzungen und einer Krankheitswelle. Steht in der Aufstellung; Alternativen in der Verteidigung z. B. Robin Press (Köln, 4) oder Marcel Brandt (Straubing, 5).",
+   "schwer": true
+  },
+  {
+   "text": "Sam Ruopp (Ingolstadt) nach Kopftreffer fraglich. Puck traf ihn am 10.12. in Nürnberg am Helm, Krankenhaus zur Vorsicht; seitdem kein neuer Stand. Einsatz am 13.12. gegen Wolfsburg offen.",
    "schwer": true
   },
   {
@@ -363,17 +390,17 @@
    "bis": "2026-12-27"
   },
   {
-   "text": "Köln weiter ohne Tyrväinen und Austin. Beide fehlten auch beim 1:4 gegen Krefeld am 08.12. (Tyrväinen angeschlagen, Austin krank); Brückmann hielt nur 14 von 17 Schüssen.",
+   "text": "Köln: Austin zurück, Tyrväinen weiter fraglich. Brady Austin spielte beim 8:3 gegen Augsburg am 11.12. (Vorlage); Tyrväinen laut eishockeynews angeschlagen, Einsatz fraglich. Juvonen hielt am Freitag, Brückmann Favorit für Sonntag.",
    "schwer": false,
    "bis": "2026-12-13"
   },
   {
-   "text": "Bremerhaven ohne Max Görtz für Wochen. Görtz verdrehte sich am 08.12. das Knie (laut Sportdirektor Furchner 'wochenlang'), Kapitän Wejse ebenfalls verletzt raus, Kechter krank; dazu Reinwald, Bettahar, Conrad, Roßmy, Rausch, Krämmer.",
+   "text": "Bremerhaven ohne Görtz und Kapitän Wejse. Beide fielen am 08.12. gegen Wolfsburg verletzt aus (Görtz laut Sportdirektor wochenlang); Kechter, Reinwald und Jensen spielten am 11.12. in Iserlohn wieder. Weiter fehlen Bettahar, Conrad, Roßmy, Rausch, Krämmer.",
    "schwer": true,
    "bis": "2027-01-10"
   },
   {
-   "text": "Straubing weiter ohne Kersten, Leonhardt, J.-C. Beaudin und Torhüter Bugl. McKenzie fehlte am 08.12. erneut ohne Grund, Alex Green am 08.12. im Gesicht getroffen; Elynuik-Hattrick beim 4:2 gegen Nürnberg.",
+   "text": "Straubing weiter ohne Kersten, Leonhardt, McKenzie und Torhüter Bugl. Beim 1:0 in Wolfsburg am 11.12. (Shutout Skarek) fehlten diese vier; J.-C. Beaudin, Madden und Green spielten.",
    "schwer": false,
    "bis": "2026-12-13"
   },
@@ -403,9 +430,9 @@
    "bis": "2026-12-31"
   },
   {
-   "text": "Fabio Wagner (München) fällt weiter aus. Unterkörperverletzung vom 08.11., fehlte auch am 04.12.; Rückkehr laut petzpowerplay frühestens um den 12.12.",
+   "text": "Fabio Wagner (München) fällt weiter aus. Unterkörperverletzung vom 08.11., laut eishockeynews-Verletztenliste noch mehrere Wochen.",
    "schwer": true,
-   "bis": "2026-12-12"
+   "bis": "2026-12-31"
   },
   {
    "text": "Rausch, Roßmy und Krämmer (Bremerhaven) Saison-Aus. Schwere Knieverletzungen.",
@@ -479,6 +506,16 @@
   },
   {
    "text": "Brandon Biro (Frankfurt) fällt auf unbestimmte Zeit aus. Oberkörperverletzung am 20.11. erneut aufgebrochen; Noah Dunham spielte am 29.11. wieder.",
+   "schwer": false,
+   "bis": "2026-12-13"
+  },
+  {
+   "text": "Patrick Khodorenko verlässt Berlin. Vertrag am 11.12. aufgelöst, Reha verlief nicht nach Plan; als Ersatz kommt Riley Damiani (Debüt evtl. am Wochenende).",
+   "schwer": false,
+   "bis": "2027-03-07"
+  },
+  {
+   "text": "Torhüterwechsel bei Berlin und Augsburg wahrscheinlich. Neffin (Berlin) und Peyton Jones (Augsburg) spielten am Freitag; am Sonntag sind LaFontaine bzw. Ancicka die Favoriten.",
    "schwer": false,
    "bis": "2026-12-13"
   }
@@ -1375,8 +1412,60 @@
   {
    "titel": "EHC München Liveblog 22.11.",
    "url": "https://www.redbullmuenchen.de/de/spiel/6bhPPY3FkUR5a3R5aAqpyN/blog"
+  },
+  {
+   "titel": "PENNY DEL: Köln – Augsburg 8:3 (11.12.)",
+   "url": "https://www.penny-del.org/statistik/spieldetails/11122026_koelner-haie_gg_augsburger-panther_4561"
+  },
+  {
+   "titel": "AEV: Chancenlos in Köln",
+   "url": "https://www.aev-panther.de/artikel/chancenlos-in-koeln/01a26687-d614-7d8d-aa00-8a3f8b0c28d1"
+  },
+  {
+   "titel": "Eisbären: Niederlage an der Isar",
+   "url": "https://www.eisbaeren.de/news/detail/niederlage-an-der-isar"
+  },
+  {
+   "titel": "Eisbären: Meister-Duell am 3. Advent",
+   "url": "https://www.eisbaeren.de/news/detail/meister-duell-am-3-advent"
+  },
+  {
+   "titel": "hockeyweb: Eisbären verpflichten Damiani – Khodorenko geht",
+   "url": "https://www.hockeyweb.de/del/eisb%C3%A4ren-berlin-verpflichten-riley-damiani-patrick-khodorenko-geht-115940"
+  },
+  {
+   "titel": "PENNY DEL: München – Berlin 5:2",
+   "url": "https://www.penny-del.org/statistik/spieldetails/11122026_ehc-red-bull-muenchen_gg_eisbaeren-berlin_4564"
+  },
+  {
+   "titel": "Straubing: Tigers feiern 1:0-Auswärtssieg in Wolfsburg",
+   "url": "https://www.straubing-tigers.de/tigers-feiern-10-auswaertssieg-in-wolfsburg/"
+  },
+  {
+   "titel": "Fischtown Pinguins: Niederlage in Iserlohn nach Penaltyschießen",
+   "url": "https://fischtown-pinguins.de/pinguins-verlieren-in-iserlohn-nach-penaltyschiessen/"
+  },
+  {
+   "titel": "Haie: 8:3-Heimsieg über Augsburg",
+   "url": "https://www.haie.de/news/25-83-heimsieg-ueber-augsburg/"
+  },
+  {
+   "titel": "PENNY DEL: Schwenningen – Mannheim 3:5",
+   "url": "https://www.penny-del.org/statistik/spieldetails/11122026_schwenninger-wild-wings_gg_adler-mannheim_4565"
+  },
+  {
+   "titel": "Wild Wings: Den Spielverlauf selbst bestimmen (Vorschau)",
+   "url": "https://www.schwenninger-wildwings.de/aktuell/den-spielverlauf-selbst-bestimmen/"
+  },
+  {
+   "titel": "PENNY DEL: Iserlohn – Bremerhaven 4:3 n.P.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/11122026_iserlohn-roosters_gg_pinguins-bremerhaven_4563"
+  },
+  {
+   "titel": "PENNY DEL: Krefeld – Frankfurt 3:2 n.V.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/11122026_krefeld-pinguine_gg_loewen-frankfurt_4562"
   }
  ],
  "odds": {},
- "odds_quellen": {}
+ "odds_quellen": []
 }
