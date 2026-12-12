@@ -1,7 +1,7 @@
 {
  "spieltag": 26,
  "deadline": "Sun 13.12.2026 14:00",
- "erstellt": "12.12.2026 05:33",
+ "erstellt": "12.12.2026 09:14",
  "budget": 60,
  "pucks": 60,
  "auslaender": 9,
@@ -14,8 +14,8 @@
    "quelle": "Quoten",
    "xg_heim": 3.14,
    "xg_gast": 2.74,
-   "p_heim_60": 0.481,
-   "p_gast_60": 0.352
+   "p_heim_60": 0.48,
+   "p_gast_60": 0.353
   },
   {
    "spiel": "Eisbären Berlin - Krefeld Pinguine",
@@ -34,8 +34,8 @@
    "quelle": "Quoten",
    "xg_heim": 2.75,
    "xg_gast": 2.99,
-   "p_heim_60": 0.377,
-   "p_gast_60": 0.454
+   "p_heim_60": 0.375,
+   "p_gast_60": 0.455
   },
   {
    "spiel": "Adler Mannheim - Nürnberg Ice Tigers",
@@ -74,8 +74,8 @@
    "quelle": "Quoten",
    "xg_heim": 3.35,
    "xg_gast": 2.44,
-   "p_heim_60": 0.566,
-   "p_gast_60": 0.276
+   "p_heim_60": 0.563,
+   "p_gast_60": 0.277
   }
  ],
  "aufstellung": [
@@ -110,18 +110,18 @@
    "dt_pass": true,
    "gewaehlt_pct": 10.7,
    "spiele": 17,
-   "xp": 2.24,
+   "xp": 2.23,
    "gegner_id": 7,
    "heim": true,
    "hinweis": "",
    "p_start": 0.8,
-   "p_sieg60": 0.57,
+   "p_sieg60": 0.56,
    "fangquote": 0.91,
-   "xga": 2.13,
+   "xga": 2.14,
    "xsv": 23.0,
    "team": "Augsburger Panther",
    "gegner": "Iserlohn Roosters",
-   "wert_pro_puck": 1.12
+   "wert_pro_puck": 1.11
   },
   {
    "spieler_id": 2411,
@@ -159,7 +159,7 @@
    "hinweis": "",
    "ppg": 2.21,
    "toi_faktor": 0.99,
-   "matchup": 0.97,
+   "matchup": 0.96,
    "p_einsatz": 1,
    "team": "Pinguins Bremerhaven",
    "gegner": "Kölner Haie",
@@ -556,7 +556,7 @@
     "dt_pass": true,
     "gewaehlt_pct": 8.4,
     "spiele": 18,
-    "xp": 2.35,
+    "xp": 2.34,
     "gegner_id": 8,
     "heim": true,
     "hinweis": "",
@@ -592,6 +592,28 @@
     "wert_pro_puck": 0.63
    },
    {
+    "spieler_id": 516,
+    "name": "Felix Brückmann",
+    "team_id": 11,
+    "pos": "goal",
+    "preis": 2,
+    "dt_pass": true,
+    "gewaehlt_pct": 6.2,
+    "spiele": 11,
+    "xp": 1.84,
+    "gegner_id": 9,
+    "heim": false,
+    "hinweis": "",
+    "p_start": 0.8,
+    "p_sieg60": 0.46,
+    "fangquote": 0.911,
+    "xga": 2.38,
+    "xsv": 25.1,
+    "team": "Kölner Haie",
+    "gegner": "Pinguins Bremerhaven",
+    "wert_pro_puck": 0.92
+   },
+   {
     "spieler_id": 4312,
     "name": "Jack LaFontaine",
     "team_id": 3,
@@ -611,28 +633,6 @@
     "xsv": 24.8,
     "team": "Eisbären Berlin",
     "gegner": "Krefeld Pinguine",
-    "wert_pro_puck": 0.92
-   },
-   {
-    "spieler_id": 516,
-    "name": "Felix Brückmann",
-    "team_id": 11,
-    "pos": "goal",
-    "preis": 2,
-    "dt_pass": true,
-    "gewaehlt_pct": 6.2,
-    "spiele": 11,
-    "xp": 1.83,
-    "gegner_id": 9,
-    "heim": false,
-    "hinweis": "",
-    "p_start": 0.8,
-    "p_sieg60": 0.45,
-    "fangquote": 0.911,
-    "xga": 2.38,
-    "xsv": 25.1,
-    "team": "Kölner Haie",
-    "gegner": "Pinguins Bremerhaven",
     "wert_pro_puck": 0.92
    }
   ],
@@ -667,13 +667,13 @@
     "dt_pass": false,
     "gewaehlt_pct": 12.5,
     "spiele": 25,
-    "xp": 2.15,
+    "xp": 2.16,
     "gegner_id": 9,
     "heim": false,
     "hinweis": "Eiszeit steigt",
     "ppg": 1.81,
     "toi_faktor": 1.17,
-    "matchup": 1.01,
+    "matchup": 1.02,
     "p_einsatz": 1,
     "team": "Kölner Haie",
     "gegner": "Pinguins Bremerhaven",
@@ -694,7 +694,7 @@
     "hinweis": "",
     "ppg": 1.71,
     "toi_faktor": 1.07,
-    "matchup": 1.05,
+    "matchup": 1.04,
     "p_einsatz": 1,
     "team": "ERC Ingolstadt",
     "gegner": "Grizzlys Wolfsburg",

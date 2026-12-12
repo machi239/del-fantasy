@@ -1,7 +1,7 @@
 {
  "spieltag": 26,
  "deadline": "Sun 13.12.2026 14:00",
- "erstellt": "12.12.2026 05:33",
+ "erstellt": "12.12.2026 09:14",
  "pucks": 60,
  "xp_gesamt": 36.0,
  "aufstellung": [
@@ -25,7 +25,7 @@
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 2.24,
+   "xp": 2.23,
    "gegner": "Iserlohn Roosters",
    "p_start": 0.8
   },
