@@ -1,5 +1,5 @@
 {
- "stand": "13.12.2026 03:50",
+ "stand": "13.12.2026 07:26",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -15,11 +15,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.641,
-   "p_draw60": 0.183,
+   "p_home60": 0.639,
+   "p_draw60": 0.185,
    "p_away60": 0.176,
-   "p_home_inkl_ot": 0.746,
-   "total": 6.16
+   "p_home_inkl_ot": 0.745,
+   "total": 6.2
   },
   "9-11": {
    "spiel": "Pinguins Bremerhaven - Kölner Haie",
@@ -30,10 +30,10 @@
     "unibet"
    ],
    "p_home60": 0.343,
-   "p_draw60": 0.224,
-   "p_away60": 0.433,
-   "p_home_inkl_ot": 0.455,
-   "total": 5.89
+   "p_draw60": 0.227,
+   "p_away60": 0.431,
+   "p_home_inkl_ot": 0.456,
+   "total": 5.95
   },
   "1-8": {
    "spiel": "ERC Ingolstadt - Grizzlys Wolfsburg",
@@ -43,10 +43,10 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.469,
-   "p_draw60": 0.217,
-   "p_away60": 0.314,
-   "p_home_inkl_ot": 0.583,
+   "p_home60": 0.465,
+   "p_draw60": 0.218,
+   "p_away60": 0.317,
+   "p_home_inkl_ot": 0.58,
    "total": 5.89
   },
   "44-12": {
@@ -57,11 +57,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.2,
-   "p_draw60": 0.198,
-   "p_away60": 0.603,
-   "p_home_inkl_ot": 0.287,
-   "total": 5.84
+   "p_home60": 0.197,
+   "p_draw60": 0.195,
+   "p_away60": 0.608,
+   "p_home_inkl_ot": 0.283,
+   "total": 5.83
   },
   "2-14": {
    "spiel": "Adler Mannheim - Nürnberg Ice Tigers",
@@ -74,7 +74,7 @@
    "p_home60": 0.521,
    "p_draw60": 0.213,
    "p_away60": 0.265,
-   "p_home_inkl_ot": 0.642,
+   "p_home_inkl_ot": 0.641,
    "total": 5.74
   },
   "6-15": {
