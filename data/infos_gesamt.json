@@ -341,19 +341,9 @@
    "bis": "2026-12-27"
   },
   {
-   "text": "Köln ohne Noebels und Tyrväinen, Juvonen im Tor. Laut Haie-Liveticker vom 13.12. sind Noebels und Tyrväinen nicht dabei, Fischbuch ist zurück; Juvonen startet, Brückmann Backup. Press steht in der Starting Six.",
-   "schwer": true,
-   "bis": "2026-12-13"
-  },
-  {
    "text": "Bremerhaven ohne Görtz und Kapitän Wejse. Beide fielen am 08.12. gegen Wolfsburg verletzt aus (Görtz laut Sportdirektor wochenlang); Kechter, Reinwald und Jensen spielten am 11.12. in Iserlohn wieder. Weiter fehlen Bettahar, Conrad, Roßmy, Rausch, Krämmer.",
    "schwer": true,
    "bis": "2027-01-10"
-  },
-  {
-   "text": "Straubing weiter ohne Kersten, Leonhardt, McKenzie und Torhüter Bugl. Beim 1:0 in Wolfsburg am 11.12. (Shutout Skarek) fehlten diese vier; J.-C. Beaudin, Madden und Green spielten.",
-   "schwer": false,
-   "bis": "2026-12-13"
   },
   {
    "text": "Ryan Murphy (München) fällt mehrere Wochen aus. Unterkörperverletzung, laut Vereinsmeldung vom 25.11. mindestens zehn DEL-Spiele.",
@@ -364,11 +354,6 @@
    "text": "Max Calce verlässt Mannheim. Wechsel zu den Brantford Bulldogs (OHL) laut Vereinsmeldung.",
    "schwer": true,
    "bis": "2027-03-07"
-  },
-  {
-   "text": "Chris DeSousa (München) fällt weiter aus. Oberkörperverletzung, fehlte auch am 04.12.; Quinney und Warnecke spielten.",
-   "schwer": true,
-   "bis": "2026-12-13"
   },
   {
    "text": "Straubing ohne Torhüter Florian Bugl. Unterkörperverletzung, laut Verein Langzeitverletzter; Skarek ist Starter (24., 27., 29.11.).",
@@ -426,19 +411,9 @@
    "bis": "2027-01-15"
   },
   {
-   "text": "Nathan Burns und Nicolas Appendino (Ingolstadt) fallen weiter aus. Burns Gehirnerschütterung, Appendino Unterkörper, beide unbestimmt; fehlten auch am 10.12. Wasenden ist zurück.",
-   "schwer": false,
-   "bis": "2026-12-13"
-  },
-  {
    "text": "Philipp Krauß (Augsburg) fällt wochenlang aus. Oberkörperverletzung, Operation laut AEV-Meldung vom 23.11.",
    "schwer": false,
    "bis": "2026-12-20"
-  },
-  {
-   "text": "Sean Malone (Augsburg) fällt weiter aus. Hartnäckige Oberkörperverletzung, trainiert ohne Körperkontakt, Rückkehr vorsichtig geplant.",
-   "schwer": false,
-   "bis": "2026-12-13"
   },
   {
    "text": "Philipp Bidoul verlässt Frankfurt. Vertrag aufgelöst, Wechsel nach Memmingen (DEL2).",
@@ -451,24 +426,9 @@
    "bis": "2027-02-28"
   },
   {
-   "text": "Nürnberg fast wieder komplett. Beim 3:1 gegen Ingolstadt am 10.12. spielten Janett (im Tor), Jakob Weber, Eham und Ustorf wieder; nur Dufour fehlte weiter, Barratts Sperre ist abgesessen.",
-   "schwer": false,
-   "bis": "2026-12-13"
-  },
-  {
-   "text": "Brandon Biro (Frankfurt) fällt auf unbestimmte Zeit aus. Oberkörperverletzung am 20.11. erneut aufgebrochen; Noah Dunham spielte am 29.11. wieder.",
-   "schwer": false,
-   "bis": "2026-12-13"
-  },
-  {
    "text": "Patrick Khodorenko verlässt Berlin. Vertrag am 11.12. aufgelöst, Reha verlief nicht nach Plan; als Ersatz kommt Riley Damiani (Debüt evtl. am Wochenende).",
    "schwer": false,
    "bis": "2027-03-07"
-  },
-  {
-   "text": "Torhüterwechsel bei Berlin und Augsburg wahrscheinlich. Neffin (Berlin) und Peyton Jones (Augsburg) spielten am Freitag; am Sonntag sind LaFontaine bzw. Ancicka die Favoriten.",
-   "schwer": false,
-   "bis": "2026-12-13"
   }
  ],
  "quellen": [
