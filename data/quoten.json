@@ -1,8 +1,9 @@
 {
- "stand": "12.12.2026 09:13",
+ "stand": "13.12.2026 03:50",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
+  "bet365",
   "unibet"
  ],
  "spiele": {
@@ -11,51 +12,55 @@
    "beginn": "13.12.2026 14:00",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.643,
-   "p_draw60": 0.187,
-   "p_away60": 0.17,
-   "p_home_inkl_ot": 0.752,
-   "total": 6.26
+   "p_home60": 0.641,
+   "p_draw60": 0.183,
+   "p_away60": 0.176,
+   "p_home_inkl_ot": 0.746,
+   "total": 6.16
   },
   "9-11": {
    "spiel": "Pinguins Bremerhaven - Kölner Haie",
    "beginn": "13.12.2026 14:00",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.346,
-   "p_draw60": 0.229,
-   "p_away60": 0.426,
-   "p_home_inkl_ot": 0.458,
-   "total": 5.74
+   "p_home60": 0.343,
+   "p_draw60": 0.224,
+   "p_away60": 0.433,
+   "p_home_inkl_ot": 0.455,
+   "total": 5.89
   },
   "1-8": {
    "spiel": "ERC Ingolstadt - Grizzlys Wolfsburg",
    "beginn": "13.12.2026 14:00",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.452,
-   "p_draw60": 0.224,
-   "p_away60": 0.325,
-   "p_home_inkl_ot": 0.57,
-   "total": 5.88
+   "p_home60": 0.469,
+   "p_draw60": 0.217,
+   "p_away60": 0.314,
+   "p_home_inkl_ot": 0.583,
+   "total": 5.89
   },
   "44-12": {
    "spiel": "Löwen Frankfurt - EHC Red Bull München",
    "beginn": "13.12.2026 16:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.205,
-   "p_draw60": 0.211,
-   "p_away60": 0.584,
-   "p_home_inkl_ot": 0.297,
+   "p_home60": 0.2,
+   "p_draw60": 0.198,
+   "p_away60": 0.603,
+   "p_home_inkl_ot": 0.287,
    "total": 5.84
   },
   "2-14": {
@@ -63,12 +68,13 @@
    "beginn": "13.12.2026 16:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.53,
-   "p_draw60": 0.216,
-   "p_away60": 0.253,
-   "p_home_inkl_ot": 0.65,
+   "p_home60": 0.521,
+   "p_draw60": 0.213,
+   "p_away60": 0.265,
+   "p_home_inkl_ot": 0.642,
    "total": 5.74
   },
   "6-15": {
@@ -76,12 +82,13 @@
    "beginn": "13.12.2026 16:30",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.529,
-   "p_draw60": 0.225,
-   "p_away60": 0.247,
-   "p_home_inkl_ot": 0.654,
+   "p_home60": 0.513,
+   "p_draw60": 0.221,
+   "p_away60": 0.267,
+   "p_home_inkl_ot": 0.629,
    "total": 5.77
   },
   "13-7": {
@@ -89,13 +96,14 @@
    "beginn": "13.12.2026 19:00",
    "buchmacher": [
     "pinnacle",
+    "bet365",
     "unibet"
    ],
-   "p_home60": 0.535,
-   "p_draw60": 0.216,
-   "p_away60": 0.249,
-   "p_home_inkl_ot": 0.655,
-   "total": 5.79
+   "p_home60": 0.533,
+   "p_draw60": 0.209,
+   "p_away60": 0.258,
+   "p_home_inkl_ot": 0.645,
+   "total": 5.85
   }
  }
 }
