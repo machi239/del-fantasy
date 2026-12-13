@@ -1,20 +1,20 @@
 {
  "spieltag": 26,
  "deadline": "Sun 13.12.2026 14:00",
- "erstellt": "13.12.2026 01:15",
+ "erstellt": "13.12.2026 03:51",
  "pucks": 60,
  "xp_gesamt": 36.6,
  "aufstellung": [
   {
-   "spieler_id": 4319,
-   "name": "Jakub Skarek",
-   "team": "Straubing Tigers",
-   "team_id": 6,
+   "spieler_id": 4154,
+   "name": "Antoine Bibeau",
+   "team": "EHC Red Bull München",
+   "team_id": 12,
    "pos": "goal",
-   "preis": 3,
+   "preis": 4,
    "dt_pass": false,
-   "xp": 3.01,
-   "gegner": "Schwenninger Wild Wings",
+   "xp": 3.51,
+   "gegner": "Löwen Frankfurt",
    "p_start": 0.95
   },
   {
@@ -25,7 +25,7 @@
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 2.37,
+   "xp": 2.31,
    "gegner": "Iserlohn Roosters",
    "p_start": 0.85
   },
@@ -37,20 +37,8 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.92,
+   "xp": 2.9,
    "gegner": "Nürnberg Ice Tigers",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1339,
-   "name": "Phillip Bruggisser",
-   "team": "Pinguins Bremerhaven",
-   "team_id": 9,
-   "pos": "def",
-   "preis": 4,
-   "dt_pass": true,
-   "xp": 2.16,
-   "gegner": "Kölner Haie",
    "p_start": null
   },
   {
@@ -61,8 +49,20 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": false,
-   "xp": 2.15,
+   "xp": 2.19,
    "gegner": "Pinguins Bremerhaven",
+   "p_start": null
+  },
+  {
+   "spieler_id": 1339,
+   "name": "Phillip Bruggisser",
+   "team": "Pinguins Bremerhaven",
+   "team_id": 9,
+   "pos": "def",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 2.19,
+   "gegner": "Kölner Haie",
    "p_start": null
   },
   {
@@ -73,7 +73,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.81,
+   "xp": 1.79,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -85,7 +85,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.66,
+   "xp": 1.64,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -97,7 +97,7 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.24,
+   "xp": 1.25,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 3.26,
+   "xp": 3.23,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.21,
+   "xp": 2.19,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -145,7 +145,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.06,
+   "xp": 2.07,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -157,7 +157,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.03,
+   "xp": 2.0,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -169,7 +169,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.9,
+   "xp": 1.88,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -193,7 +193,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.22,
+   "xp": 1.21,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -205,7 +205,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.0,
+   "xp": 1.01,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -217,19 +217,19 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.99,
+   "xp": 1.0,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
   {
-   "spieler_id": 1850,
-   "name": "Philip Feist",
+   "spieler_id": 3323,
+   "name": "Vadim Schreiner",
    "team": "Schwenninger Wild Wings",
    "team_id": 15,
    "pos": "for",
-   "preis": 2,
+   "preis": 1,
    "dt_pass": true,
-   "xp": 0.98,
+   "xp": 0.57,
    "gegner": "Straubing Tigers",
    "p_start": null
   },
@@ -246,14 +246,14 @@
    "p_start": null
   },
   {
-   "spieler_id": 3323,
-   "name": "Vadim Schreiner",
+   "spieler_id": 1684,
+   "name": "Håkon Hänelt",
    "team": "Schwenninger Wild Wings",
    "team_id": 15,
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.56,
+   "xp": 0.53,
    "gegner": "Straubing Tigers",
    "p_start": null
   }
