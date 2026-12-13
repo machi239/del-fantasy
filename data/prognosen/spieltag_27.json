@@ -1,7 +1,7 @@
 {
  "spieltag": 27,
  "deadline": "Thu 17.12.2026 19:30",
- "erstellt": "13.12.2026 21:35",
+ "erstellt": "13.12.2026 22:59",
  "pucks": 60,
  "xp_gesamt": 34.9,
  "aufstellung": [
@@ -13,7 +13,7 @@
    "pos": "goal",
    "preis": 4,
    "dt_pass": false,
-   "xp": 2.84,
+   "xp": 2.94,
    "gegner": "Iserlohn Roosters",
    "p_start": 1.0
   },
@@ -25,7 +25,7 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": false,
-   "xp": 2.69,
+   "xp": 2.65,
    "gegner": "Pinguins Bremerhaven",
    "p_start": 1.0
   },
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 3.02,
+   "xp": 2.99,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": false,
-   "xp": 2.35,
+   "xp": 2.31,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.02,
+   "xp": 2.03,
    "gegner": "Straubing Tigers",
    "p_start": null
   },
@@ -73,7 +73,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.57,
+   "xp": 1.54,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -85,7 +85,7 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.24,
+   "xp": 1.25,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -97,7 +97,7 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.2,
+   "xp": 1.21,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -109,7 +109,7 @@
    "pos": "def",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.65,
+   "xp": 0.64,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.76,
+   "xp": 2.75,
    "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.04,
+   "xp": 2.06,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -145,19 +145,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.91,
-   "gegner": "Löwen Frankfurt",
-   "p_start": null
-  },
-  {
-   "spieler_id": 3429,
-   "name": "Kristian Reichel",
-   "team": "Adler Mannheim",
-   "team_id": 2,
-   "pos": "for",
-   "preis": 4,
-   "dt_pass": true,
-   "xp": 1.9,
+   "xp": 1.89,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -169,8 +157,20 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.66,
+   "xp": 1.63,
    "gegner": "ERC Ingolstadt",
+   "p_start": null
+  },
+  {
+   "spieler_id": 2504,
+   "name": "Tom Kühnhackl",
+   "team": "Adler Mannheim",
+   "team_id": 2,
+   "pos": "for",
+   "preis": 3,
+   "dt_pass": true,
+   "xp": 1.43,
+   "gegner": "Löwen Frankfurt",
    "p_start": null
   },
   {
@@ -181,7 +181,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.46,
+   "xp": 1.43,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -193,7 +193,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.34,
+   "xp": 1.36,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -217,8 +217,20 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.05,
+   "xp": 1.04,
    "gegner": "Grizzlys Wolfsburg",
+   "p_start": null
+  },
+  {
+   "spieler_id": 2090,
+   "name": "Felix Maegaard Scheel",
+   "team": "Augsburger Panther",
+   "team_id": 13,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": true,
+   "xp": 1.02,
+   "gegner": "Krefeld Pinguine",
    "p_start": null
   },
   {
@@ -242,18 +254,6 @@
    "preis": 1,
    "dt_pass": true,
    "xp": 0.6,
-   "gegner": "Grizzlys Wolfsburg",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1684,
-   "name": "Håkon Hänelt",
-   "team": "Schwenninger Wild Wings",
-   "team_id": 15,
-   "pos": "for",
-   "preis": 1,
-   "dt_pass": true,
-   "xp": 0.55,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   }
