@@ -1,154 +1,308 @@
 {
- "nach_spieltag": 13,
- "options_version": "9531c31b",
+ "nach_spieltag": 26,
+ "options_version": "48b8c3bc",
  "anzahl": {
-  "auf": 25,
-  "ab": 21,
-  "gleich": 336,
-  "neu": 4
+  "auf": 32,
+  "ab": 19,
+  "gleich": 335,
+  "neu": 10
  },
  "schaetzung": {
-  "aenderungen_mit_schaetzung": 46,
-  "richtung_richtig": 46,
-  "aenderungen_gesamt": 46,
-  "unveraendert_richtig": 166
+  "aenderungen_mit_schaetzung": 27,
+  "richtung_richtig": 26,
+  "aenderungen_gesamt": 51,
+  "unveraendert_richtig": 316
  },
  "teams": {
-  "Nürnberg Ice Tigers": {
+  "EHC Red Bull München": {
    "auf": 6,
-   "ab": 0,
-   "netto": 6,
-   "spieler": 25
+   "ab": 1,
+   "netto": 5,
+   "spieler": 27
   },
-  "Eisbären Berlin": {
-   "auf": 4,
-   "ab": 0,
+  "Schwenninger Wild Wings": {
+   "auf": 5,
+   "ab": 1,
    "netto": 4,
+   "spieler": 27
+  },
+  "Iserlohn Roosters": {
+   "auf": 5,
+   "ab": 2,
+   "netto": 3,
+   "spieler": 29
+  },
+  "Pinguins Bremerhaven": {
+   "auf": 4,
+   "ab": 1,
+   "netto": 3,
    "spieler": 28
   },
-  "Straubing Tigers": {
+  "Krefeld Pinguine": {
    "auf": 4,
-   "ab": 0,
-   "netto": 4,
+   "ab": 2,
+   "netto": 2,
    "spieler": 27
   },
   "Augsburger Panther": {
    "auf": 3,
-   "ab": 0,
-   "netto": 3,
+   "ab": 1,
+   "netto": 2,
    "spieler": 26
   },
-  "Adler Mannheim": {
+  "Eisbären Berlin": {
    "auf": 1,
-   "ab": 1,
-   "netto": 0,
+   "ab": 0,
+   "netto": 1,
    "spieler": 28
   },
-  "Grizzlys Wolfsburg": {
+  "Nürnberg Ice Tigers": {
    "auf": 1,
-   "ab": 1,
-   "netto": 0,
-   "spieler": 30
+   "ab": 0,
+   "netto": 1,
+   "spieler": 25
   },
-  "Kölner Haie": {
+  "ERC Ingolstadt": {
    "auf": 1,
    "ab": 1,
    "netto": 0,
-   "spieler": 31
+   "spieler": 27
+  },
+  "Straubing Tigers": {
+   "auf": 1,
+   "ab": 1,
+   "netto": 0,
+   "spieler": 27
   },
   "Löwen Frankfurt": {
-   "auf": 1,
-   "ab": 1,
+   "auf": 0,
+   "ab": 0,
    "netto": 0,
    "spieler": 25
   },
-  "Iserlohn Roosters": {
+  "Grizzlys Wolfsburg": {
    "auf": 0,
    "ab": 1,
    "netto": -1,
+   "spieler": 30
+  },
+  "Adler Mannheim": {
+   "auf": 0,
+   "ab": 3,
+   "netto": -3,
    "spieler": 28
   },
-  "ERC Ingolstadt": {
-   "auf": 0,
-   "ab": 2,
-   "netto": -2,
-   "spieler": 26
-  },
-  "Krefeld Pinguine": {
+  "Kölner Haie": {
    "auf": 1,
-   "ab": 3,
-   "netto": -2,
-   "spieler": 27
-  },
-  "Schwenninger Wild Wings": {
-   "auf": 2,
-   "ab": 4,
-   "netto": -2,
-   "spieler": 26
-  },
-  "Pinguins Bremerhaven": {
-   "auf": 1,
-   "ab": 4,
-   "netto": -3,
-   "spieler": 27
-  },
-  "EHC Red Bull München": {
-   "auf": 0,
-   "ab": 3,
-   "netto": -3,
-   "spieler": 27
+   "ab": 5,
+   "netto": -4,
+   "spieler": 31
   }
  },
  "aenderungen": [
   {
-   "id": "4338",
-   "name": "Adam Scheel",
-   "team": "Löwen Frankfurt",
-   "pos": "goal",
+   "id": "4308",
+   "name": "Alexander Broadhurst",
+   "team": "Pinguins Bremerhaven",
+   "pos": "for",
    "dt_pass": false,
-   "alt": 2,
-   "neu": 3,
+   "alt": 3,
+   "neu": 4,
    "diff": 1,
-   "schaetzung": 3
+   "schaetzung": null
   },
   {
-   "id": "3533",
-   "name": "Adam Smith",
-   "team": "Eisbären Berlin",
+   "id": "4335",
+   "name": "Alexander Peters",
+   "team": "Schwenninger Wild Wings",
    "pos": "def",
    "dt_pass": false,
-   "alt": 2,
-   "neu": 3,
+   "alt": 1,
+   "neu": 2,
    "diff": 1,
-   "schaetzung": 4
+   "schaetzung": null
   },
   {
-   "id": "1987",
-   "name": "Davis Vandane",
+   "id": "4154",
+   "name": "Antoine Bibeau",
+   "team": "EHC Red Bull München",
+   "pos": "goal",
+   "dt_pass": false,
+   "alt": 4,
+   "neu": 5,
+   "diff": 1,
+   "schaetzung": null
+  },
+  {
+   "id": "3600",
+   "name": "C.J. Suess",
    "team": "Krefeld Pinguine",
-   "pos": "def",
+   "pos": "for",
    "dt_pass": false,
-   "alt": 2,
-   "neu": 3,
+   "alt": 1,
+   "neu": 2,
    "diff": 1,
-   "schaetzung": 5
+   "schaetzung": 2
   },
   {
-   "id": "4350",
-   "name": "Jackson Cates",
-   "team": "Nürnberg Ice Tigers",
+   "id": "4912",
+   "name": "Connor Bunnaman",
+   "team": "Schwenninger Wild Wings",
    "pos": "for",
    "dt_pass": false,
    "alt": 2,
    "neu": 3,
    "diff": 1,
+   "schaetzung": null
+  },
+  {
+   "id": "2213",
+   "name": "Emil Johansson",
+   "team": "Iserlohn Roosters",
+   "pos": "def",
+   "dt_pass": false,
+   "alt": 2,
+   "neu": 3,
+   "diff": 1,
+   "schaetzung": null
+  },
+  {
+   "id": "102",
+   "name": "Felix Bick",
+   "team": "Krefeld Pinguine",
+   "pos": "goal",
+   "dt_pass": true,
+   "alt": 2,
+   "neu": 3,
+   "diff": 1,
+   "schaetzung": null
+  },
+  {
+   "id": "4319",
+   "name": "Jakub Skarek",
+   "team": "Straubing Tigers",
+   "pos": "goal",
+   "dt_pass": false,
+   "alt": 3,
+   "neu": 4,
+   "diff": 1,
+   "schaetzung": null
+  },
+  {
+   "id": "1594",
+   "name": "Joacim Eriksson",
+   "team": "Schwenninger Wild Wings",
+   "pos": "goal",
+   "dt_pass": false,
+   "alt": 3,
+   "neu": 4,
+   "diff": 1,
+   "schaetzung": 2
+  },
+  {
+   "id": "2816",
+   "name": "Johannes Krauß",
+   "team": "Iserlohn Roosters",
+   "pos": "for",
+   "dt_pass": true,
+   "alt": 2,
+   "neu": 3,
+   "diff": 1,
+   "schaetzung": null
+  },
+  {
+   "id": "1459",
+   "name": "Jonas Stettmer",
+   "team": "ERC Ingolstadt",
+   "pos": "goal",
+   "dt_pass": true,
+   "alt": 3,
+   "neu": 4,
+   "diff": 1,
+   "schaetzung": null
+  },
+  {
+   "id": "2425",
+   "name": "Justin Scott",
+   "team": "Iserlohn Roosters",
+   "pos": "for",
+   "dt_pass": false,
+   "alt": 4,
+   "neu": 5,
+   "diff": 1,
+   "schaetzung": 5
+  },
+  {
+   "id": "1547",
+   "name": "Kristers Gudlevskis",
+   "team": "Pinguins Bremerhaven",
+   "pos": "goal",
+   "dt_pass": false,
+   "alt": 4,
+   "neu": 5,
+   "diff": 1,
+   "schaetzung": null
+  },
+  {
+   "id": "4347",
+   "name": "Luis Janett",
+   "team": "Nürnberg Ice Tigers",
+   "pos": "goal",
+   "dt_pass": true,
+   "alt": 2,
+   "neu": 3,
+   "diff": 1,
+   "schaetzung": null
+  },
+  {
+   "id": "4324",
+   "name": "Luke Toporowski",
+   "team": "Augsburger Panther",
+   "pos": "for",
+   "dt_pass": false,
+   "alt": 2,
+   "neu": 3,
+   "diff": 1,
+   "schaetzung": 3
+  },
+  {
+   "id": "4260",
+   "name": "Markus Ljungh",
+   "team": "Kölner Haie",
+   "pos": "for",
+   "dt_pass": false,
+   "alt": 3,
+   "neu": 4,
+   "diff": 1,
    "schaetzung": 4
   },
   {
-   "id": "1985",
-   "name": "Jake Hildebrand",
-   "team": "Adler Mannheim",
+   "id": "2831",
+   "name": "Matthias Bittner",
+   "team": "EHC Red Bull München",
    "pos": "goal",
+   "dt_pass": true,
+   "alt": 1,
+   "neu": 2,
+   "diff": 1,
+   "schaetzung": null
+  },
+  {
+   "id": "1168",
+   "name": "Maximilian Daubner",
+   "team": "EHC Red Bull München",
+   "pos": "def",
+   "dt_pass": true,
+   "alt": 1,
+   "neu": 2,
+   "diff": 1,
+   "schaetzung": null
+  },
+  {
+   "id": "551",
+   "name": "Maximilian Kastner",
+   "team": "EHC Red Bull München",
+   "pos": "def",
    "dt_pass": true,
    "alt": 2,
    "neu": 3,
@@ -156,131 +310,32 @@
    "schaetzung": 3
   },
   {
-   "id": "4318",
-   "name": "Jamieson Rees",
-   "team": "Straubing Tigers",
+   "id": "1430",
+   "name": "Nino Kinder",
+   "team": "Pinguins Bremerhaven",
    "pos": "for",
-   "dt_pass": false,
-   "alt": 2,
-   "neu": 3,
-   "diff": 1,
-   "schaetzung": 4
-  },
-  {
-   "id": "2121",
-   "name": "Jean-Christophe Beaudin",
-   "team": "Straubing Tigers",
-   "pos": "for",
-   "dt_pass": false,
-   "alt": 3,
-   "neu": 4,
-   "diff": 1,
-   "schaetzung": 5
-  },
-  {
-   "id": "506",
-   "name": "Jonas Müller",
-   "team": "Eisbären Berlin",
-   "pos": "def",
-   "dt_pass": true,
-   "alt": 3,
-   "neu": 4,
-   "diff": 1,
-   "schaetzung": 5
-  },
-  {
-   "id": "1069",
-   "name": "Jonas Neffin",
-   "team": "Eisbären Berlin",
-   "pos": "goal",
    "dt_pass": true,
    "alt": 2,
    "neu": 3,
    "diff": 1,
-   "schaetzung": 5
+   "schaetzung": null
   },
   {
-   "id": "4315",
-   "name": "Joseph Duszak",
-   "team": "Straubing Tigers",
-   "pos": "def",
-   "dt_pass": false,
-   "alt": 2,
-   "neu": 3,
-   "diff": 1,
-   "schaetzung": 4
-  },
-  {
-   "id": "3594",
-   "name": "Kyle Mayhew",
+   "id": "4321",
+   "name": "Noel Hoefenmayer",
    "team": "Augsburger Panther",
    "pos": "def",
    "dt_pass": false,
-   "alt": 4,
-   "neu": 5,
-   "diff": 1,
-   "schaetzung": 5
-  },
-  {
-   "id": "648",
-   "name": "Louis-Marc Aubry",
-   "team": "Kölner Haie",
-   "pos": "for",
-   "dt_pass": true,
-   "alt": 4,
-   "neu": 5,
-   "diff": 1,
-   "schaetzung": 5
-  },
-  {
-   "id": "1823",
-   "name": "Manuel Wiederer",
-   "team": "Eisbären Berlin",
-   "pos": "for",
-   "dt_pass": true,
    "alt": 2,
    "neu": 3,
    "diff": 1,
-   "schaetzung": 4
+   "schaetzung": 3
   },
   {
-   "id": "100",
-   "name": "Marcus Weber",
-   "team": "Nürnberg Ice Tigers",
+   "id": "1748",
+   "name": "Peter Spornberger",
+   "team": "Iserlohn Roosters",
    "pos": "def",
-   "dt_pass": true,
-   "alt": 3,
-   "neu": 4,
-   "diff": 1,
-   "schaetzung": 4
-  },
-  {
-   "id": "27",
-   "name": "Mirko Höfflin",
-   "team": "Schwenninger Wild Wings",
-   "pos": "for",
-   "dt_pass": true,
-   "alt": 2,
-   "neu": 3,
-   "diff": 1,
-   "schaetzung": 4
-  },
-  {
-   "id": "599",
-   "name": "Niklas Treutle",
-   "team": "Nürnberg Ice Tigers",
-   "pos": "goal",
-   "dt_pass": true,
-   "alt": 2,
-   "neu": 3,
-   "diff": 1,
-   "schaetzung": 5
-  },
-  {
-   "id": "4345",
-   "name": "Noah Samanski",
-   "team": "Nürnberg Ice Tigers",
-   "pos": "for",
    "dt_pass": true,
    "alt": 1,
    "neu": 2,
@@ -293,10 +348,21 @@
    "team": "Schwenninger Wild Wings",
    "pos": "for",
    "dt_pass": true,
+   "alt": 2,
+   "neu": 3,
+   "diff": 1,
+   "schaetzung": 3
+  },
+  {
+   "id": "2133",
+   "name": "Philipp Krening",
+   "team": "EHC Red Bull München",
+   "pos": "for",
+   "dt_pass": true,
    "alt": 1,
    "neu": 2,
    "diff": 1,
-   "schaetzung": 4
+   "schaetzung": 2
   },
   {
    "id": "1339",
@@ -304,37 +370,70 @@
    "team": "Pinguins Bremerhaven",
    "pos": "def",
    "dt_pass": true,
-   "alt": 3,
-   "neu": 4,
+   "alt": 4,
+   "neu": 5,
    "diff": 1,
    "schaetzung": 5
   },
   {
-   "id": "1072",
-   "name": "Ryan Jones",
-   "team": "Nürnberg Ice Tigers",
-   "pos": "def",
-   "dt_pass": false,
+   "id": "4498",
+   "name": "Roope Mäkitalo",
+   "team": "Krefeld Pinguine",
+   "pos": "for",
+   "dt_pass": true,
+   "alt": 1,
+   "neu": 2,
+   "diff": 1,
+   "schaetzung": null
+  },
+  {
+   "id": "1211",
+   "name": "Tobias Ancicka",
+   "team": "Augsburger Panther",
+   "pos": "goal",
+   "dt_pass": true,
    "alt": 2,
    "neu": 3,
    "diff": 1,
-   "schaetzung": 4
+   "schaetzung": 3
   },
   {
-   "id": "59",
-   "name": "Stefan Loibl",
-   "team": "Straubing Tigers",
+   "id": "4311",
+   "name": "Tobias Krestan",
+   "team": "Eisbären Berlin",
    "pos": "for",
    "dt_pass": true,
-   "alt": 3,
-   "neu": 4,
+   "alt": 1,
+   "neu": 2,
    "diff": 1,
-   "schaetzung": 4
+   "schaetzung": 2
   },
   {
-   "id": "1863",
-   "name": "Thomas Heigl",
-   "team": "Nürnberg Ice Tigers",
+   "id": "2605",
+   "name": "Tyler Boland",
+   "team": "Iserlohn Roosters",
+   "pos": "for",
+   "dt_pass": false,
+   "alt": 4,
+   "neu": 5,
+   "diff": 1,
+   "schaetzung": 5
+  },
+  {
+   "id": "3323",
+   "name": "Vadim Schreiner",
+   "team": "Schwenninger Wild Wings",
+   "pos": "for",
+   "dt_pass": true,
+   "alt": 1,
+   "neu": 2,
+   "diff": 1,
+   "schaetzung": null
+  },
+  {
+   "id": "80",
+   "name": "Yasin Ehliz",
+   "team": "EHC Red Bull München",
    "pos": "for",
    "dt_pass": true,
    "alt": 4,
@@ -343,65 +442,43 @@
    "schaetzung": 5
   },
   {
-   "id": "1211",
-   "name": "Tobias Ancicka",
-   "team": "Augsburger Panther",
-   "pos": "goal",
+   "id": "3931",
+   "name": "Zack Dybowski",
+   "team": "Krefeld Pinguine",
+   "pos": "def",
    "dt_pass": true,
    "alt": 1,
    "neu": 2,
    "diff": 1,
-   "schaetzung": 4
+   "schaetzung": 2
   },
   {
-   "id": "235",
-   "name": "Trevor Parkes",
-   "team": "Augsburger Panther",
-   "pos": "for",
-   "dt_pass": true,
-   "alt": 1,
-   "neu": 2,
-   "diff": 1,
-   "schaetzung": 3
-  },
-  {
-   "id": "3443",
-   "name": "William Graber",
-   "team": "Grizzlys Wolfsburg",
-   "pos": "for",
-   "dt_pass": false,
-   "alt": 1,
-   "neu": 2,
-   "diff": 1,
-   "schaetzung": 3
-  },
-  {
-   "id": "1346",
-   "name": "Alexander Friesen",
-   "team": "Pinguins Bremerhaven",
+   "id": "1525",
+   "name": "Alexander Ehl",
+   "team": "Adler Mannheim",
    "pos": "for",
    "dt_pass": true,
    "alt": 3,
    "neu": 2,
    "diff": -1,
-   "schaetzung": 1
+   "schaetzung": null
   },
   {
-   "id": "4335",
-   "name": "Alexander Peters",
-   "team": "Schwenninger Wild Wings",
-   "pos": "def",
-   "dt_pass": false,
-   "alt": 2,
-   "neu": 1,
+   "id": "499",
+   "name": "Daniel Fischbuch",
+   "team": "Kölner Haie",
+   "pos": "for",
+   "dt_pass": true,
+   "alt": 3,
+   "neu": 2,
    "diff": -1,
-   "schaetzung": 1
+   "schaetzung": null
   },
   {
-   "id": "83",
-   "name": "Andreas Jenike",
+   "id": "2193",
+   "name": "Daniel Neumann",
    "team": "Iserlohn Roosters",
-   "pos": "goal",
+   "pos": "for",
    "dt_pass": true,
    "alt": 2,
    "neu": 1,
@@ -409,70 +486,70 @@
    "schaetzung": 1
   },
   {
-   "id": "2689",
-   "name": "Andy Miele",
-   "team": "Pinguins Bremerhaven",
-   "pos": "for",
-   "dt_pass": false,
+   "id": "2351",
+   "name": "Devin Williams",
+   "team": "ERC Ingolstadt",
+   "pos": "goal",
+   "dt_pass": true,
+   "alt": 3,
+   "neu": 2,
+   "diff": -1,
+   "schaetzung": 2
+  },
+  {
+   "id": "478",
+   "name": "Dominik Bittner",
+   "team": "Schwenninger Wild Wings",
+   "pos": "def",
+   "dt_pass": true,
    "alt": 2,
    "neu": 1,
    "diff": -1,
-   "schaetzung": 1
+   "schaetzung": null
   },
   {
-   "id": "4154",
-   "name": "Antoine Bibeau",
+   "id": "1657",
+   "name": "Enrico Henriquez Morales",
+   "team": "Augsburger Panther",
+   "pos": "for",
+   "dt_pass": true,
+   "alt": 2,
+   "neu": 1,
+   "diff": -1,
+   "schaetzung": null
+  },
+  {
+   "id": "16",
+   "name": "Fabio Wagner",
    "team": "EHC Red Bull München",
-   "pos": "goal",
+   "pos": "def",
+   "dt_pass": true,
+   "alt": 4,
+   "neu": 3,
+   "diff": -1,
+   "schaetzung": 3
+  },
+  {
+   "id": "1799",
+   "name": "Gregor MacLeod",
+   "team": "Kölner Haie",
+   "pos": "for",
    "dt_pass": false,
    "alt": 5,
    "neu": 4,
    "diff": -1,
-   "schaetzung": 1
+   "schaetzung": 4
   },
   {
-   "id": "1705",
-   "name": "Arkadiusz Dziambor",
-   "team": "Schwenninger Wild Wings",
-   "pos": "def",
+   "id": "1985",
+   "name": "Jake Hildebrand",
+   "team": "Adler Mannheim",
+   "pos": "goal",
    "dt_pass": true,
    "alt": 3,
    "neu": 2,
    "diff": -1,
-   "schaetzung": 1
-  },
-  {
-   "id": "1382",
-   "name": "Boaz Bassen",
-   "team": "Schwenninger Wild Wings",
-   "pos": "for",
-   "dt_pass": true,
-   "alt": 2,
-   "neu": 1,
-   "diff": -1,
-   "schaetzung": 1
-  },
-  {
-   "id": "3556",
-   "name": "Brady Ferguson",
-   "team": "EHC Red Bull München",
-   "pos": "for",
-   "dt_pass": false,
-   "alt": 3,
-   "neu": 2,
-   "diff": -1,
-   "schaetzung": 1
-  },
-  {
-   "id": "3581",
-   "name": "Fabio Kose",
-   "team": "Löwen Frankfurt",
-   "pos": "def",
-   "dt_pass": true,
-   "alt": 2,
-   "neu": 1,
-   "diff": -1,
-   "schaetzung": 1
+   "schaetzung": null
   },
   {
    "id": "4157",
@@ -480,92 +557,26 @@
    "team": "Kölner Haie",
    "pos": "goal",
    "dt_pass": false,
-   "alt": 5,
-   "neu": 4,
+   "alt": 4,
+   "neu": 3,
    "diff": -1,
-   "schaetzung": 1
+   "schaetzung": 3
   },
   {
-   "id": "1594",
-   "name": "Joacim Eriksson",
-   "team": "Schwenninger Wild Wings",
+   "id": "4342",
+   "name": "Juha Jatkola",
+   "team": "Krefeld Pinguine",
    "pos": "goal",
    "dt_pass": false,
-   "alt": 4,
-   "neu": 3,
-   "diff": -1,
-   "schaetzung": 1
-  },
-  {
-   "id": "2813",
-   "name": "Kenny Agostino",
-   "team": "ERC Ingolstadt",
-   "pos": "for",
-   "dt_pass": false,
-   "alt": 4,
-   "neu": 3,
-   "diff": -1,
-   "schaetzung": 1
-  },
-  {
-   "id": "2501",
-   "name": "Kris Bennett",
-   "team": "Adler Mannheim",
-   "pos": "for",
-   "dt_pass": false,
-   "alt": 3,
-   "neu": 2,
-   "diff": -1,
-   "schaetzung": 1
-  },
-  {
-   "id": "2833",
-   "name": "Lester Lancaster",
-   "team": "Grizzlys Wolfsburg",
-   "pos": "def",
-   "dt_pass": false,
-   "alt": 3,
-   "neu": 2,
-   "diff": -1,
-   "schaetzung": 1
-  },
-  {
-   "id": "3407",
-   "name": "Matthew Abt",
-   "team": "Pinguins Bremerhaven",
-   "pos": "def",
-   "dt_pass": true,
-   "alt": 4,
-   "neu": 3,
-   "diff": -1,
-   "schaetzung": 1
-  },
-  {
-   "id": "1168",
-   "name": "Maximilian Daubner",
-   "team": "EHC Red Bull München",
-   "pos": "def",
-   "dt_pass": true,
    "alt": 2,
    "neu": 1,
    "diff": -1,
-   "schaetzung": 1
+   "schaetzung": null
   },
   {
-   "id": "2877",
-   "name": "Myles Powell",
-   "team": "ERC Ingolstadt",
-   "pos": "for",
-   "dt_pass": false,
-   "alt": 4,
-   "neu": 3,
-   "diff": -1,
-   "schaetzung": 1
-  },
-  {
-   "id": "2631",
-   "name": "Phil Varone",
-   "team": "Krefeld Pinguine",
+   "id": "3432",
+   "name": "Juhani Tyrväinen",
+   "team": "Kölner Haie",
    "pos": "for",
    "dt_pass": false,
    "alt": 3,
@@ -574,10 +585,10 @@
    "schaetzung": 2
   },
   {
-   "id": "4498",
-   "name": "Roope Mäkitalo",
-   "team": "Krefeld Pinguine",
-   "pos": "for",
+   "id": "1451",
+   "name": "Leon Hungerecker",
+   "team": "Pinguins Bremerhaven",
+   "pos": "goal",
    "dt_pass": true,
    "alt": 2,
    "neu": 1,
@@ -585,56 +596,142 @@
    "schaetzung": 1
   },
   {
-   "id": "1564",
-   "name": "Vladimir Eminger",
-   "team": "Pinguins Bremerhaven",
+   "id": "2470",
+   "name": "Lua Niehus",
+   "team": "Iserlohn Roosters",
    "pos": "def",
    "dt_pass": true,
+   "alt": 2,
+   "neu": 1,
+   "diff": -1,
+   "schaetzung": null
+  },
+  {
+   "id": "4332",
+   "name": "Patrick Brown",
+   "team": "Adler Mannheim",
+   "pos": "for",
+   "dt_pass": false,
    "alt": 4,
    "neu": 3,
    "diff": -1,
-   "schaetzung": 1
+   "schaetzung": 3
   },
   {
-   "id": "1674",
-   "name": "Yannick Proske",
+   "id": "2631",
+   "name": "Phil Varone",
    "team": "Krefeld Pinguine",
    "pos": "for",
-   "dt_pass": true,
+   "dt_pass": false,
    "alt": 2,
    "neu": 1,
    "diff": -1,
    "schaetzung": 1
+  },
+  {
+   "id": "107",
+   "name": "Stephan Daschner",
+   "team": "Straubing Tigers",
+   "pos": "def",
+   "dt_pass": true,
+   "alt": 3,
+   "neu": 2,
+   "diff": -1,
+   "schaetzung": 2
+  },
+  {
+   "id": "3584",
+   "name": "Tommy Pasanen",
+   "team": "Grizzlys Wolfsburg",
+   "pos": "def",
+   "dt_pass": true,
+   "alt": 2,
+   "neu": 1,
+   "diff": -1,
+   "schaetzung": null
+  },
+  {
+   "id": "3139",
+   "name": "Valtteri Kemiläinen",
+   "team": "Kölner Haie",
+   "pos": "def",
+   "dt_pass": false,
+   "alt": 5,
+   "neu": 4,
+   "diff": -1,
+   "schaetzung": 4
   }
  ],
  "neu_dabei": [
   {
-   "id": "1079",
-   "name": "Eugen Alanov",
-   "team": "Pinguins Bremerhaven",
-   "pos": "for",
-   "preis": 1
+   "id": "4913",
+   "name": "Markus Phillips",
+   "team": "Löwen Frankfurt",
+   "pos": "def",
+   "preis": 3
   },
   {
-   "id": "4911",
-   "name": "Andreas Grin",
-   "team": "ERC Ingolstadt",
+   "id": "4100",
+   "name": "Mitchell Hoelscher",
+   "team": "Augsburger Panther",
    "pos": "for",
-   "preis": 1
+   "preis": 2
   },
   {
-   "id": "4899",
-   "name": "Joonas Nättinen",
-   "team": "Iserlohn Roosters",
+   "id": "4915",
+   "name": "Gage Quinney",
+   "team": "EHC Red Bull München",
    "pos": "for",
    "preis": 3
   },
   {
-   "id": "4912",
-   "name": "Connor Bunnaman",
-   "team": "Schwenninger Wild Wings",
+   "id": "1822",
+   "name": "Blaine Byron",
+   "team": "ERC Ingolstadt",
    "pos": "for",
    "preis": 2
+  },
+  {
+   "id": "4916",
+   "name": "Jonas Schwarz",
+   "team": "Adler Mannheim",
+   "pos": "for",
+   "preis": 1
+  },
+  {
+   "id": "4917",
+   "name": "Moussa Hackert",
+   "team": "EHC Red Bull München",
+   "pos": "def",
+   "preis": 1
+  },
+  {
+   "id": "4918",
+   "name": "Bastian Bauer",
+   "team": "EHC Red Bull München",
+   "pos": "goal",
+   "preis": 1
+  },
+  {
+   "id": "4919",
+   "name": "Andreas Kuhn",
+   "team": "Eisbären Berlin",
+   "pos": "for",
+   "preis": 1
+  },
+  {
+   "id": "3342",
+   "name": "Riley Damiani",
+   "team": "Eisbären Berlin",
+   "pos": "for",
+   "preis": 3
+  },
+  {
+   "id": "1658",
+   "name": "Magnus Eisenmenger",
+   "team": "Iserlohn Roosters",
+   "pos": "for",
+   "preis": 1
   }
  ]
 }
