@@ -1,22 +1,10 @@
 {
  "spieltag": 27,
  "deadline": "Thu 17.12.2026 19:30",
- "erstellt": "14.12.2026 07:28",
+ "erstellt": "14.12.2026 15:52",
  "pucks": 60,
  "xp_gesamt": 34.8,
  "aufstellung": [
-  {
-   "spieler_id": 4154,
-   "name": "Antoine Bibeau",
-   "team": "EHC Red Bull München",
-   "team_id": 12,
-   "pos": "goal",
-   "preis": 4,
-   "dt_pass": false,
-   "xp": 2.95,
-   "gegner": "Iserlohn Roosters",
-   "p_start": 1.0
-  },
   {
    "spieler_id": 4319,
    "name": "Jakub Skarek",
@@ -25,9 +13,21 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": false,
-   "xp": 2.71,
+   "xp": 2.82,
    "gegner": "Pinguins Bremerhaven",
    "p_start": 1.0
+  },
+  {
+   "spieler_id": 1069,
+   "name": "Jonas Neffin",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
+   "pos": "goal",
+   "preis": 3,
+   "dt_pass": true,
+   "xp": 2.15,
+   "gegner": "Nürnberg Ice Tigers",
+   "p_start": 0.6
   },
   {
    "spieler_id": 2411,
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.99,
+   "xp": 2.75,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": false,
-   "xp": 2.25,
+   "xp": 2.26,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -61,20 +61,20 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.06,
+   "xp": 2.07,
    "gegner": "Straubing Tigers",
    "p_start": null
   },
   {
-   "spieler_id": 1694,
-   "name": "Jan Luca Sennhenn",
-   "team": "Kölner Haie",
-   "team_id": 11,
+   "spieler_id": 3533,
+   "name": "Adam Smith",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
    "pos": "def",
    "preis": 3,
-   "dt_pass": true,
-   "xp": 1.45,
-   "gegner": "ERC Ingolstadt",
+   "dt_pass": false,
+   "xp": 1.51,
+   "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
   {
@@ -85,7 +85,7 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.24,
+   "xp": 1.32,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -97,7 +97,7 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.21,
+   "xp": 1.29,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.8,
+   "xp": 2.81,
    "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
@@ -133,8 +133,20 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.06,
+   "xp": 2.04,
    "gegner": "Iserlohn Roosters",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3472,
+   "name": "Donald D.J. Busdeker",
+   "team": "Augsburger Panther",
+   "team_id": 13,
+   "pos": "for",
+   "preis": 4,
+   "dt_pass": false,
+   "xp": 1.94,
+   "gegner": "Krefeld Pinguine",
    "p_start": null
   },
   {
@@ -147,18 +159,6 @@
    "dt_pass": true,
    "xp": 1.91,
    "gegner": "Nürnberg Ice Tigers",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1609,
-   "name": "Marc Michaelis",
-   "team": "Adler Mannheim",
-   "team_id": 2,
-   "pos": "for",
-   "preis": 4,
-   "dt_pass": true,
-   "xp": 1.89,
-   "gegner": "Löwen Frankfurt",
    "p_start": null
   },
   {
@@ -181,7 +181,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.47,
+   "xp": 1.48,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -193,7 +193,19 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.36,
+   "xp": 1.48,
+   "gegner": "Krefeld Pinguine",
+   "p_start": null
+  },
+  {
+   "spieler_id": 2090,
+   "name": "Felix Maegaard Scheel",
+   "team": "Augsburger Panther",
+   "team_id": 13,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": true,
+   "xp": 1.07,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -205,20 +217,20 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.04,
+   "xp": 1.05,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
   {
-   "spieler_id": 2090,
-   "name": "Felix Maegaard Scheel",
-   "team": "Augsburger Panther",
-   "team_id": 13,
+   "spieler_id": 4345,
+   "name": "Noah Samanski",
+   "team": "Nürnberg Ice Tigers",
+   "team_id": 14,
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
    "xp": 1.02,
-   "gegner": "Krefeld Pinguine",
+   "gegner": "Eisbären Berlin",
    "p_start": null
   },
   {
@@ -229,20 +241,8 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.99,
+   "xp": 1.0,
    "gegner": "Iserlohn Roosters",
-   "p_start": null
-  },
-  {
-   "spieler_id": 3600,
-   "name": "C.J. Suess",
-   "team": "Krefeld Pinguine",
-   "team_id": 5,
-   "pos": "for",
-   "preis": 1,
-   "dt_pass": false,
-   "xp": 0.64,
-   "gegner": "Augsburger Panther",
    "p_start": null
   },
   {
@@ -253,7 +253,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.6,
+   "xp": 0.61,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   }
