@@ -3,25 +3,19 @@
   "name": "Brandon Davidson",
   "team_id": "3",
   "zuletzt_gespielt": "2026-12-09",
-  "verpasst": "2026-12-11"
+  "verpasst": "2026-12-13"
  },
  "4310": {
   "name": "Rihards Griva",
   "team_id": "3",
   "zuletzt_gespielt": "2026-12-06",
-  "verpasst": "2026-12-11"
+  "verpasst": "2026-12-13"
  },
  "4311": {
   "name": "Tobias Krestan",
   "team_id": "3",
   "zuletzt_gespielt": "2026-12-06",
-  "verpasst": "2026-12-11"
- },
- "2209": {
-  "name": "Ty Ronning",
-  "team_id": "3",
-  "zuletzt_gespielt": "2026-12-04",
-  "verpasst": "2026-12-11"
+  "verpasst": "2026-12-13"
  },
  "4314": {
   "name": "Max Bleicher",
@@ -39,25 +33,25 @@
   "name": "Carlos Händel",
   "team_id": "11",
   "zuletzt_gespielt": "2026-12-08",
-  "verpasst": "2026-12-11"
+  "verpasst": "2026-12-13"
  },
- "499": {
-  "name": "Daniel Fischbuch",
+ "507": {
+  "name": "Marcel Noebels",
   "team_id": "11",
-  "zuletzt_gespielt": "2026-12-08",
-  "verpasst": "2026-12-11"
+  "zuletzt_gespielt": "2026-12-11",
+  "verpasst": "2026-12-13"
  },
  "1360": {
   "name": "Janik Möser",
   "team_id": "8",
   "zuletzt_gespielt": "2026-12-06",
-  "verpasst": "2026-12-11"
+  "verpasst": "2026-12-13"
  },
  "3476": {
   "name": "Dustin Willhöft",
   "team_id": "8",
   "zuletzt_gespielt": "2026-12-08",
-  "verpasst": "2026-12-11"
+  "verpasst": "2026-12-13"
  },
  "2387": {
   "name": "Evan Barratt",
@@ -71,29 +65,41 @@
   "zuletzt_gespielt": "2026-12-06",
   "verpasst": "2026-12-10"
  },
- "88": {
-  "name": "Oliver Mebus",
+ "1836": {
+  "name": "Daniel Bruch",
   "team_id": "5",
-  "zuletzt_gespielt": "2026-12-04",
-  "verpasst": "2026-12-11"
+  "zuletzt_gespielt": "2026-12-11",
+  "verpasst": "2026-12-13"
  },
  "1795": {
   "name": "Christian Wejse",
   "team_id": "9",
   "zuletzt_gespielt": "2026-12-08",
-  "verpasst": "2026-12-11"
+  "verpasst": "2026-12-13"
  },
  "1585": {
   "name": "Max Görtz",
   "team_id": "9",
   "zuletzt_gespielt": "2026-12-08",
-  "verpasst": "2026-12-11"
+  "verpasst": "2026-12-13"
  },
- "2813": {
-  "name": "Kenny Agostino",
+ "2868": {
+  "name": "Sam Ruopp",
   "team_id": "1",
-  "zuletzt_gespielt": "2026-12-08",
-  "verpasst": "2026-12-10"
+  "zuletzt_gespielt": "2026-12-10",
+  "verpasst": "2026-12-13"
+ },
+ "3307": {
+  "name": "Paul Vinzens",
+  "team_id": "1",
+  "zuletzt_gespielt": "2026-12-10",
+  "verpasst": "2026-12-13"
+ },
+ "1822": {
+  "name": "Blaine Byron",
+  "team_id": "1",
+  "zuletzt_gespielt": "2026-12-10",
+  "verpasst": "2026-12-13"
  },
  "3309": {
   "name": "Moritz Warnecke",
