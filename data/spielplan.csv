@@ -181,10 +181,10 @@ spieltag,datum,uhrzeit,heim,gast,heim_id,gast_id,tore_heim,tore_gast,entscheidun
 26,2026-12-13,14:00,ERC Ingolstadt,Grizzlys Wolfsburg,1,8,3,1,REG,beendet,4571,/statistik/spieldetails/13122026_erc-ingolstadt_gg_grizzlys-wolfsburg_4571,ja
 26,2026-12-13,14:00,Eisbären Berlin,Krefeld Pinguine,3,5,3,2,REG,beendet,4567,/statistik/spieldetails/13122026_eisbaeren-berlin_gg_krefeld-pinguine_4567,ja
 26,2026-12-13,14:00,Pinguins Bremerhaven,Kölner Haie,9,11,5,2,REG,beendet,4570,/statistik/spieldetails/13122026_pinguins-bremerhaven_gg_koelner-haie_4570,ja
-26,2026-12-13,16:30,Adler Mannheim,Nürnberg Ice Tigers,2,14,2,4,REG,beendet,4569,/statistik/spieldetails/13122026_adler-mannheim_gg_nuernberg-ice-tigers_4569,
-26,2026-12-13,16:30,Löwen Frankfurt,EHC Red Bull München,44,12,0,2,REG,beendet,4568,/statistik/spieldetails/13122026_loewen-frankfurt_gg_ehc-red-bull-muenchen_4568,
-26,2026-12-13,16:30,Straubing Tigers,Schwenninger Wild Wings,6,15,4,1,REG,beendet,4572,/statistik/spieldetails/13122026_straubing-tigers_gg_schwenninger-wild-wings_4572,
-26,2026-12-13,19:00,Augsburger Panther,Iserlohn Roosters,13,7,5,3,REG,beendet,4573,/statistik/spieldetails/13122026_augsburger-panther_gg_iserlohn-roosters_4573,
+26,2026-12-13,16:30,Adler Mannheim,Nürnberg Ice Tigers,2,14,2,4,REG,beendet,4569,/statistik/spieldetails/13122026_adler-mannheim_gg_nuernberg-ice-tigers_4569,ja
+26,2026-12-13,16:30,Löwen Frankfurt,EHC Red Bull München,44,12,0,2,REG,beendet,4568,/statistik/spieldetails/13122026_loewen-frankfurt_gg_ehc-red-bull-muenchen_4568,ja
+26,2026-12-13,16:30,Straubing Tigers,Schwenninger Wild Wings,6,15,4,1,REG,beendet,4572,/statistik/spieldetails/13122026_straubing-tigers_gg_schwenninger-wild-wings_4572,ja
+26,2026-12-13,19:00,Augsburger Panther,Iserlohn Roosters,13,7,5,3,REG,beendet,4573,/statistik/spieldetails/13122026_augsburger-panther_gg_iserlohn-roosters_4573,ja
 27,2026-12-17,19:30,ERC Ingolstadt,Kölner Haie,1,11,,,,offen,,,
 27,2026-12-18,19:30,Adler Mannheim,Löwen Frankfurt,2,44,,,,offen,,,
 27,2026-12-18,19:30,Augsburger Panther,Krefeld Pinguine,13,5,,,,offen,,,
