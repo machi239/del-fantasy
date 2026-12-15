@@ -1,109 +1,21 @@
 {
- "stand": "13.12.2026 07:26",
+ "stand": "15.12.2026 09:37",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
-  "pinnacle",
-  "bet365",
-  "unibet"
+  "pinnacle"
  ],
  "spiele": {
-  "3-5": {
-   "spiel": "Eisbären Berlin - Krefeld Pinguine",
-   "beginn": "13.12.2026 14:00",
+  "1-11": {
+   "spiel": "ERC Ingolstadt - Kölner Haie",
+   "beginn": "17.12.2026 19:30",
    "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
+    "pinnacle"
    ],
-   "p_home60": 0.639,
-   "p_draw60": 0.185,
-   "p_away60": 0.176,
-   "p_home_inkl_ot": 0.745,
-   "total": 6.2
-  },
-  "9-11": {
-   "spiel": "Pinguins Bremerhaven - Kölner Haie",
-   "beginn": "13.12.2026 14:00",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.343,
-   "p_draw60": 0.227,
-   "p_away60": 0.431,
-   "p_home_inkl_ot": 0.456,
-   "total": 5.95
-  },
-  "1-8": {
-   "spiel": "ERC Ingolstadt - Grizzlys Wolfsburg",
-   "beginn": "13.12.2026 14:00",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.465,
-   "p_draw60": 0.218,
-   "p_away60": 0.317,
-   "p_home_inkl_ot": 0.58,
-   "total": 5.89
-  },
-  "44-12": {
-   "spiel": "Löwen Frankfurt - EHC Red Bull München",
-   "beginn": "13.12.2026 16:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.197,
-   "p_draw60": 0.195,
-   "p_away60": 0.608,
-   "p_home_inkl_ot": 0.283,
-   "total": 5.83
-  },
-  "2-14": {
-   "spiel": "Adler Mannheim - Nürnberg Ice Tigers",
-   "beginn": "13.12.2026 16:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.521,
-   "p_draw60": 0.213,
-   "p_away60": 0.265,
-   "p_home_inkl_ot": 0.641,
-   "total": 5.74
-  },
-  "6-15": {
-   "spiel": "Straubing Tigers - Schwenninger Wild Wings",
-   "beginn": "13.12.2026 16:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.513,
-   "p_draw60": 0.221,
-   "p_away60": 0.267,
-   "p_home_inkl_ot": 0.629,
-   "total": 5.77
-  },
-  "13-7": {
-   "spiel": "Augsburger Panther - Iserlohn Roosters",
-   "beginn": "13.12.2026 19:00",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.533,
-   "p_draw60": 0.209,
-   "p_away60": 0.258,
-   "p_home_inkl_ot": 0.645,
-   "total": 5.85
+   "p_home60": 0.366,
+   "p_draw60": 0.242,
+   "p_away60": 0.392,
+   "p_home_inkl_ot": 0.489,
+   "total": 5.93
   }
  }
 }
