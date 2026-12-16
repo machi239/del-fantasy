@@ -1,7 +1,7 @@
 {
  "spieltag": 27,
  "deadline": "Thu 17.12.2026 19:30",
- "erstellt": "16.12.2026 21:27",
+ "erstellt": "17.12.2026 00:05",
  "pucks": 60,
  "xp_gesamt": 32.8,
  "aufstellung": [
@@ -13,7 +13,7 @@
    "pos": "goal",
    "preis": 4,
    "dt_pass": false,
-   "xp": 2.52,
+   "xp": 2.54,
    "gegner": "Pinguins Bremerhaven",
    "p_start": 0.9
   },
@@ -25,7 +25,7 @@
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.44,
+   "xp": 1.48,
    "gegner": "Löwen Frankfurt",
    "p_start": 0.4
   },
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.99,
+   "xp": 3.02,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.48,
+   "xp": 2.46,
    "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": false,
-   "xp": 2.21,
+   "xp": 2.17,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -73,7 +73,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.61,
+   "xp": 1.6,
    "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
@@ -85,7 +85,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.55,
+   "xp": 1.53,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -121,19 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 3.09,
-   "gegner": "Nürnberg Ice Tigers",
-   "p_start": null
-  },
-  {
-   "spieler_id": 92,
-   "name": "Leonhard Pföderl",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "for",
-   "preis": 4,
-   "dt_pass": true,
-   "xp": 2.09,
+   "xp": 3.06,
    "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
@@ -145,8 +133,20 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.05,
+   "xp": 2.07,
    "gegner": "Löwen Frankfurt",
+   "p_start": null
+  },
+  {
+   "spieler_id": 92,
+   "name": "Leonhard Pföderl",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
+   "pos": "for",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 2.07,
+   "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
   {
@@ -157,7 +157,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.67,
+   "xp": 1.68,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -169,7 +169,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.51,
+   "xp": 1.53,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -181,7 +181,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.24,
+   "xp": 1.22,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -193,7 +193,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.11,
+   "xp": 1.1,
    "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
@@ -217,7 +217,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 0.99,
+   "xp": 0.97,
    "gegner": "Eisbären Berlin",
    "p_start": null
   },
@@ -229,7 +229,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.51,
+   "xp": 0.52,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -253,7 +253,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.44,
+   "xp": 0.45,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   }
