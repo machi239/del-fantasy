@@ -1,7 +1,7 @@
 {
  "spieltag": 27,
  "deadline": "Thu 17.12.2026 19:30",
- "erstellt": "16.12.2026 06:15",
+ "erstellt": "16.12.2026 08:43",
  "budget": 60,
  "pucks": 60,
  "auslaender": 9,
@@ -12,10 +12,10 @@
    "datum": "2026-12-17",
    "uhrzeit": "19:30",
    "quelle": "Quoten",
-   "xg_heim": 2.97,
-   "xg_gast": 3.12,
-   "p_heim_60": 0.393,
-   "p_gast_60": 0.442
+   "xg_heim": 2.96,
+   "xg_gast": 3.13,
+   "p_heim_60": 0.391,
+   "p_gast_60": 0.444
   },
   {
    "spiel": "Adler Mannheim - Löwen Frankfurt",
