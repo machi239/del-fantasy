@@ -1,21 +1,103 @@
 {
- "stand": "15.12.2026 13:41",
+ "stand": "16.12.2026 06:01",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
-  "pinnacle"
+  "pinnacle",
+  "bet365",
+  "unibet"
  ],
  "spiele": {
   "1-11": {
    "spiel": "ERC Ingolstadt - Kölner Haie",
    "beginn": "17.12.2026 19:30",
    "buchmacher": [
-    "pinnacle"
+    "pinnacle",
+    "bet365",
+    "unibet"
    ],
-   "p_home60": 0.366,
-   "p_draw60": 0.242,
-   "p_away60": 0.392,
-   "p_home_inkl_ot": 0.489,
-   "total": 5.93
+   "p_home60": 0.363,
+   "p_draw60": 0.225,
+   "p_away60": 0.412,
+   "p_home_inkl_ot": 0.475,
+   "total": 6.09
+  },
+  "13-5": {
+   "spiel": "Augsburger Panther - Krefeld Pinguine",
+   "beginn": "18.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle",
+    "bet365"
+   ],
+   "p_home60": 0.486,
+   "p_draw60": 0.22,
+   "p_away60": 0.294,
+   "p_home_inkl_ot": 0.606,
+   "total": 5.89
+  },
+  "3-14": {
+   "spiel": "Eisbären Berlin - Nürnberg Ice Tigers",
+   "beginn": "18.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle",
+    "bet365"
+   ],
+   "p_home60": 0.535,
+   "p_draw60": 0.215,
+   "p_away60": 0.25,
+   "p_home_inkl_ot": 0.648,
+   "total": 5.59
+  },
+  "2-44": {
+   "spiel": "Adler Mannheim - Löwen Frankfurt",
+   "beginn": "18.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle",
+    "bet365"
+   ],
+   "p_home60": 0.693,
+   "p_draw60": 0.168,
+   "p_away60": 0.139,
+   "p_home_inkl_ot": 0.787,
+   "total": 5.88
+  },
+  "7-12": {
+   "spiel": "Iserlohn Roosters - EHC Red Bull München",
+   "beginn": "18.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle",
+    "bet365"
+   ],
+   "p_home60": 0.243,
+   "p_draw60": 0.219,
+   "p_away60": 0.538,
+   "p_home_inkl_ot": 0.343,
+   "total": 5.59
+  },
+  "6-9": {
+   "spiel": "Straubing Tigers - Pinguins Bremerhaven",
+   "beginn": "18.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle",
+    "bet365"
+   ],
+   "p_home60": 0.494,
+   "p_draw60": 0.224,
+   "p_away60": 0.281,
+   "p_home_inkl_ot": 0.614,
+   "total": 5.66
+  },
+  "8-15": {
+   "spiel": "Grizzlys Wolfsburg - Schwenninger Wild Wings",
+   "beginn": "18.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle",
+    "bet365"
+   ],
+   "p_home60": 0.451,
+   "p_draw60": 0.23,
+   "p_away60": 0.32,
+   "p_home_inkl_ot": 0.571,
+   "total": 5.77
   }
  }
 }
