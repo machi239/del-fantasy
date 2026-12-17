@@ -1,5 +1,5 @@
 {
- "stand": "17.12.2026 00:04",
+ "stand": "17.12.2026 18:12",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -15,10 +15,10 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.374,
-   "p_draw60": 0.223,
-   "p_away60": 0.404,
-   "p_home_inkl_ot": 0.484,
+   "p_home60": 0.396,
+   "p_draw60": 0.225,
+   "p_away60": 0.379,
+   "p_home_inkl_ot": 0.511,
    "total": 6.09
   },
   "13-5": {
@@ -43,10 +43,10 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.535,
-   "p_draw60": 0.213,
-   "p_away60": 0.252,
-   "p_home_inkl_ot": 0.648,
+   "p_home60": 0.529,
+   "p_draw60": 0.216,
+   "p_away60": 0.255,
+   "p_home_inkl_ot": 0.643,
    "total": 5.69
   },
   "2-44": {
@@ -99,10 +99,10 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.439,
-   "p_draw60": 0.227,
-   "p_away60": 0.334,
-   "p_home_inkl_ot": 0.557,
+   "p_home60": 0.429,
+   "p_draw60": 0.228,
+   "p_away60": 0.343,
+   "p_home_inkl_ot": 0.546,
    "total": 5.72
   }
  }
