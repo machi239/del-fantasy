@@ -1,5 +1,5 @@
 {
- "stand": "17.12.2026 18:12",
+ "stand": "17.12.2026 21:35",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -7,20 +7,6 @@
   "unibet"
  ],
  "spiele": {
-  "1-11": {
-   "spiel": "ERC Ingolstadt - Kölner Haie",
-   "beginn": "17.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.396,
-   "p_draw60": 0.225,
-   "p_away60": 0.379,
-   "p_home_inkl_ot": 0.511,
-   "total": 6.09
-  },
   "13-5": {
    "spiel": "Augsburger Panther - Krefeld Pinguine",
    "beginn": "18.12.2026 19:30",
@@ -58,10 +44,10 @@
     "unibet"
    ],
    "p_home60": 0.681,
-   "p_draw60": 0.171,
+   "p_draw60": 0.172,
    "p_away60": 0.147,
-   "p_home_inkl_ot": 0.778,
-   "total": 5.95
+   "p_home_inkl_ot": 0.777,
+   "total": 5.87
   },
   "7-12": {
    "spiel": "Iserlohn Roosters - EHC Red Bull München",
@@ -73,8 +59,8 @@
    ],
    "p_home60": 0.231,
    "p_draw60": 0.216,
-   "p_away60": 0.552,
-   "p_home_inkl_ot": 0.331,
+   "p_away60": 0.553,
+   "p_home_inkl_ot": 0.33,
    "total": 5.7
   },
   "6-9": {
