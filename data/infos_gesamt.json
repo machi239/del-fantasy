@@ -365,6 +365,18 @@
  },
  "risiken": [
   {
+   "text": "Last-Minute-Stand 18:16. Offizielle Aufstellungen berücksichtigt: keine.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von ERC Ingolstadt noch nicht veröffentlicht. DEL-Boxscore und Lineup-Seite zum Spiel gegen Köln (19:30) um 18:16 noch leer; Starter Stettmer oder Williams offen.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Kölner Haie noch nicht veröffentlicht. Keine offizielle Aufstellung für Ingolstadt gefunden; Einsatz von Robin Press (Aufstellung) nach CHL-Spiel am 15.12. nicht bestätigt, Starter Juvonen oder Brückmann offen.",
+   "schwer": false
+  },
+  {
    "text": "Jake Hildebrand (Aufstellung) ist kein sicherer Starter. Mannheim rotiert in der DEL strikt (Hildebrand 29.11., 06., 11.12.; Franzreb 04., 09., 13.12. und 15.12. in der CHL), nach dem Muster wäre Hildebrand am Freitag gegen Frankfurt dran, offiziell ist nichts. Unter den Alternativen gibt es keinen Torhüter bis 2 Pucks; günstige Optionen wie Peyton Jones (Augsburg, 1 Puck, falls Ancicka weiter krank) oder Juha Jatkola (Krefeld, 1 Puck) sind ebenfalls unsicher.",
    "schwer": false
   },
@@ -1701,6 +1713,18 @@
   {
    "titel": "PENNY DEL: Krefeld – Frankfurt 3:2 n.V.",
    "url": "https://www.penny-del.org/statistik/spieldetails/11122026_krefeld-pinguine_gg_loewen-frankfurt_4562"
+  },
+  {
+   "titel": "PENNY DEL Boxscore ERC Ingolstadt gg. Kölner Haie 17.12.2026",
+   "url": "https://www.penny-del.org/statistik/spieldetails/17122026_erc-ingolstadt_gg_koelner-haie_4574/boxscore"
+  },
+  {
+   "titel": "PENNY DEL Aufstellung ERC Ingolstadt gg. Kölner Haie 17.12.2026",
+   "url": "https://www.penny-del.org/statistik/spieldetails/17122026_erc-ingolstadt_gg_koelner-haie_4574/lineup"
+  },
+  {
+   "titel": "ran Liveticker ERC Ingolstadt - Kölner Haie",
+   "url": "https://ran.joyn.de/sports/ticker/ma12189898-erc-ingolstadt-koelner-haie"
   }
  ],
  "odds": {},
