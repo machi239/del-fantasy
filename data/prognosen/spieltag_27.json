@@ -1,9 +1,9 @@
 {
  "spieltag": 27,
  "deadline": "Thu 17.12.2026 19:30",
- "erstellt": "17.12.2026 00:05",
+ "erstellt": "17.12.2026 13:03",
  "pucks": 60,
- "xp_gesamt": 32.8,
+ "xp_gesamt": 33.4,
  "aufstellung": [
   {
    "spieler_id": 4319,
@@ -25,9 +25,9 @@
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.48,
+   "xp": 2.03,
    "gegner": "Löwen Frankfurt",
-   "p_start": 0.4
+   "p_start": 0.55
   },
   {
    "spieler_id": 2411,

@@ -318,7 +318,15 @@
  "goalie_start": {
   "1069": 0.5,
   "4312": 0.5,
-  "4319": 0.9
+  "4319": 0.9,
+  "1985": 0.55,
+  "500": 0.45,
+  "1211": 0.5,
+  "3593": 0.5,
+  "4342": 0.5,
+  "102": 0.5,
+  "4347": 0.7,
+  "599": 0.3
  },
  "notizen": {
   "1382": "13.12. in Straubing überzählig",
@@ -336,7 +344,7 @@
   "4346": "fehlte 13.12.; laut eishockeynews-Verletztenliste krank, Einsatz unwahrscheinlich",
   "1306": "fehlte 13.12. krank (Infekt im Team)",
   "1682": "fehlte 13.12. krank (Infekt im Team)",
-  "1211": "fehlte 13.12. krank; Peyton Jones spielte",
+  "1211": "fehlte 11. und 13.12. krank; keine Meldung zur Rückkehr, Starter gegen Krefeld offen",
   "3432": "verletzt, fehlte 06. und 13.12.",
   "4154": "13.12. in Frankfurt nur Backup, Matthias Bittner spielte (Rotation nach Spiel am 11.12.); Bibeau bleibt Nummer 1",
   "426": "spielte 13.12.; laut Schwäbischer Zeitung Interesse aus Krefeld (Wechsel nicht bestätigt)",
@@ -348,11 +356,20 @@
   "1903": "fehlte 13.12. gegen Nürnberg, Grund unbekannt",
   "1069": "hielt 11. und 13.12., startete 15.12. im CHL-Rückspiel in Pardubice, nach 0:4 ausgewechselt; Starter gegen Nürnberg offen",
   "4312": "kam 15.12. in Pardubice für Neffin; Rotationskandidat für Freitag",
-  "500": "hielt 15.12. beim CHL-Sieg in Davos"
+  "500": "hielt 13.12. (DEL) und 15.12. (CHL in Davos); bei Fortsetzung der Rotation am 18.12. Backup",
+  "1985": "Mannheim wechselt in der DEL strikt ab (Franzreb 13.12., davor Hildebrand 11.12.); Franzreb hielt zudem 15.12. in Davos, daher Hildebrand am 18.12. leicht favorisiert, offiziell offen",
+  "3593": "hielt 11. und 13.12. für den erkrankten Ancicka; startet erneut, falls Ancicka nicht fit ist",
+  "4342": "hielt 13.12. in Berlin; Krefelder Torhüterfrage gegen Augsburg offen (Bick oder Jatkola)",
+  "102": "hielt 06., 08., 11.12.; Krefelder Torhüterfrage gegen Augsburg offen",
+  "4347": "hielt 10. und 13.12. (Sieg in Mannheim); laut Vorschau voraussichtlich Starter in Berlin"
  },
  "risiken": [
   {
-   "text": "Jonas Neffin (Aufstellung) ist kein sicherer Starter. Berlin rotiert (LaFontaine 04. und 09.12., Neffin 06., 11., 13.12.); im CHL-Rückspiel in Pardubice am 15.12. wurde Neffin nach dem 0:4 für LaFontaine ausgewechselt, der Starter für Freitag gegen Nürnberg ist offen. Alternative bis 3 Pucks: Jake Hildebrand (Mannheim, 2 Pucks, p_start 0.4) – ebenfalls kein sicherer Starter, Franzreb hielt am 15.12. in Davos.",
+   "text": "Jake Hildebrand (Aufstellung) ist kein sicherer Starter. Mannheim rotiert in der DEL strikt (Hildebrand 29.11., 06., 11.12.; Franzreb 04., 09., 13.12. und 15.12. in der CHL), nach dem Muster wäre Hildebrand am Freitag gegen Frankfurt dran, offiziell ist nichts. Unter den Alternativen gibt es keinen Torhüter bis 2 Pucks; günstige Optionen wie Peyton Jones (Augsburg, 1 Puck, falls Ancicka weiter krank) oder Juha Jatkola (Krefeld, 1 Puck) sind ebenfalls unsicher.",
+   "schwer": false
+  },
+  {
+   "text": "Berlin rotiert im Tor. Neffin hielt 11. und 13.12., wurde am 15.12. in Pardubice nach dem 0:4 für LaFontaine ausgewechselt; Starter gegen Nürnberg offen (Neffin, Alternative mit 3 Pucks, nicht in der Aufstellung).",
    "schwer": false
   },
   {
@@ -360,7 +377,7 @@
    "schwer": false
   },
   {
-   "text": "Mannheim und Berlin im CHL-Halbfinale. Beide spielten am 15.12. (Mannheim 3:2 in Davos mit Franzreb, Plachta traf wieder; Berlin 4:7 in Pardubice) und haben am Freitag ihr DEL-Heimspiel.",
+   "text": "Mannheim und Berlin im CHL-Halbfinale. Beide spielten am 15.12. (Mannheim 3:2 in Davos mit Franzreb, Berlin 4:7 in Pardubice) und haben am Freitag ihr DEL-Heimspiel; laut Adler-Vorschau (16.12.) spielten zuletzt mehrere Spieler angeschlagen (keine Namen), zwei trainingsfreie Tage vor dem Derby.",
    "schwer": false
   },
   {
@@ -498,9 +515,49 @@
    "text": "Patrick Khodorenko verlässt Berlin. Vertrag am 11.12. aufgelöst; Ersatz Riley Damiani gab am 13.12. gegen Krefeld sein Debüt.",
    "schwer": false,
    "bis": "2027-03-07"
+  },
+  {
+   "text": "Krefeld verpflichtet Kyle Rau. Der frühere NHL-Stürmer kommt laut Vereinsmeldung vom 17.12. zur Verstärkung der Offensive; Einsatz gegen Augsburg offen.",
+   "schwer": false
   }
  ],
  "quellen": [
+  {
+   "titel": "Adler Mannheim: Ein letztes Trio (16.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/ein-letztes-trio"
+  },
+  {
+   "titel": "Adler Mannheim: Franzreb – Unsere Truppe kann Großes erreichen (15.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/franzreb-unsere-truppe-kann-grosses-erreichen"
+  },
+  {
+   "titel": "Adler Mannheim: Perlini unterstützt die Adler beim Spengler Cup (16.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/perlini-unterstuetzt-die-adler-beim-spengler-cup"
+  },
+  {
+   "titel": "Kölner Haie: Haie am Donnerstag in Ingolstadt (16.12.)",
+   "url": "https://www.haie.de/news/weiter-in-der-penny-del-haie-am-donnerstag-in-ingolstadt-im-einsatz/"
+  },
+  {
+   "titel": "Straubing Tigers: Pressekonferenz mit Woodcroft und Škarek (16.12.)",
+   "url": "https://www.straubing-tigers.de/pressekonferenz-mit-craig-woodcroft-und-jakub-skarek/"
+  },
+  {
+   "titel": "Grizzlys: Wir blicken auf die Schwenninger Wild Wings",
+   "url": "https://www.grizzlys.de/news_2881.html"
+  },
+  {
+   "titel": "tipsterio: Eisbären – Nürnberg Vorschau 18.12.",
+   "url": "https://tipsterio.de/sportwetten-tipps/eisbaeren-berlin-vs-nuernberg-ice-tigers-wett-tipp-prognose-18-12-2026"
+  },
+  {
+   "titel": "tipsterio: Augsburg – Krefeld Vorschau 18.12.",
+   "url": "https://tipsterio.de/sportwetten-tipps/augsburger-panther-vs-krefeld-pinguine-wett-tipp-prognose-18-12-2026"
+  },
+  {
+   "titel": "WDR/Sportschau: Europareise der Haie endet gegen Göteborg (15.12.)",
+   "url": "https://www.sportschau.de/regional/wdr/wdr-europareise-der-haie-endet-gegen-goeteborg-100.html"
+  },
   {
    "titel": "eishockeynews: Eisbären machen in Pardubice Halbfinal-Einzug perfekt (15.12.)",
    "url": "https://www.eishockeynews.de/artikel/nach-0-5-rueckstand-eisbaeren-machen-in-pardubice-halbfinal-einzug-perfekt-1281357"

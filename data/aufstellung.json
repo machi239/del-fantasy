@@ -1,11 +1,11 @@
 {
  "spieltag": 27,
  "deadline": "Thu 17.12.2026 19:30",
- "erstellt": "17.12.2026 00:05",
+ "erstellt": "17.12.2026 13:03",
  "budget": 60,
  "pucks": 60,
  "auslaender": 9,
- "xp_gesamt": 32.8,
+ "xp_gesamt": 33.4,
  "spiele": [
   {
    "spiel": "ERC Ingolstadt - Kölner Haie",
@@ -110,18 +110,18 @@
    "dt_pass": true,
    "gewaehlt_pct": 11.3,
    "spiele": 11,
-   "xp": 1.48,
+   "xp": 2.03,
    "gegner_id": 44,
    "heim": true,
-   "hinweis": "",
-   "p_start": 0.4,
+   "hinweis": "Startquote manuell",
+   "p_start": 0.55,
    "p_sieg60": 0.7,
    "fangquote": 0.901,
    "xga": 2.0,
    "xsv": 23.9,
    "team": "Adler Mannheim",
    "gegner": "Löwen Frankfurt",
-   "wert_pro_puck": 0.74
+   "wert_pro_puck": 1.01
   },
   {
    "spieler_id": 2411,
@@ -526,28 +526,6 @@
  "alternativen": {
   "goal": [
    {
-    "spieler_id": 500,
-    "name": "Maximilian Franzreb",
-    "team_id": 2,
-    "pos": "goal",
-    "preis": 5,
-    "dt_pass": true,
-    "gewaehlt_pct": 6.0,
-    "spiele": 15,
-    "xp": 2.41,
-    "gegner_id": 44,
-    "heim": true,
-    "hinweis": "",
-    "p_start": 0.6,
-    "p_sieg60": 0.7,
-    "fangquote": 0.907,
-    "xga": 1.89,
-    "xsv": 24.0,
-    "team": "Adler Mannheim",
-    "gegner": "Löwen Frankfurt",
-    "wert_pro_puck": 0.48
-   },
-   {
     "spieler_id": 4154,
     "name": "Antoine Bibeau",
     "team_id": 12,
@@ -590,6 +568,28 @@
     "team": "Eisbären Berlin",
     "gegner": "Nürnberg Ice Tigers",
     "wert_pro_puck": 0.65
+   },
+   {
+    "spieler_id": 500,
+    "name": "Maximilian Franzreb",
+    "team_id": 2,
+    "pos": "goal",
+    "preis": 5,
+    "dt_pass": true,
+    "gewaehlt_pct": 6.0,
+    "spiele": 15,
+    "xp": 1.81,
+    "gegner_id": 44,
+    "heim": true,
+    "hinweis": "Startquote manuell",
+    "p_start": 0.45,
+    "p_sieg60": 0.7,
+    "fangquote": 0.907,
+    "xga": 1.89,
+    "xsv": 24.0,
+    "team": "Adler Mannheim",
+    "gegner": "Löwen Frankfurt",
+    "wert_pro_puck": 0.36
    },
    {
     "spieler_id": 416,
