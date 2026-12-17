@@ -1,5 +1,5 @@
 {
- "spieltag": 27,
+ "spieltag": 28,
  "availability": {
   "2804": 1,
   "1753": 0,
@@ -315,103 +315,13 @@
   "1822": 0.5,
   "4277": 0.5
  },
- "goalie_start": {
-  "1069": 0.5,
-  "4312": 0.5,
-  "4319": 0.9,
-  "1985": 0.55,
-  "500": 0.45,
-  "1211": 0.5,
-  "3593": 0.5,
-  "4342": 0.5,
-  "102": 0.5,
-  "4347": 0.7,
-  "599": 0.3
- },
- "notizen": {
-  "1382": "13.12. in Straubing überzählig",
-  "4337": "13.12. in Straubing überzählig",
-  "1343": "13.12. in Straubing überzählig",
-  "3167": "fehlte 13.12. in Straubing krank",
-  "478": "Schulterverletzung am 13.12. in Straubing, fällt laut Wild Wings mehrere Monate aus",
-  "507": "fehlte zuletzt, Grund unbekannt (13.12. in Bremerhaven nicht im Kader)",
-  "4701": "fehlte 11. und 13.12. ohne offiziellen Grund",
-  "1836": "13.12. in Berlin für Proske aus der Aufstellung, Grund nicht genannt",
-  "3307": "fehlte zuletzt, Grund unbekannt",
-  "2868": "Pucktreffer ins Gesicht am 10.12., fehlte 13.12.; Rückkehr offen",
-  "1360": "fehlte zuletzt, Grund unbekannt (seit 06.12. nicht gespielt)",
-  "107": "fehlte 11. und 13.12., Grund unbekannt",
-  "4346": "fehlte 13.12.; laut eishockeynews-Verletztenliste krank, Einsatz unwahrscheinlich",
-  "1306": "fehlte 13.12. krank (Infekt im Team)",
-  "1682": "fehlte 13.12. krank (Infekt im Team)",
-  "1211": "fehlte 11. und 13.12. krank; keine Meldung zur Rückkehr, Starter gegen Krefeld offen",
-  "3432": "verletzt, fehlte 06. und 13.12.",
-  "4154": "13.12. in Frankfurt nur Backup, Matthias Bittner spielte (Rotation nach Spiel am 11.12.); Bibeau bleibt Nummer 1",
-  "426": "spielte 13.12.; laut Schwäbischer Zeitung Interesse aus Krefeld (Wechsel nicht bestätigt)",
-  "1694": "spielte 13.12. in Bremerhaven",
-  "4319": "Nummer 1 in Straubing; Pantkowski verabschiedet, Bugl laut eishockeynews Einsatz fraglich",
-  "1666": "fehlte 13.12. in Mannheim, Grund unbekannt",
-  "1822": "fehlte 13.12. gegen Wolfsburg, Grund unbekannt",
-  "4277": "fehlte 13.12. in Augsburg, Grund unbekannt",
-  "1903": "fehlte 13.12. gegen Nürnberg, Grund unbekannt",
-  "1069": "hielt 11. und 13.12., startete 15.12. im CHL-Rückspiel in Pardubice, nach 0:4 ausgewechselt; Starter gegen Nürnberg offen",
-  "4312": "kam 15.12. in Pardubice für Neffin; Rotationskandidat für Freitag",
-  "500": "hielt 13.12. (DEL) und 15.12. (CHL in Davos); bei Fortsetzung der Rotation am 18.12. Backup",
-  "1985": "Mannheim wechselt in der DEL strikt ab (Franzreb 13.12., davor Hildebrand 11.12.); Franzreb hielt zudem 15.12. in Davos, daher Hildebrand am 18.12. leicht favorisiert, offiziell offen",
-  "3593": "hielt 11. und 13.12. für den erkrankten Ancicka; startet erneut, falls Ancicka nicht fit ist",
-  "4342": "hielt 13.12. in Berlin; Krefelder Torhüterfrage gegen Augsburg offen (Bick oder Jatkola)",
-  "102": "hielt 06., 08., 11.12.; Krefelder Torhüterfrage gegen Augsburg offen",
-  "4347": "hielt 10. und 13.12. (Sieg in Mannheim); laut Vorschau voraussichtlich Starter in Berlin"
- },
+ "goalie_start": {},
+ "notizen": {},
  "risiken": [
-  {
-   "text": "Last-Minute-Stand 18:16. Offizielle Aufstellungen berücksichtigt: keine.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von ERC Ingolstadt noch nicht veröffentlicht. DEL-Boxscore und Lineup-Seite zum Spiel gegen Köln (19:30) um 18:16 noch leer; Starter Stettmer oder Williams offen.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Kölner Haie noch nicht veröffentlicht. Keine offizielle Aufstellung für Ingolstadt gefunden; Einsatz von Robin Press (Aufstellung) nach CHL-Spiel am 15.12. nicht bestätigt, Starter Juvonen oder Brückmann offen.",
-   "schwer": false
-  },
-  {
-   "text": "Jake Hildebrand (Aufstellung) ist kein sicherer Starter. Mannheim rotiert in der DEL strikt (Hildebrand 29.11., 06., 11.12.; Franzreb 04., 09., 13.12. und 15.12. in der CHL), nach dem Muster wäre Hildebrand am Freitag gegen Frankfurt dran, offiziell ist nichts. Unter den Alternativen gibt es keinen Torhüter bis 2 Pucks; günstige Optionen wie Peyton Jones (Augsburg, 1 Puck, falls Ancicka weiter krank) oder Juha Jatkola (Krefeld, 1 Puck) sind ebenfalls unsicher.",
-   "schwer": false
-  },
-  {
-   "text": "Berlin rotiert im Tor. Neffin hielt 11. und 13.12., wurde am 15.12. in Pardubice nach dem 0:4 für LaFontaine ausgewechselt; Starter gegen Nürnberg offen (Neffin, Alternative mit 3 Pucks, nicht in der Aufstellung).",
-   "schwer": false
-  },
-  {
-   "text": "Köln nach CHL-Aus mit Doppelbelastung. Die Haie verloren am 15.12. das Viertelfinal-Rückspiel gegen Frölunda 2:3 (ersatzgeschwächt, Namen nicht genannt) und spielen am Donnerstag in Ingolstadt; Robin Press (Aufstellung) betroffen.",
-   "schwer": false
-  },
-  {
-   "text": "Mannheim und Berlin im CHL-Halbfinale. Beide spielten am 15.12. (Mannheim 3:2 in Davos mit Franzreb, Berlin 4:7 in Pardubice) und haben am Freitag ihr DEL-Heimspiel; laut Adler-Vorschau (16.12.) spielten zuletzt mehrere Spieler angeschlagen (keine Namen), zwei trainingsfreie Tage vor dem Derby.",
-   "schwer": false
-  },
   {
    "text": "Dominik Bittner (Schwenningen) fällt mehrere Monate aus. Schulterverletzung nach Check am 13.12. in Straubing, laut Verletzungsbericht der Wild Wings ist ein Einsatz in dieser Saison fraglich.",
    "schwer": true,
    "bis": "2027-02-28"
-  },
-  {
-   "text": "Augsburg mit Krankheitswelle. Beim 5:3 gegen Iserlohn am 13.12. fehlten Wohlgemuth, Elias und Torhüter Ancicka krank, Malone und Krauß verletzt; laut AEV plagte mehrere Spieler im Schlussdrittel ein Magen-Darm-Virus. Toporowski, Maegaard Scheel und Hoefenmayer (Aufstellung) spielten.",
-   "schwer": false
-  },
-  {
-   "text": "Schwenningen ohne Bode Wilde und Dominik Bittner. Bittner (Schulter) fällt laut Verletzungsbericht der Wild Wings mehrere Monate aus; Wilde fehlte am 13.12. krank, Valk, Bassen und Weber waren überzählig.",
-   "schwer": false
-  },
-  {
-   "text": "Trainerwechsel in Frankfurt. Tom Pokel nach dem 0:2 gegen München am 13.12. freigestellt, Nachfolger ist Rob Collins (bis Saisonende).",
-   "schwer": false
-  },
-  {
-   "text": "Marcel Noebels (Köln) fehlte am 13.12. in Bremerhaven. Kein Grund genannt; Tyrväinen fehlt verletzt, Händel und Späth bei der U20.",
-   "schwer": false
   },
   {
    "text": "Justin Schütz (Mannheim) fällt auf unbestimmte Zeit aus. Oberkörperverletzung laut Vereinsmeldung vom 12.12.; Patrick Brown und Poirier spielten am 13.12. gegen Nürnberg wieder.",
@@ -527,10 +437,6 @@
    "text": "Patrick Khodorenko verlässt Berlin. Vertrag am 11.12. aufgelöst; Ersatz Riley Damiani gab am 13.12. gegen Krefeld sein Debüt.",
    "schwer": false,
    "bis": "2027-03-07"
-  },
-  {
-   "text": "Krefeld verpflichtet Kyle Rau. Der frühere NHL-Stürmer kommt laut Vereinsmeldung vom 17.12. zur Verstärkung der Offensive; Einsatz gegen Augsburg offen.",
-   "schwer": false
   }
  ],
  "quellen": [
@@ -1725,6 +1631,10 @@
   {
    "titel": "ran Liveticker ERC Ingolstadt - Kölner Haie",
    "url": "https://ran.joyn.de/sports/ticker/ma12189898-erc-ingolstadt-koelner-haie"
+  },
+  {
+   "titel": "Sportschau – Kader Ingolstadt gegen Kölner Haie, 27. Spieltag 2026/2027",
+   "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189898/erc-ingolstadt_koelner-haie/spiel-kader"
   }
  ],
  "odds": {},
