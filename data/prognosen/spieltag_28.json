@@ -1,9 +1,9 @@
 {
  "spieltag": 28,
  "deadline": "Sun 20.12.2026 14:00",
- "erstellt": "18.12.2026 12:45",
+ "erstellt": "18.12.2026 14:04",
  "pucks": 60,
- "xp_gesamt": 35.0,
+ "xp_gesamt": 34.8,
  "aufstellung": [
   {
    "spieler_id": 4338,
@@ -13,7 +13,7 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": false,
-   "xp": 2.86,
+   "xp": 2.87,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": 0.8
   },
@@ -25,7 +25,7 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": true,
-   "xp": 2.56,
+   "xp": 2.47,
    "gegner": "ERC Ingolstadt",
    "p_start": 0.6
   },
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.81,
+   "xp": 2.85,
    "gegner": "Kölner Haie",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.75,
+   "xp": 1.73,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -85,7 +85,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.52,
+   "xp": 1.5,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 3.36,
+   "xp": 3.31,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.65,
+   "xp": 2.64,
    "gegner": "Straubing Tigers",
    "p_start": null
   },
@@ -145,7 +145,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.27,
+   "xp": 2.24,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },

@@ -33,13 +33,25 @@
   "name": "Carlos Händel",
   "team_id": "11",
   "zuletzt_gespielt": "2026-12-08",
-  "verpasst": "2026-12-13"
+  "verpasst": "2026-12-17"
+ },
+ "4251": {
+  "name": "Robin Press",
+  "team_id": "11",
+  "zuletzt_gespielt": "2026-12-13",
+  "verpasst": "2026-12-17"
  },
  "507": {
   "name": "Marcel Noebels",
   "team_id": "11",
   "zuletzt_gespielt": "2026-12-11",
-  "verpasst": "2026-12-13"
+  "verpasst": "2026-12-17"
+ },
+ "2113": {
+  "name": "Brady Austin",
+  "team_id": "11",
+  "zuletzt_gespielt": "2026-12-13",
+  "verpasst": "2026-12-17"
  },
  "1360": {
   "name": "Janik Möser",
@@ -99,19 +111,19 @@
   "name": "Sam Ruopp",
   "team_id": "1",
   "zuletzt_gespielt": "2026-12-10",
-  "verpasst": "2026-12-13"
+  "verpasst": "2026-12-17"
  },
  "3307": {
   "name": "Paul Vinzens",
   "team_id": "1",
   "zuletzt_gespielt": "2026-12-10",
-  "verpasst": "2026-12-13"
+  "verpasst": "2026-12-17"
  },
- "1822": {
-  "name": "Blaine Byron",
+ "3576": {
+  "name": "Riley Barber",
   "team_id": "1",
-  "zuletzt_gespielt": "2026-12-10",
-  "verpasst": "2026-12-13"
+  "zuletzt_gespielt": "2026-12-13",
+  "verpasst": "2026-12-17"
  },
  "4277": {
   "name": "Mac Hollowell",
