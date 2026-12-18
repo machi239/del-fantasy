@@ -1,9 +1,9 @@
 {
  "spieltag": 28,
  "deadline": "Sun 20.12.2026 14:00",
- "erstellt": "17.12.2026 21:36",
+ "erstellt": "18.12.2026 12:45",
  "pucks": 60,
- "xp_gesamt": 35.2,
+ "xp_gesamt": 35.0,
  "aufstellung": [
   {
    "spieler_id": 4338,
@@ -42,15 +42,15 @@
    "p_start": null
   },
   {
-   "spieler_id": 4251,
-   "name": "Robin Press",
-   "team": "Kölner Haie",
-   "team_id": 11,
+   "spieler_id": 1339,
+   "name": "Phillip Bruggisser",
+   "team": "Pinguins Bremerhaven",
+   "team_id": 9,
    "pos": "def",
-   "preis": 4,
-   "dt_pass": false,
-   "xp": 2.27,
-   "gegner": "Adler Mannheim",
+   "preis": 5,
+   "dt_pass": true,
+   "xp": 2.48,
+   "gegner": "Augsburger Panther",
    "p_start": null
   },
   {
@@ -90,18 +90,6 @@
    "p_start": null
   },
   {
-   "spieler_id": 1694,
-   "name": "Jan Luca Sennhenn",
-   "team": "Kölner Haie",
-   "team_id": 11,
-   "pos": "def",
-   "preis": 3,
-   "dt_pass": true,
-   "xp": 1.43,
-   "gegner": "Adler Mannheim",
-   "p_start": null
-  },
-  {
    "spieler_id": 2804,
    "name": "Jakob Weber",
    "team": "Nürnberg Ice Tigers",
@@ -110,6 +98,18 @@
    "preis": 2,
    "dt_pass": true,
    "xp": 1.01,
+   "gegner": "Straubing Tigers",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3575,
+   "name": "Chris Jandric",
+   "team": "Nürnberg Ice Tigers",
+   "team_id": 14,
+   "pos": "def",
+   "preis": 1,
+   "dt_pass": false,
+   "xp": 0.43,
    "gegner": "Straubing Tigers",
    "p_start": null
   },
@@ -210,6 +210,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 2090,
+   "name": "Felix Maegaard Scheel",
+   "team": "Augsburger Panther",
+   "team_id": 13,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": true,
+   "xp": 0.96,
+   "gegner": "Pinguins Bremerhaven",
+   "p_start": null
+  },
+  {
    "spieler_id": 1684,
    "name": "Håkon Hänelt",
    "team": "Schwenninger Wild Wings",
@@ -243,18 +255,6 @@
    "dt_pass": true,
    "xp": 0.44,
    "gegner": "Grizzlys Wolfsburg",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1659,
-   "name": "Maximilian Eisenmenger",
-   "team": "Iserlohn Roosters",
-   "team_id": 7,
-   "pos": "for",
-   "preis": 1,
-   "dt_pass": true,
-   "xp": 0.42,
-   "gegner": "Schwenninger Wild Wings",
    "p_start": null
   }
  ]

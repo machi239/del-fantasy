@@ -220,7 +220,7 @@
   "139": 1,
   "3600": 1,
   "2816": 1,
-  "4251": 1,
+  "4251": 0,
   "3562": 0,
   "4701": 0.5,
   "3533": 1,
@@ -296,7 +296,7 @@
   "2028": 0.5,
   "3597": 1,
   "2387": 1,
-  "2113": 1,
+  "2113": 0,
   "4314": 0,
   "3476": 0,
   "1425": 1,
@@ -312,12 +312,45 @@
   "1665": 1,
   "107": 0.5,
   "1666": 0.5,
-  "1822": 0.5,
+  "1822": 1,
   "4277": 0.5
  },
  "goalie_start": {},
- "notizen": {},
+ "notizen": {
+  "507": "Fehlte am 17.12. in Ingolstadt krank.",
+  "1822": "Am 17.12. gegen Köln wieder im Einsatz (1 Assist).",
+  "2868": "Kopfverletzung, Einsatz fraglich; fehlte auch am 17.12.",
+  "3307": "Fehlte auch am 17.12., Grund unbekannt.",
+  "4701": "Persönliche Gründe, Einsatz fraglich (eishockeynews).",
+  "4277": "Oberkörperverletzung, Einsatz fraglich (eishockeynews).",
+  "4346": "Angeschlagen, Einsatz fraglich (eishockeynews).",
+  "3167": "Fehlte am 13.12. krank.",
+  "1343": "Am 13.12. überzählig.",
+  "4337": "Am 13.12. überzählig.",
+  "1382": "Am 13.12. überzählig.",
+  "1360": "Fehlte zuletzt, Grund unbekannt.",
+  "1682": "Fehlte zuletzt, Grund unbekannt.",
+  "1306": "Fehlte zuletzt, Grund unbekannt.",
+  "1666": "Fehlte zuletzt, Grund unbekannt.",
+  "1836": "Fehlte zuletzt, Grund unbekannt.",
+  "1903": "Fehlte zuletzt, Grund unbekannt.",
+  "107": "Fehlte zuletzt, Grund unbekannt.",
+  "1069": "Berlin rotiert: LaFontaine/Neffin; Back-to-back Fr 18.12. Nürnberg, So 20.12. Ingolstadt."
+ },
  "risiken": [
+  {
+   "text": "Robin Press (Köln) fällt länger aus. Laut Haie-Spielbericht fehlte er am 17.12. in Ingolstadt verletzt, laut Express fällt er länger aus (Dauer nicht genannt); Press steht in der Aufstellung und sollte ersetzt werden.",
+   "schwer": true,
+   "bis": "2027-01-10"
+  },
+  {
+   "text": "Köln mit großen Personalsorgen in der Abwehr. Am 17.12. (1:6 in Ingolstadt) fehlten Tyrväinen, Brady Austin und Press verletzt, Noebels krank, Händel und Späth bei der U20-WM; Storm und Fleischer spielten Verteidiger, Brückmann wurde nach dem 1. Drittel für Juvonen ausgewechselt.",
+   "schwer": false
+  },
+  {
+   "text": "Jonas Neffin (Berlin) ist als Starter unsicher. Berlin wechselt zwischen LaFontaine und Neffin und spielt Freitag gegen Nürnberg und Sonntag gegen Ingolstadt; Alternative zum gleichen Preis wäre Luis Janett (Nürnberg, 3 Pucks), der aber ebenfalls nur p_start 0.6 hat.",
+   "schwer": false
+  },
   {
    "text": "Dominik Bittner (Schwenningen) fällt mehrere Monate aus. Schulterverletzung nach Check am 13.12. in Straubing, laut Verletzungsbericht der Wild Wings ist ein Einsatz in dieser Saison fraglich.",
    "schwer": true,
@@ -440,6 +473,34 @@
   }
  ],
  "quellen": [
+  {
+   "titel": "Kölner Haie: #27 – 1:6-Niederlage in Ingolstadt (17.12.)",
+   "url": "https://www.haie.de/news/27-16-niederlage-in-ingolstadt/"
+  },
+  {
+   "titel": "Express/HeadTopics: Kölner Haien gehen die Verteidiger aus (16.12.)",
+   "url": "https://de.headtopics.com/news/kommt-noch-ein-neuzugang-kolner-haien-gehen-die-90796786"
+  },
+  {
+   "titel": "WDR/Sportschau: Kölner Haie gehen in Ingolstadt unter (17.12.)",
+   "url": "https://www.sportschau.de/regional/wdr/wdr-kec-verliert-duell-in-ingolstadt-deutlich-100.html"
+  },
+  {
+   "titel": "PENNY DEL Boxscore Ingolstadt – Köln 17.12.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/17122026_erc-ingolstadt_gg_koelner-haie_4574/boxscore"
+  },
+  {
+   "titel": "eishockeynews: Ingolstadt überrollt die Haie (17.12.)",
+   "url": "https://www.eishockeynews.de/spiel/ingolstadt-gegen-koeln-2026-del-5229181/bericht"
+  },
+  {
+   "titel": "icehockeyman: Fischtown Pinguins confirm six injury absences (10.12.)",
+   "url": "https://icehockeyman.com/2026/12/10/fischtown-pinguins-confirm-six-injury-absences/"
+  },
+  {
+   "titel": "Schwäbische: Nächste Dämpfer für Schwenningen (13.12.)",
+   "url": "https://www.schwaebische.de/regional/zollernalb/naechste-daempfer-fuer-schwenningen-pleite-und-personelle-fragezeichen-5083165"
+  },
   {
    "titel": "Adler Mannheim: Ein letztes Trio (16.12.)",
    "url": "https://www.adler-mannheim.de/aktuelles/2026/12/ein-letztes-trio"
@@ -603,10 +664,6 @@
   {
    "titel": "Adler Mannheim: Niederlage gegen Nürnberg (13.12.)",
    "url": "https://www.adler-mannheim.de/aktuelles/2026/12/niederlage-gegen-nuernberg"
-  },
-  {
-   "titel": "Schwäbische: Nächste Dämpfer für Schwenningen (13.12.)",
-   "url": "https://www.schwaebische.de/regional/zollernalb/naechste-daempfer-fuer-schwenningen-pleite-und-personelle-fragezeichen-5083165"
   },
   {
    "titel": "AEV: Zurück in der Erfolgsspur (13.12.)",
@@ -1619,10 +1676,6 @@
   {
    "titel": "PENNY DEL: Krefeld – Frankfurt 3:2 n.V.",
    "url": "https://www.penny-del.org/statistik/spieldetails/11122026_krefeld-pinguine_gg_loewen-frankfurt_4562"
-  },
-  {
-   "titel": "PENNY DEL Boxscore ERC Ingolstadt gg. Kölner Haie 17.12.2026",
-   "url": "https://www.penny-del.org/statistik/spieldetails/17122026_erc-ingolstadt_gg_koelner-haie_4574/boxscore"
   },
   {
    "titel": "PENNY DEL Aufstellung ERC Ingolstadt gg. Kölner Haie 17.12.2026",
