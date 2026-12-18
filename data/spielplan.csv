@@ -185,7 +185,7 @@ spieltag,datum,uhrzeit,heim,gast,heim_id,gast_id,tore_heim,tore_gast,entscheidun
 26,2026-12-13,16:30,Löwen Frankfurt,EHC Red Bull München,44,12,0,2,REG,beendet,4568,/statistik/spieldetails/13122026_loewen-frankfurt_gg_ehc-red-bull-muenchen_4568,ja
 26,2026-12-13,16:30,Straubing Tigers,Schwenninger Wild Wings,6,15,4,1,REG,beendet,4572,/statistik/spieldetails/13122026_straubing-tigers_gg_schwenninger-wild-wings_4572,ja
 26,2026-12-13,19:00,Augsburger Panther,Iserlohn Roosters,13,7,5,3,REG,beendet,4573,/statistik/spieldetails/13122026_augsburger-panther_gg_iserlohn-roosters_4573,ja
-27,2026-12-17,19:30,ERC Ingolstadt,Kölner Haie,1,11,,,,offen,,,
+27,2026-12-17,19:30,ERC Ingolstadt,Kölner Haie,1,11,6,1,REG,beendet,4574,/statistik/spieldetails/17122026_erc-ingolstadt_gg_koelner-haie_4574,ja
 27,2026-12-18,19:30,Adler Mannheim,Löwen Frankfurt,2,44,,,,offen,,,
 27,2026-12-18,19:30,Augsburger Panther,Krefeld Pinguine,13,5,,,,offen,,,
 27,2026-12-18,19:30,Eisbären Berlin,Nürnberg Ice Tigers,3,14,,,,offen,,,
