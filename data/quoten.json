@@ -1,5 +1,5 @@
 {
- "stand": "18.12.2026 17:45",
+ "stand": "18.12.2026 21:32",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -7,90 +7,6 @@
   "unibet"
  ],
  "spiele": {
-  "13-5": {
-   "spiel": "Augsburger Panther - Krefeld Pinguine",
-   "beginn": "18.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.466,
-   "p_draw60": 0.222,
-   "p_away60": 0.312,
-   "p_home_inkl_ot": 0.583,
-   "total": 5.85
-  },
-  "3-14": {
-   "spiel": "Eisbären Berlin - Nürnberg Ice Tigers",
-   "beginn": "18.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.532,
-   "p_draw60": 0.215,
-   "p_away60": 0.253,
-   "p_home_inkl_ot": 0.646,
-   "total": 5.67
-  },
-  "2-44": {
-   "spiel": "Adler Mannheim - Löwen Frankfurt",
-   "beginn": "18.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.682,
-   "p_draw60": 0.172,
-   "p_away60": 0.146,
-   "p_home_inkl_ot": 0.778,
-   "total": 5.86
-  },
-  "7-12": {
-   "spiel": "Iserlohn Roosters - EHC Red Bull München",
-   "beginn": "18.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.251,
-   "p_draw60": 0.224,
-   "p_away60": 0.525,
-   "p_home_inkl_ot": 0.355,
-   "total": 5.61
-  },
-  "6-9": {
-   "spiel": "Straubing Tigers - Pinguins Bremerhaven",
-   "beginn": "18.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.494,
-   "p_draw60": 0.22,
-   "p_away60": 0.286,
-   "p_home_inkl_ot": 0.61,
-   "total": 5.68
-  },
-  "8-15": {
-   "spiel": "Grizzlys Wolfsburg - Schwenninger Wild Wings",
-   "beginn": "18.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.44,
-   "p_draw60": 0.23,
-   "p_away60": 0.331,
-   "p_home_inkl_ot": 0.56,
-   "total": 5.7
-  },
   "11-2": {
    "spiel": "Kölner Haie - Adler Mannheim",
    "beginn": "20.12.2026 14:00",
@@ -162,6 +78,18 @@
    "p_away60": 0.323,
    "p_home_inkl_ot": 0.567,
    "total": 5.72
+  },
+  "44-8": {
+   "spiel": "Löwen Frankfurt - Grizzlys Wolfsburg",
+   "beginn": "20.12.2026 19:00",
+   "buchmacher": [
+    "unibet"
+   ],
+   "p_home60": 0.322,
+   "p_draw60": 0.229,
+   "p_away60": 0.449,
+   "p_home_inkl_ot": 0.435,
+   "total": 5.62
   }
  }
 }
