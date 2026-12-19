@@ -1,9 +1,9 @@
 {
  "spieltag": 28,
  "deadline": "Sun 20.12.2026 14:00",
- "erstellt": "19.12.2026 15:19",
+ "erstellt": "19.12.2026 16:54",
  "pucks": 60,
- "xp_gesamt": 33.9,
+ "xp_gesamt": 34.2,
  "aufstellung": [
   {
    "spieler_id": 1069,
@@ -13,7 +13,7 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": true,
-   "xp": 2.88,
+   "xp": 2.9,
    "gegner": "ERC Ingolstadt",
    "p_start": 0.8
   },
@@ -25,21 +25,9 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": false,
-   "xp": 2.0,
+   "xp": 2.35,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": 0.85
-  },
-  {
-   "spieler_id": 104,
-   "name": "Marcel Brandt",
-   "team": "Straubing Tigers",
-   "team_id": 6,
-   "pos": "def",
-   "preis": 5,
-   "dt_pass": true,
-   "xp": 2.61,
-   "gegner": "Nürnberg Ice Tigers",
-   "p_start": null
   },
   {
    "spieler_id": 2411,
@@ -49,8 +37,20 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.53,
+   "xp": 2.49,
    "gegner": "Kölner Haie",
+   "p_start": null
+  },
+  {
+   "spieler_id": 104,
+   "name": "Marcel Brandt",
+   "team": "Straubing Tigers",
+   "team_id": 6,
+   "pos": "def",
+   "preis": 5,
+   "dt_pass": true,
+   "xp": 2.48,
+   "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
   {
@@ -61,8 +61,20 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.53,
+   "xp": 2.46,
    "gegner": "Augsburger Panther",
+   "p_start": null
+  },
+  {
+   "spieler_id": 4701,
+   "name": "Brandon Davidson",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
+   "pos": "def",
+   "preis": 3,
+   "dt_pass": false,
+   "xp": 1.74,
+   "gegner": "ERC Ingolstadt",
    "p_start": null
   },
   {
@@ -78,18 +90,6 @@
    "p_start": null
   },
   {
-   "spieler_id": 4701,
-   "name": "Brandon Davidson",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "def",
-   "preis": 3,
-   "dt_pass": false,
-   "xp": 1.73,
-   "gegner": "ERC Ingolstadt",
-   "p_start": null
-  },
-  {
    "spieler_id": 4327,
    "name": "Lukas Klok",
    "team": "EHC Red Bull München",
@@ -97,7 +97,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.57,
+   "xp": 1.62,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -109,7 +109,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.51,
+   "xp": 1.55,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 3.17,
+   "xp": 3.19,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.18,
+   "xp": 2.19,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -157,20 +157,8 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.43,
+   "xp": 1.47,
    "gegner": "Krefeld Pinguine",
-   "p_start": null
-  },
-  {
-   "spieler_id": 4317,
-   "name": "Hudson Elynuik",
-   "team": "Straubing Tigers",
-   "team_id": 6,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": false,
-   "xp": 1.08,
-   "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
   {
@@ -181,8 +169,20 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.06,
+   "xp": 1.07,
    "gegner": "Straubing Tigers",
+   "p_start": null
+  },
+  {
+   "spieler_id": 4317,
+   "name": "Hudson Elynuik",
+   "team": "Straubing Tigers",
+   "team_id": 6,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": false,
+   "xp": 1.03,
+   "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
   {
@@ -193,7 +193,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 0.99,
+   "xp": 1.02,
    "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
@@ -205,7 +205,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 0.95,
+   "xp": 0.93,
    "gegner": "Kölner Haie",
    "p_start": null
   },
@@ -217,7 +217,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.59,
+   "xp": 0.57,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -234,6 +234,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 1896,
+   "name": "Philipp Krauß",
+   "team": "Augsburger Panther",
+   "team_id": 13,
+   "pos": "for",
+   "preis": 1,
+   "dt_pass": true,
+   "xp": 0.46,
+   "gegner": "Pinguins Bremerhaven",
+   "p_start": null
+  },
+  {
    "spieler_id": 1659,
    "name": "Maximilian Eisenmenger",
    "team": "Iserlohn Roosters",
@@ -243,18 +255,6 @@
    "dt_pass": true,
    "xp": 0.45,
    "gegner": "Schwenninger Wild Wings",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1896,
-   "name": "Philipp Krauß",
-   "team": "Augsburger Panther",
-   "team_id": 13,
-   "pos": "for",
-   "preis": 1,
-   "dt_pass": true,
-   "xp": 0.44,
-   "gegner": "Pinguins Bremerhaven",
    "p_start": null
   }
  ]
