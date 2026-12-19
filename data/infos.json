@@ -8,10 +8,10 @@
   "3391": 1,
   "1790": 0,
   "1763": 0,
-  "1901": 0,
+  "1901": 1,
   "1655": 1,
   "3958": 0.5,
-  "2501": 1,
+  "2501": 0.5,
   "516": 1,
   "3575": 1,
   "1653": 0,
@@ -31,9 +31,9 @@
   "2199": 1,
   "143": 0,
   "2191": 0,
-  "4323": 0,
+  "4323": 1,
   "1764": 1,
-  "3167": 0.5,
+  "3167": 1,
   "2835": 1,
   "92": 1,
   "3412": 1,
@@ -87,7 +87,7 @@
   "3569": 0,
   "550": 1,
   "3309": 0,
-  "4324": 1,
+  "4324": 0,
   "2194": 0,
   "4349": 1,
   "1435": 1,
@@ -111,7 +111,7 @@
   "2121": 1,
   "4318": 1,
   "1811": 1,
-  "3557": 0,
+  "3557": 1,
   "27": 1,
   "1850": 1,
   "507": 0.5,
@@ -146,7 +146,7 @@
   "102": 1,
   "4342": 1,
   "4347": 1,
-  "1211": 0.5,
+  "1211": 1,
   "3593": 1,
   "2351": 1,
   "998": 1,
@@ -165,7 +165,7 @@
   "1657": 1,
   "1682": 0.5,
   "1868": 1,
-  "1896": 0,
+  "1896": 1,
   "1998": 1,
   "2090": 1,
   "3592": 0,
@@ -195,7 +195,7 @@
   "1825": 1,
   "2521": 0,
   "1694": 1,
-  "4307": 1,
+  "4307": 0,
   "3551": 1,
   "4310": 0,
   "2817": 0,
@@ -222,7 +222,7 @@
   "2816": 1,
   "4251": 0,
   "3562": 0,
-  "4701": 0.5,
+  "4701": 1,
   "3533": 1,
   "4311": 0,
   "487": 1,
@@ -285,7 +285,7 @@
   "1836": 0.5,
   "3851": 0,
   "4260": 1,
-  "1705": 1,
+  "1705": 0.5,
   "4337": 0.5,
   "2605": 1,
   "1762": 0,
@@ -315,17 +315,31 @@
   "1822": 1,
   "4277": 0.5
  },
- "goalie_start": {},
+ "goalie_start": {
+  "1069": 0.8,
+  "4312": 0.2,
+  "4319": 0.95,
+  "599": 0.65,
+  "4347": 0.35,
+  "4154": 0.85,
+  "2831": 0.15,
+  "500": 0.8,
+  "1985": 0.2,
+  "1547": 0.9,
+  "416": 0.85,
+  "4338": 0.85,
+  "1594": 0.85,
+  "1459": 0.9
+ },
  "notizen": {
   "507": "Fehlte am 17.12. in Ingolstadt krank.",
   "1822": "Am 17.12. gegen Köln wieder im Einsatz (1 Assist).",
   "2868": "Kopfverletzung, Einsatz fraglich; fehlte auch am 17.12.",
   "3307": "Fehlte auch am 17.12., Grund unbekannt.",
-  "4701": "Persönliche Gründe, Einsatz fraglich (eishockeynews).",
+  "4701": "Stand am 18.12. nicht auf der Fehlliste der Eisbären.",
   "4277": "Oberkörperverletzung, Einsatz fraglich (eishockeynews).",
   "4346": "Angeschlagen, Einsatz fraglich (eishockeynews).",
-  "3167": "Fehlte am 13.12. krank.",
-  "1343": "Am 13.12. überzählig.",
+  "1343": "Am 18.12. in Wolfsburg krank gefehlt.",
   "4337": "Am 13.12. überzählig.",
   "1382": "Am 13.12. überzählig.",
   "1360": "Fehlte zuletzt, Grund unbekannt.",
@@ -335,9 +349,36 @@
   "1836": "Fehlte zuletzt, Grund unbekannt.",
   "1903": "Fehlte zuletzt, Grund unbekannt.",
   "107": "Fehlte zuletzt, Grund unbekannt.",
-  "1069": "Berlin rotiert: LaFontaine/Neffin; Back-to-back Fr 18.12. Nürnberg, So 20.12. Ingolstadt."
+  "1069": "Berlin rotiert: LaFontaine stand am 18.12. gegen Nürnberg im Tor (Neffin Backup), daher spricht viel für Neffin am Sonntag gegen Ingolstadt.",
+  "4324": "Oberkörperverletzung, fehlte am 18.12. gegen Krefeld; Einsatz am Wochenende laut AEV unwahrscheinlich.",
+  "1705": "Am 18.12. angeschlagen nicht im Kader.",
+  "4307": "Erkrankt, unbestimmte Zeit (eishockeynews); fehlte am 18.12. in Straubing.",
+  "2501": "Augenverletzung, Einsatz fraglich (eishockeynews).",
+  "599": "Janett spielte am 18.12. in Berlin; Nürnberg rotiert, Treutle am Sonntag wahrscheinlich.",
+  "4154": "Bittner spielte am 18.12. in Iserlohn, Bibeau am Sonntag gegen Krefeld wahrscheinlich.",
+  "500": "Mannheim wechselt strikt ab; Hildebrand spielte am 18.12., Franzreb am Sonntag in Köln wahrscheinlich.",
+  "3557": "Am 18.12. in Iserlohn wieder im Aufgebot.",
+  "1896": "Am 18.12. gegen Krefeld wieder im Lineup.",
+  "4323": "Am 18.12. gegen Krefeld wieder im Lineup."
  },
  "risiken": [
+  {
+   "text": "Luke Toporowski (Augsburg) fällt am Sonntag voraussichtlich aus. Laut AEV-Vorbericht (18.12.) Oberkörperverletzung, Einsatz am Wochenende unwahrscheinlich; beim 2:1 gegen Krefeld fehlte er als einziger Augsburger. Toporowski steht in der Aufstellung und sollte ersetzt werden.",
+   "schwer": true,
+   "bis": "2026-12-21"
+  },
+  {
+   "text": "Jonas Neffin (Berlin) startet wahrscheinlich, sicher ist es nicht. LaFontaine spielte am Freitag beim 4:1 gegen Nürnberg, Neffin saß als Backup auf der Bank; Berlin rotierte zuletzt im Wechsel. Alternative zum gleichen oder geringeren Preis: Adam Scheel (Frankfurt, 3 Pucks, Stammtorhüter, gegen Wolfsburg).",
+   "schwer": false
+  },
+  {
+   "text": "Bremerhaven weiter mit langer Ausfallliste. Am 18.12. in Straubing fehlten Bettahar, Rausch, Krämmer, Görtz, Wejse, Roßmy, Conrad und Reinwald (erkrankt); Bruggisser und Kechter spielten.",
+   "schwer": false
+  },
+  {
+   "text": "Rückkehrer am Freitag. Krauß und Malone (Augsburg), Ryan Murphy (München) und Danjo Leonhardt (Straubing) standen am 18.12. wieder im Lineup; Bode Wilde (Schwenningen) trainiert wieder.",
+   "schwer": false
+  },
   {
    "text": "Robin Press (Köln) fällt länger aus. Laut Haie-Spielbericht fehlte er am 17.12. in Ingolstadt verletzt, laut Express fällt er länger aus (Dauer nicht genannt); Press steht in der Aufstellung und sollte ersetzt werden.",
    "schwer": true,
@@ -345,10 +386,6 @@
   },
   {
    "text": "Köln mit großen Personalsorgen in der Abwehr. Am 17.12. (1:6 in Ingolstadt) fehlten Tyrväinen, Brady Austin und Press verletzt, Noebels krank, Händel und Späth bei der U20-WM; Storm und Fleischer spielten Verteidiger, Brückmann wurde nach dem 1. Drittel für Juvonen ausgewechselt.",
-   "schwer": false
-  },
-  {
-   "text": "Jonas Neffin (Berlin) ist als Starter unsicher. Berlin wechselt zwischen LaFontaine und Neffin und spielt Freitag gegen Nürnberg und Sonntag gegen Ingolstadt; Alternative zum gleichen Preis wäre Luis Janett (Nürnberg, 3 Pucks), der aber ebenfalls nur p_start 0.6 hat.",
    "schwer": false
   },
   {
@@ -385,11 +422,6 @@
    "text": "Bremerhaven ohne Görtz und Kapitän Wejse. Beide fielen am 08.12. gegen Wolfsburg verletzt aus (Görtz laut Sportdirektor wochenlang); Kechter, Reinwald und Jensen spielten am 11.12. in Iserlohn wieder. Weiter fehlen Bettahar, Conrad, Roßmy, Rausch, Krämmer.",
    "schwer": true,
    "bis": "2027-01-10"
-  },
-  {
-   "text": "Ryan Murphy (München) fällt mehrere Wochen aus. Unterkörperverletzung, laut Vereinsmeldung vom 25.11. mindestens zehn DEL-Spiele.",
-   "schwer": true,
-   "bis": "2027-01-03"
   },
   {
    "text": "Max Calce verlässt Mannheim. Wechsel zu den Brantford Bulldogs (OHL) laut Vereinsmeldung.",
@@ -452,11 +484,6 @@
    "bis": "2027-01-15"
   },
   {
-   "text": "Philipp Krauß (Augsburg) fällt wochenlang aus. Oberkörperverletzung, Operation laut AEV-Meldung vom 23.11.",
-   "schwer": false,
-   "bis": "2026-12-20"
-  },
-  {
    "text": "Philipp Bidoul verlässt Frankfurt. Vertrag aufgelöst, Wechsel nach Memmingen (DEL2).",
    "schwer": false,
    "bis": "2027-03-07"
@@ -473,6 +500,66 @@
   }
  ],
  "quellen": [
+  {
+   "titel": "AEV: Ancicka hält nächsten Dreier fest (18.12.)",
+   "url": "https://www.aev-panther.de/artikel/ancicka-haelt-naechsten-dreier-fest/01a28ac4-e206-7b3a-81e2-34b67b24a628"
+  },
+  {
+   "titel": "AEV: Panther wollen gegen Krefeld nachlegen (Toporowski)",
+   "url": "https://www.aev-panther.de/artikel/panther-wollen-gegen-krefeld-nachlegen/01a283c6-e197-781d-b02f-e099ca6a41db"
+  },
+  {
+   "titel": "Eisbären: 4:1-Heimsieg über Ice Tigers (18.12.)",
+   "url": "https://www.eisbaeren.de/news/detail/41-heimsieg-ueber-ice-tigers"
+  },
+  {
+   "titel": "Straubing: Tigers drehen 0:2-Rückstand gegen Bremerhaven (18.12.)",
+   "url": "https://www.straubing-tigers.de/tigers-drehen-02-rueckstand-gegen-bremerhaven/"
+  },
+  {
+   "titel": "Fischtown Pinguins: Bittere Wende im Gäuboden (18.12.)",
+   "url": "https://fischtown-pinguins.de/nach-starkem-start-bittere-wende-pinguins-unterliegen-im-gaeuboden/"
+  },
+  {
+   "titel": "Adler Mannheim: Dritter Derbysieg (18.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/dritter-derbysieg"
+  },
+  {
+   "titel": "insideBW: Brown trifft in der Verlängerung (18.12.)",
+   "url": "https://www.insidebw.de/brown-trifft-in-der-verlaengerung-adler-mannheim-drehen-derby-gegen-frankfurt"
+  },
+  {
+   "titel": "Iserlohn Roosters: Siebter Heimsieg in Folge (18.12.)",
+   "url": "https://iserlohn-roosters.de/2026/12/18/vereinsrekord-eingestellt-siebter-heimsieg-in-folge/"
+  },
+  {
+   "titel": "Wild Wings: Wenn gute Phasen ohne Ertrag bleiben (18.12.)",
+   "url": "https://www.schwenninger-wildwings.de/spielbericht/wenn-gute-phasen-ohne-ertrag-bleiben/"
+  },
+  {
+   "titel": "Wild Wings: Mentalität und Intensität verändert sich (Vorbericht)",
+   "url": "https://www.schwenninger-wildwings.de/aktuell/mentalitaet-und-intensitaet-veraendert-sich/"
+  },
+  {
+   "titel": "eishockeynews: Iserlohn stoppt Münchens Siegesserie (18.12.)",
+   "url": "https://www.eishockeynews.de/artikel/iserlohn-stoppt-muenchens-siegesserie-berlin-bezwingt-nuernberg-frankfurt-punktet-bei-collins-debuet-1282216"
+  },
+  {
+   "titel": "eishockeynews: Verletztenliste der DEL",
+   "url": "https://eishockeynews.de/artikel/die-verletztenliste-der-deutschen-eishockey-liga-1270796"
+  },
+  {
+   "titel": "Sport1: München patzt überraschend (18.12.)",
+   "url": "https://www.sport1.de/news/eishockey/del/2026/12/eisbaeren-verkuerzen-rueckstand-auf-spitzenreiter-muenchen"
+  },
+  {
+   "titel": "scores24: Augsburg – Bremerhaven Vorschau 20.12.",
+   "url": "https://scores24.live/de/ice-hockey/m-20-12-2026-augsburger-panther-fischtown-pinguins-bremerhaven-prediction"
+  },
+  {
+   "titel": "Kölner Haie: News",
+   "url": "https://www.haie.de"
+  },
   {
    "titel": "Kölner Haie: #27 – 1:6-Niederlage in Ingolstadt (17.12.)",
    "url": "https://www.haie.de/news/27-16-niederlage-in-ingolstadt/"
