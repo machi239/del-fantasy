@@ -12,7 +12,7 @@
   "1655": 1,
   "3958": 0.5,
   "2501": 0.5,
-  "516": 1,
+  "516": 0,
   "3575": 1,
   "1653": 0,
   "3695": 0,
@@ -114,7 +114,7 @@
   "3557": 1,
   "27": 1,
   "1850": 1,
-  "507": 0.5,
+  "507": 1,
   "531": 1,
   "2122": 1,
   "1489": 0.5,
@@ -130,7 +130,7 @@
   "1863": 1,
   "4350": 1,
   "80": 1,
-  "648": 0.5,
+  "648": 1,
   "1684": 1,
   "597": 1,
   "3560": 1,
@@ -314,7 +314,9 @@
   "1666": 0.5,
   "1822": 1,
   "4277": 0.5,
-  "4919": 0.5
+  "4919": 0.5,
+  "3570": 1,
+  "3572": 1
  },
  "goalie_start": {
   "1069": 0.8,
@@ -331,10 +333,15 @@
   "4338": 0.85,
   "1594": 0.85,
   "1459": 0.9,
-  "1904": 0.05
+  "1904": 0.05,
+  "4157": 1.0,
+  "3570": 0.0,
+  "516": 0.0,
+  "4241": 0.0,
+  "4898": 0.0
  },
  "notizen": {
-  "507": "Fehlte am 17.12. in Ingolstadt krank.",
+  "507": "Kehrt laut Haie-Liveticker in den Kader zurück.",
   "1822": "Am 17.12. gegen Köln wieder im Einsatz (1 Assist).",
   "2868": "Kopfverletzung, Einsatz fraglich; fehlte auch am 17.12.",
   "3307": "Fehlte auch am 17.12., Grund unbekannt.",
@@ -367,7 +374,7 @@
   "4316": "Oberkörperverletzung, fehlt seit Ende November; auch am 18.12. nicht dabei.",
   "1904": "Am 18.12. wieder im Kader (Backup hinter Skarek).",
   "1313": "Laut Vorschau in Straubing (08.12.) verletzt, Rückkehr nicht gemeldet.",
-  "648": "Fraglich: im Spiel in Ingolstadt (17.12.) vom Schläger im Gesicht getroffen (Adler Performance-Check).",
+  "648": "Laut Haie-Liveticker nicht unter den Ausfällen.",
   "4919": "Fehlte zuletzt, Grund unbekannt.",
   "3584": "Fehlte zuletzt, Grund unbekannt.",
   "1998": "Fehlte zuletzt, Grund unbekannt.",
@@ -377,19 +384,53 @@
   "4336": "Fehlte zuletzt, Grund unbekannt.",
   "4148": "Fehlte zuletzt, Grund unbekannt.",
   "3122": "Fehlte zuletzt, Grund unbekannt.",
-  "4338": "Spielte am 18.12. in Mannheim (46 Saves), Stammtorhüter."
+  "4338": "Spielte am 18.12. in Mannheim (46 Saves), Stammtorhüter.",
+  "4157": "Start bestätigt",
+  "3570": "Backup laut Haie-Liveticker",
+  "516": "nicht im Aufgebot (leicht angeschlagen)",
+  "1491": "Spielt laut Haie-Liveticker heute Verteidiger.",
+  "3432": "nicht im Aufgebot (verletzt)",
+  "2113": "nicht im Aufgebot (verletzt)",
+  "4251": "nicht im Aufgebot (verletzt)",
+  "4243": "nicht im Aufgebot (U20-WM)",
+  "3433": "nicht im Aufgebot (U20-WM)",
+  "3592": "Fehlt krank laut AEV-Liveticker."
  },
  "risiken": [
+  {
+   "text": "Last-Minute-Stand 13:23. Offizielle Aufstellungen berücksichtigt: Kölner Haie.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Augsburger Panther noch nicht veröffentlicht. DEL-Boxscore und Lineup um 13:23 noch leer, keine Lineup-Posts gefunden. Laut AEV-Liveticker fehlt nur Zwickl (krank), sonst voller Kader; Torhüter (Ancicka oder Jones) offen.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Pinguins Bremerhaven noch nicht veröffentlicht. DEL-Boxscore und Lineup um 13:23 noch leer, keine Lineup-Posts gefunden.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Eisbären Berlin noch nicht veröffentlicht. DEL-Boxscore und Lineup um 13:23 noch leer, keine Lineup-Posts gefunden.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von ERC Ingolstadt noch nicht veröffentlicht. DEL-Boxscore und Lineup um 13:23 noch leer, keine Lineup-Posts gefunden.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Adler Mannheim noch nicht veröffentlicht. DEL-Boxscore und Lineup um 13:23 noch leer, keine Lineup-Posts gefunden. Franzreb weiter wahrscheinlicher Starter (Mannheim wechselt ab).",
+   "schwer": false
+  },
+  {
+   "text": "Köln-Aufstellung offiziell: Juvonen startet. Backup Aaron Kaiser, Noebels zurück, Fleischer als Verteidiger; es fehlen Tyrväinen, Austin, Press (verletzt), Brückmann (angeschlagen), Händel und Späth (U20-WM). Aubry nicht unter den Ausfällen.",
+   "schwer": false
+  },
   {
    "text": "Straubing weiter mit fünf Ausfällen. Am 18.12. fehlten Kersten, McKenzie, Daschner, Zimmermann (Gründe nicht genannt) und Bleicher (U20); Leonhardt kehrte zurück, Bugl wieder Backup. Skarek ist gesetzt; Brandt und Elynuik (Aufstellung) spielten.",
    "schwer": false
   },
   {
    "text": "Nürnberg ohne Dufour, Karrer angeschlagen. Laut Vorschau (19.12.) fehlt Dufour mit muskulären Problemen, Karrer ist angeschlagen, Ustorf verletzt; Barratt kehrt nach Sperre zurück. Torhüter offen: Janett spielte zuletzt zweimal, daher spricht viel für Treutle.",
-   "schwer": false
-  },
-  {
-   "text": "Louis-Marc Aubry (Köln) fraglich. Im Spiel in Ingolstadt vom Schläger im Gesicht getroffen; Köln weiter ohne Press, Tyrväinen, Austin, Händel und Späth (U20), Noebels nach Krankheit offen.",
    "schwer": false
   },
   {
@@ -529,6 +570,30 @@
   }
  ],
  "quellen": [
+  {
+   "titel": "Kölner Haie Liveticker 20.12. (Line-up)",
+   "url": "https://www.haie.de/liveticker/?tab=liveticker"
+  },
+  {
+   "titel": "AEV Liveticker Augsburg – Bremerhaven 20.12.",
+   "url": "https://liveticker.aev-panther.de/"
+  },
+  {
+   "titel": "DEL Lineup Berlin – Ingolstadt 20.12.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/20122026_eisbaeren-berlin_gg_erc-ingolstadt_4582/lineup"
+  },
+  {
+   "titel": "DEL Boxscore Augsburg – Bremerhaven 20.12.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/20122026_augsburger-panther_gg_pinguins-bremerhaven_4584/boxscore"
+  },
+  {
+   "titel": "DEL Boxscore Berlin – Ingolstadt 20.12.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/20122026_eisbaeren-berlin_gg_erc-ingolstadt_4582/boxscore"
+  },
+  {
+   "titel": "DEL Boxscore Köln – Mannheim 20.12.",
+   "url": "https://www.penny-del.org/statistik/spieldetails/20122026_koelner-haie_gg_adler-mannheim_4581/boxscore"
+  },
   {
    "titel": "tipsterio: Nürnberg – Straubing Vorschau 20.12.",
    "url": "https://tipsterio.de/sportwetten-tipps/nuernberg-ice-tigers-vs-straubing-tigers-wett-tipp-prognose-20-12-2026"
