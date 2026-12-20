@@ -1,5 +1,5 @@
 {
- "spieltag": 28,
+ "spieltag": 29,
  "availability": {
   "2804": 1,
   "1753": 0,
@@ -295,7 +295,7 @@
   "1658": 1,
   "2028": 0.5,
   "3597": 1,
-  "2387": 1,
+  "2387": 0,
   "2113": 0,
   "4314": 0,
   "3476": 0,
@@ -318,150 +318,18 @@
   "3570": 1,
   "3572": 1
  },
- "goalie_start": {
-  "1069": 0.8,
-  "4312": 0.2,
-  "4319": 0.95,
-  "599": 0.65,
-  "4347": 0.35,
-  "4154": 0.85,
-  "2831": 0.15,
-  "500": 0.8,
-  "1985": 0.2,
-  "1547": 0.9,
-  "416": 0.85,
-  "4338": 0.85,
-  "1594": 0.85,
-  "1459": 0.9,
-  "1904": 0.05,
-  "4157": 1.0,
-  "3570": 0.0,
-  "516": 0.0,
-  "4241": 0.0,
-  "4898": 0.0
- },
- "notizen": {
-  "507": "Kehrt laut Haie-Liveticker in den Kader zurück.",
-  "1822": "Am 17.12. gegen Köln wieder im Einsatz (1 Assist).",
-  "2868": "Kopfverletzung, Einsatz fraglich; fehlte auch am 17.12.",
-  "3307": "Fehlte auch am 17.12., Grund unbekannt.",
-  "4701": "Stand am 18.12. nicht auf der Fehlliste der Eisbären.",
-  "4277": "Oberkörperverletzung, Einsatz fraglich (eishockeynews).",
-  "4346": "Muskuläre Probleme, fehlt laut Vorschau (19.12.) weiter.",
-  "1343": "Am 18.12. in Wolfsburg krank gefehlt.",
-  "4337": "Am 13.12. überzählig.",
-  "1382": "Am 13.12. überzählig.",
-  "1360": "Fehlte zuletzt, Grund unbekannt.",
-  "1682": "Fehlte zuletzt, Grund unbekannt.",
-  "1306": "Fehlte zuletzt, Grund unbekannt.",
-  "1666": "Angeschlagen laut Vorschau Nürnberg–Straubing (19.12.).",
-  "1836": "Fehlte zuletzt, Grund unbekannt.",
-  "1903": "Fehlte zuletzt, Grund unbekannt.",
-  "107": "Fehlt weiter, Grund nicht genannt (Straubing-Bericht 18.12.).",
-  "1069": "Berlin rotiert: LaFontaine stand am 18.12. gegen Nürnberg im Tor (Neffin Backup), daher spricht viel für Neffin am Sonntag gegen Ingolstadt.",
-  "4324": "Oberkörperverletzung; laut AEV wird von Spiel zu Spiel entschieden, Einsatz am Sonntag unwahrscheinlich.",
-  "1705": "Am 18.12. angeschlagen nicht im Kader.",
-  "4307": "Erkrankt, unbestimmte Zeit (eishockeynews); fehlte am 18.12. in Straubing.",
-  "2501": "Augenverletzung, Einsatz fraglich (eishockeynews).",
-  "599": "Janett spielte am 18.12. in Berlin; Nürnberg rotiert, Treutle am Sonntag wahrscheinlich.",
-  "4154": "Bittner spielte am 18.12. in Iserlohn, Bibeau am Sonntag gegen Krefeld wahrscheinlich.",
-  "500": "Mannheim wechselt strikt ab; Hildebrand spielte am 18.12., Franzreb am Sonntag in Köln wahrscheinlich.",
-  "3557": "Am 18.12. in Iserlohn wieder im Aufgebot.",
-  "1896": "Am 18.12. gegen Krefeld wieder im Lineup.",
-  "4323": "Am 18.12. gegen Krefeld wieder im Lineup.",
-  "1811": "Fehlte am 18.12. gegen Bremerhaven, Grund nicht genannt (Straubing-Bericht).",
-  "2028": "Fehlt weiter, Grund nicht genannt (Straubing-Bericht 18.12.).",
-  "4316": "Oberkörperverletzung, fehlt seit Ende November; auch am 18.12. nicht dabei.",
-  "1904": "Am 18.12. wieder im Kader (Backup hinter Skarek).",
-  "1313": "Laut Vorschau in Straubing (08.12.) verletzt, Rückkehr nicht gemeldet.",
-  "648": "Laut Haie-Liveticker nicht unter den Ausfällen.",
-  "4919": "Fehlte zuletzt, Grund unbekannt.",
-  "3584": "Fehlte zuletzt, Grund unbekannt.",
-  "1998": "Fehlte zuletzt, Grund unbekannt.",
-  "1657": "Fehlte zuletzt, Grund unbekannt.",
-  "3576": "Fehlte zuletzt, Grund unbekannt.",
-  "4328": "Fehlte zuletzt, Grund unbekannt.",
-  "4336": "Fehlte zuletzt, Grund unbekannt.",
-  "4148": "Fehlte zuletzt, Grund unbekannt.",
-  "3122": "Fehlte zuletzt, Grund unbekannt.",
-  "4338": "Spielte am 18.12. in Mannheim (46 Saves), Stammtorhüter.",
-  "4157": "Start bestätigt",
-  "3570": "Backup laut Haie-Liveticker",
-  "516": "nicht im Aufgebot (leicht angeschlagen)",
-  "1491": "Spielt laut Haie-Liveticker heute Verteidiger.",
-  "3432": "nicht im Aufgebot (verletzt)",
-  "2113": "nicht im Aufgebot (verletzt)",
-  "4251": "nicht im Aufgebot (verletzt)",
-  "4243": "nicht im Aufgebot (U20-WM)",
-  "3433": "nicht im Aufgebot (U20-WM)",
-  "3592": "Fehlt krank laut AEV-Liveticker."
- },
+ "goalie_start": {},
+ "notizen": {},
  "risiken": [
-  {
-   "text": "Last-Minute-Stand 13:23. Offizielle Aufstellungen berücksichtigt: Kölner Haie.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Augsburger Panther noch nicht veröffentlicht. DEL-Boxscore und Lineup um 13:23 noch leer, keine Lineup-Posts gefunden. Laut AEV-Liveticker fehlt nur Zwickl (krank), sonst voller Kader; Torhüter (Ancicka oder Jones) offen.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Pinguins Bremerhaven noch nicht veröffentlicht. DEL-Boxscore und Lineup um 13:23 noch leer, keine Lineup-Posts gefunden.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Eisbären Berlin noch nicht veröffentlicht. DEL-Boxscore und Lineup um 13:23 noch leer, keine Lineup-Posts gefunden.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von ERC Ingolstadt noch nicht veröffentlicht. DEL-Boxscore und Lineup um 13:23 noch leer, keine Lineup-Posts gefunden.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Adler Mannheim noch nicht veröffentlicht. DEL-Boxscore und Lineup um 13:23 noch leer, keine Lineup-Posts gefunden. Franzreb weiter wahrscheinlicher Starter (Mannheim wechselt ab).",
-   "schwer": false
-  },
-  {
-   "text": "Köln-Aufstellung offiziell: Juvonen startet. Backup Aaron Kaiser, Noebels zurück, Fleischer als Verteidiger; es fehlen Tyrväinen, Austin, Press (verletzt), Brückmann (angeschlagen), Händel und Späth (U20-WM). Aubry nicht unter den Ausfällen.",
-   "schwer": false
-  },
-  {
-   "text": "Straubing weiter mit fünf Ausfällen. Am 18.12. fehlten Kersten, McKenzie, Daschner, Zimmermann (Gründe nicht genannt) und Bleicher (U20); Leonhardt kehrte zurück, Bugl wieder Backup. Skarek ist gesetzt; Brandt und Elynuik (Aufstellung) spielten.",
-   "schwer": false
-  },
-  {
-   "text": "Nürnberg ohne Dufour, Karrer angeschlagen. Laut Vorschau (19.12.) fehlt Dufour mit muskulären Problemen, Karrer ist angeschlagen, Ustorf verletzt; Barratt kehrt nach Sperre zurück. Torhüter offen: Janett spielte zuletzt zweimal, daher spricht viel für Treutle.",
-   "schwer": false
-  },
-  {
-   "text": "Krefeld-Tor offen. Bick und Jatkola teilen sich laut Vorschau die Einsätze, Starter in München nicht bekannt; Schwenningen laut Vorbericht nur ohne Bittner, Wilde wieder im Training.",
-   "schwer": false
-  },
   {
    "text": "Luke Toporowski (Augsburg) fällt am Sonntag voraussichtlich aus. Oberkörperverletzung, laut AEV wird von Spiel zu Spiel entschieden; beim 2:1 gegen Krefeld fehlte er als einziger Augsburger.",
    "schwer": true,
    "bis": "2026-12-21"
   },
   {
-   "text": "Jonas Neffin (Berlin) startet wahrscheinlich, sicher ist es nicht. LaFontaine spielte am Freitag beim 4:1 gegen Nürnberg, Neffin saß als Backup auf der Bank; Berlin rotierte zuletzt im Wechsel. Alternative zum gleichen oder geringeren Preis: Adam Scheel (Frankfurt, 3 Pucks, Stammtorhüter, gegen Wolfsburg).",
-   "schwer": false
-  },
-  {
-   "text": "Bremerhaven weiter mit langer Ausfallliste. Am 18.12. in Straubing fehlten Bettahar, Rausch, Krämmer, Görtz, Wejse, Roßmy, Conrad und Reinwald (erkrankt); Bruggisser und Kechter spielten.",
-   "schwer": false
-  },
-  {
-   "text": "Rückkehrer am Freitag. Krauß und Malone (Augsburg), Ryan Murphy (München) und Danjo Leonhardt (Straubing) standen am 18.12. wieder im Lineup; Bode Wilde (Schwenningen) trainiert wieder.",
-   "schwer": false
-  },
-  {
    "text": "Robin Press (Köln) fällt länger aus. Laut Haie-Spielbericht fehlte er am 17.12. in Ingolstadt verletzt, laut Express fällt er länger aus (Dauer nicht genannt); auch im Adler-Performance-Check (19.12.) als verletzt geführt.",
    "schwer": true,
    "bis": "2027-01-10"
-  },
-  {
-   "text": "Köln mit großen Personalsorgen in der Abwehr. Am 17.12. (1:6 in Ingolstadt) fehlten Tyrväinen, Brady Austin und Press verletzt, Noebels krank, Händel und Späth bei der U20-WM; Storm und Fleischer spielten Verteidiger, Brückmann wurde nach dem 1. Drittel für Juvonen ausgewechselt.",
-   "schwer": false
   },
   {
    "text": "Dominik Bittner (Schwenningen) fällt mehrere Monate aus. Schulterverletzung nach Check am 13.12. in Straubing, laut Verletzungsbericht der Wild Wings ist ein Einsatz in dieser Saison fraglich.",
@@ -567,6 +435,10 @@
    "text": "Patrick Khodorenko verlässt Berlin. Vertrag am 11.12. aufgelöst; Ersatz Riley Damiani gab am 13.12. gegen Krefeld sein Debüt.",
    "schwer": false,
    "bis": "2027-03-07"
+  },
+  {
+   "text": "Evan Barratt gesperrt. 1 Spiel(e) laut DEL-Strafbank (gemeldet 2026-12-20), letztes gesperrtes Spiel am 2026-12-23.",
+   "schwer": true
   }
  ],
  "quellen": [
@@ -1905,6 +1777,10 @@
   {
    "titel": "Sportschau – Kader Ingolstadt gegen Kölner Haie, 27. Spieltag 2026/2027",
    "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189898/erc-ingolstadt_koelner-haie/spiel-kader"
+  },
+  {
+   "titel": "DEL-Strafbank: Automatische Sperre für Nürnbergs Evan Barratt",
+   "url": "https://www.penny-del.org/fair-play/strafbank/detail/automatische-sperre-fuer-nuernbergs-evan-barratt"
   }
  ],
  "odds": {},
