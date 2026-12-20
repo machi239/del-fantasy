@@ -1,7 +1,7 @@
 {
  "spieltag": 29,
  "deadline": "Wed 23.12.2026 19:30",
- "erstellt": "20.12.2026 17:07",
+ "erstellt": "20.12.2026 17:21",
  "pucks": 60,
  "xp_gesamt": 35.7,
  "aufstellung": [
@@ -13,7 +13,7 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": true,
-   "xp": 3.09,
+   "xp": 3.1,
    "gegner": "Löwen Frankfurt",
    "p_start": 0.6
   },
@@ -25,7 +25,7 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": true,
-   "xp": 2.89,
+   "xp": 2.91,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": 0.8
   },
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.65,
+   "xp": 2.64,
    "gegner": "Straubing Tigers",
    "p_start": null
   },
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.75,
+   "xp": 1.74,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.75,
+   "xp": 1.74,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -73,19 +73,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.67,
-   "gegner": "Schwenninger Wild Wings",
-   "p_start": null
-  },
-  {
-   "spieler_id": 551,
-   "name": "Maximilian Kastner",
-   "team": "EHC Red Bull München",
-   "team_id": 12,
-   "pos": "def",
-   "preis": 3,
-   "dt_pass": true,
-   "xp": 1.6,
+   "xp": 1.63,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -97,8 +85,20 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.56,
+   "xp": 1.57,
    "gegner": "Kölner Haie",
+   "p_start": null
+  },
+  {
+   "spieler_id": 551,
+   "name": "Maximilian Kastner",
+   "team": "EHC Red Bull München",
+   "team_id": 12,
+   "pos": "def",
+   "preis": 3,
+   "dt_pass": true,
+   "xp": 1.56,
+   "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
   {
@@ -109,7 +109,7 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.02,
+   "xp": 1.01,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 3.2,
+   "xp": 3.19,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -138,18 +138,6 @@
    "p_start": null
   },
   {
-   "spieler_id": 3429,
-   "name": "Kristian Reichel",
-   "team": "Adler Mannheim",
-   "team_id": 2,
-   "pos": "for",
-   "preis": 4,
-   "dt_pass": true,
-   "xp": 1.99,
-   "gegner": "Straubing Tigers",
-   "p_start": null
-  },
-  {
    "spieler_id": 1796,
    "name": "Markus Vikingstad",
    "team": "Eisbären Berlin",
@@ -157,8 +145,20 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.99,
+   "xp": 1.98,
    "gegner": "Iserlohn Roosters",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3429,
+   "name": "Kristian Reichel",
+   "team": "Adler Mannheim",
+   "team_id": 2,
+   "pos": "for",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 1.97,
+   "gegner": "Straubing Tigers",
    "p_start": null
   },
   {
@@ -169,7 +169,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.52,
+   "xp": 1.57,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -181,7 +181,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.52,
+   "xp": 1.49,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -193,7 +193,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.18,
+   "xp": 1.17,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -205,7 +205,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.09,
+   "xp": 1.11,
    "gegner": "Kölner Haie",
    "p_start": null
   },
@@ -241,7 +241,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.58,
+   "xp": 0.6,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -253,7 +253,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.49,
+   "xp": 0.5,
    "gegner": "Kölner Haie",
    "p_start": null
   }
