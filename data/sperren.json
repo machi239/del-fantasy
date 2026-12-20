@@ -1,6 +1,18 @@
 {
- "stand": "2026-12-19 19:51",
+ "stand": "2026-12-20 11:21",
  "sperren": [
+  {
+   "spieler_id": "2387",
+   "name": "Evan Barratt",
+   "team_id": "14",
+   "spiele": 1,
+   "gemeldet": "2026-12-20",
+   "gesperrte_spiele": [
+    "2026-12-23"
+   ],
+   "titel": "Automatische Sperre für Nürnbergs Evan Barratt",
+   "url": "https://www.penny-del.org/fair-play/strafbank/detail/automatische-sperre-fuer-nuernbergs-evan-barratt"
+  },
   {
    "spieler_id": "2387",
    "name": "Evan Barratt",
@@ -63,18 +75,6 @@
    ],
    "titel": "Ein Spiel Sperre für Nürnbergs Julius Karrer",
    "url": "https://www.penny-del.org/fair-play/strafbank/detail/ein-spiel-sperre-fuer-nuernbergs-julius-karrer"
-  },
-  {
-   "spieler_id": "2813",
-   "name": "Kenny Agostino",
-   "team_id": "1",
-   "spiele": 1,
-   "gemeldet": "2026-09-26",
-   "gesperrte_spiele": [
-    "2026-09-27"
-   ],
-   "titel": "Geldstrafe und Sperre für Spieler des ERC Ingolstadts",
-   "url": "https://www.penny-del.org/fair-play/strafbank/detail/geldstrafe-und-sperre-fuer-spieler-des-erc-ingolstadts"
   }
  ]
 }
