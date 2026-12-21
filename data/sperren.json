@@ -1,6 +1,18 @@
 {
- "stand": "2026-12-21 13:46",
+ "stand": "2026-12-21 15:51",
  "sperren": [
+  {
+   "spieler_id": "3418",
+   "name": "Alex Green",
+   "team_id": "6",
+   "spiele": 1,
+   "gemeldet": "2026-12-21",
+   "gesperrte_spiele": [
+    "2026-12-23"
+   ],
+   "titel": "Ein Spiel Sperre für Straubings Alex Green",
+   "url": "https://www.penny-del.org/fair-play/strafbank/detail/ein-spiel-sperre-fuer-straubings-alex-green-1"
+  },
   {
    "spieler_id": "2387",
    "name": "Evan Barratt",
@@ -63,18 +75,6 @@
    ],
    "titel": "Ein Spiel Sperre für Austin Magera, Geldstrafen gegen Bremerhaven und Nürnberg",
    "url": "https://www.penny-del.org/fair-play/strafbank/detail/ein-spiel-sperre-fuer-austin-magera-geldstrafen-gegen-bremerhaven-und-nuernberg"
-  },
-  {
-   "spieler_id": "1666",
-   "name": "Julius Karrer",
-   "team_id": "14",
-   "spiele": 1,
-   "gemeldet": "2026-10-05",
-   "gesperrte_spiele": [
-    "2026-10-09"
-   ],
-   "titel": "Ein Spiel Sperre für Nürnbergs Julius Karrer",
-   "url": "https://www.penny-del.org/fair-play/strafbank/detail/ein-spiel-sperre-fuer-nuernbergs-julius-karrer"
   }
  ]
 }

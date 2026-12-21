@@ -318,7 +318,8 @@
   "3570": 1,
   "3572": 1,
   "4912": 0.5,
-  "4913": 0.5
+  "4913": 0.5,
+  "3418": 0
  },
  "goalie_start": {},
  "notizen": {
@@ -466,6 +467,10 @@
    "text": "Patrick Khodorenko verlässt Berlin. Vertrag am 11.12. aufgelöst; Ersatz Riley Damiani gab am 13.12. gegen Krefeld sein Debüt.",
    "schwer": false,
    "bis": "2027-03-07"
+  },
+  {
+   "text": "Alex Green gesperrt. 1 Spiel(e) laut DEL-Strafbank (gemeldet 2026-12-21), letztes gesperrtes Spiel am 2026-12-23.",
+   "schwer": true
   },
   {
    "text": "Evan Barratt gesperrt. 1 Spiel(e) laut DEL-Strafbank (gemeldet 2026-12-20), letztes gesperrtes Spiel am 2026-12-23.",
@@ -1868,6 +1873,10 @@
   {
    "titel": "Sportschau – Kader Ingolstadt gegen Kölner Haie, 27. Spieltag 2026/2027",
    "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189898/erc-ingolstadt_koelner-haie/spiel-kader"
+  },
+  {
+   "titel": "DEL-Strafbank: Ein Spiel Sperre für Straubings Alex Green",
+   "url": "https://www.penny-del.org/fair-play/strafbank/detail/ein-spiel-sperre-fuer-straubings-alex-green-1"
   },
   {
    "titel": "DEL-Strafbank: Automatische Sperre für Nürnbergs Evan Barratt",
