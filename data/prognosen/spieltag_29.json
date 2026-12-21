@@ -1,9 +1,9 @@
 {
  "spieltag": 29,
  "deadline": "Wed 23.12.2026 19:30",
- "erstellt": "21.12.2026 18:59",
+ "erstellt": "21.12.2026 21:14",
  "pucks": 60,
- "xp_gesamt": 33.8,
+ "xp_gesamt": 33.0,
  "aufstellung": [
   {
    "spieler_id": 4347,
@@ -13,20 +13,20 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": true,
-   "xp": 3.1,
+   "xp": 2.7,
    "gegner": "Löwen Frankfurt",
    "p_start": 0.6
   },
   {
-   "spieler_id": 4342,
-   "name": "Juha Jatkola",
-   "team": "Krefeld Pinguine",
-   "team_id": 5,
+   "spieler_id": 2831,
+   "name": "Matthias Bittner",
+   "team": "EHC Red Bull München",
+   "team_id": 12,
    "pos": "goal",
-   "preis": 1,
-   "dt_pass": false,
-   "xp": 1.15,
-   "gegner": "Grizzlys Wolfsburg",
+   "preis": 2,
+   "dt_pass": true,
+   "xp": 1.38,
+   "gegner": "Schwenninger Wild Wings",
    "p_start": 0.4
   },
   {
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.71,
+   "xp": 2.69,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -49,8 +49,20 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.66,
+   "xp": 2.67,
    "gegner": "Straubing Tigers",
+   "p_start": null
+  },
+  {
+   "spieler_id": 104,
+   "name": "Marcel Brandt",
+   "team": "Straubing Tigers",
+   "team_id": 6,
+   "pos": "def",
+   "preis": 5,
+   "dt_pass": true,
+   "xp": 2.59,
+   "gegner": "Adler Mannheim",
    "p_start": null
   },
   {
@@ -61,7 +73,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.67,
+   "xp": 1.61,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -73,31 +85,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.52,
-   "gegner": "Schwenninger Wild Wings",
-   "p_start": null
-  },
-  {
-   "spieler_id": 3533,
-   "name": "Adam Smith",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "def",
-   "preis": 3,
-   "dt_pass": false,
-   "xp": 1.51,
-   "gegner": "Iserlohn Roosters",
-   "p_start": null
-  },
-  {
-   "spieler_id": 551,
-   "name": "Maximilian Kastner",
-   "team": "EHC Red Bull München",
-   "team_id": 12,
-   "pos": "def",
-   "preis": 3,
-   "dt_pass": true,
-   "xp": 1.5,
+   "xp": 1.53,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -109,7 +97,19 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 0.98,
+   "xp": 0.96,
+   "gegner": "Löwen Frankfurt",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3575,
+   "name": "Chris Jandric",
+   "team": "Nürnberg Ice Tigers",
+   "team_id": 14,
+   "pos": "def",
+   "preis": 1,
+   "dt_pass": false,
+   "xp": 0.47,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.78,
+   "xp": 2.79,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.6,
+   "xp": 2.62,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -145,7 +145,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.03,
+   "xp": 2.05,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -157,7 +157,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.71,
+   "xp": 1.7,
    "gegner": "Kölner Haie",
    "p_start": null
   },
@@ -169,20 +169,8 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.56,
+   "xp": 1.5,
    "gegner": "Augsburger Panther",
-   "p_start": null
-  },
-  {
-   "spieler_id": 3579,
-   "name": "Tyler Spezia",
-   "team": "Nürnberg Ice Tigers",
-   "team_id": 14,
-   "pos": "for",
-   "preis": 3,
-   "dt_pass": false,
-   "xp": 1.51,
-   "gegner": "Löwen Frankfurt",
    "p_start": null
   },
   {
@@ -193,7 +181,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.3,
+   "xp": 1.31,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -205,7 +193,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.06,
+   "xp": 1.04,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -219,6 +207,18 @@
    "dt_pass": false,
    "xp": 0.99,
    "gegner": "Straubing Tigers",
+   "p_start": null
+  },
+  {
+   "spieler_id": 4317,
+   "name": "Hudson Elynuik",
+   "team": "Straubing Tigers",
+   "team_id": 6,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": false,
+   "xp": 0.97,
+   "gegner": "Adler Mannheim",
    "p_start": null
   },
   {
@@ -253,7 +253,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.41,
+   "xp": 0.42,
    "gegner": "EHC Red Bull München",
    "p_start": null
   }
