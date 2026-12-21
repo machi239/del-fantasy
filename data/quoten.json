@@ -1,5 +1,5 @@
 {
- "stand": "20.12.2026 21:07",
+ "stand": "21.12.2026 21:13",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -11,61 +11,99 @@
    "spiel": "Kölner Haie - Augsburger Panther",
    "beginn": "23.12.2026 19:30",
    "buchmacher": [
-    "pinnacle"
+    "pinnacle",
+    "bet365",
+    "unibet"
    ],
-   "p_home60": 0.551,
-   "p_draw60": 0.213,
-   "p_away60": 0.236,
-   "p_home_inkl_ot": 0.673,
-   "total": 6.41
+   "p_home60": 0.525,
+   "p_draw60": 0.209,
+   "p_away60": 0.265,
+   "p_home_inkl_ot": 0.638,
+   "total": 6.18
+  },
+  "14-44": {
+   "spiel": "Nürnberg Ice Tigers - Löwen Frankfurt",
+   "beginn": "23.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle",
+    "bet365",
+    "unibet"
+   ],
+   "p_home60": 0.573,
+   "p_draw60": 0.208,
+   "p_away60": 0.219,
+   "p_home_inkl_ot": 0.691,
+   "total": 5.62
+  },
+  "5-8": {
+   "spiel": "Krefeld Pinguine - Grizzlys Wolfsburg",
+   "beginn": "23.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle",
+    "bet365",
+    "unibet"
+   ],
+   "p_home60": 0.396,
+   "p_draw60": 0.235,
+   "p_away60": 0.369,
+   "p_home_inkl_ot": 0.512,
+   "total": 5.66
   },
   "2-6": {
    "spiel": "Adler Mannheim - Straubing Tigers",
    "beginn": "23.12.2026 19:30",
    "buchmacher": [
-    "pinnacle"
+    "pinnacle",
+    "bet365",
+    "unibet"
    ],
-   "p_home60": 0.522,
-   "p_draw60": 0.228,
-   "p_away60": 0.25,
-   "p_home_inkl_ot": 0.652,
-   "total": 5.64
+   "p_home60": 0.517,
+   "p_draw60": 0.216,
+   "p_away60": 0.267,
+   "p_home_inkl_ot": 0.64,
+   "total": 5.75
   },
   "9-1": {
    "spiel": "Pinguins Bremerhaven - ERC Ingolstadt",
    "beginn": "23.12.2026 19:30",
    "buchmacher": [
-    "pinnacle"
+    "pinnacle",
+    "bet365",
+    "unibet"
    ],
-   "p_home60": 0.428,
-   "p_draw60": 0.233,
-   "p_away60": 0.338,
-   "p_home_inkl_ot": 0.55,
-   "total": 6.05
+   "p_home60": 0.431,
+   "p_draw60": 0.223,
+   "p_away60": 0.346,
+   "p_home_inkl_ot": 0.542,
+   "total": 5.97
   },
   "7-3": {
    "spiel": "Iserlohn Roosters - Eisbären Berlin",
    "beginn": "23.12.2026 19:30",
    "buchmacher": [
-    "pinnacle"
+    "pinnacle",
+    "bet365",
+    "unibet"
    ],
    "p_home60": 0.266,
-   "p_draw60": 0.234,
-   "p_away60": 0.501,
-   "p_home_inkl_ot": 0.368,
-   "total": 5.75
+   "p_draw60": 0.223,
+   "p_away60": 0.51,
+   "p_home_inkl_ot": 0.37,
+   "total": 5.78
   },
   "12-15": {
    "spiel": "EHC Red Bull München - Schwenninger Wild Wings",
    "beginn": "23.12.2026 19:30",
    "buchmacher": [
-    "pinnacle"
+    "pinnacle",
+    "bet365",
+    "unibet"
    ],
-   "p_home60": 0.621,
-   "p_draw60": 0.202,
-   "p_away60": 0.176,
-   "p_home_inkl_ot": 0.74,
-   "total": 5.72
+   "p_home60": 0.608,
+   "p_draw60": 0.201,
+   "p_away60": 0.191,
+   "p_home_inkl_ot": 0.723,
+   "total": 5.87
   }
  }
 }
