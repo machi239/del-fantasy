@@ -38,7 +38,7 @@
   "92": 1,
   "3412": 1,
   "4344": 0,
-  "4317": 1,
+  "4317": 0.5,
   "1659": 1,
   "2510": 1,
   "1397": 1,
@@ -46,7 +46,7 @@
   "1674": 0.5,
   "3950": 1,
   "3411": 1,
-  "1168": 1,
+  "1168": 0.5,
   "1313": 0.5,
   "1491": 1,
   "1587": 1,
@@ -59,7 +59,7 @@
   "1903": 0.5,
   "4333": 1,
   "426": 1,
-  "3530": 1,
+  "3530": 0.5,
   "1904": 1,
   "990": 1,
   "4319": 1,
@@ -261,7 +261,7 @@
   "2831": 1,
   "3275": 1,
   "3426": 1,
-  "3446": 1,
+  "3446": 0.5,
   "4142": 1,
   "4326": 0,
   "4327": 1,
@@ -295,7 +295,7 @@
   "1658": 1,
   "2028": 1,
   "3597": 1,
-  "2387": 1,
+  "2387": 0.5,
   "2113": 0,
   "4314": 0,
   "3476": 0,
@@ -320,7 +320,14 @@
   "4912": 0.5,
   "4913": 0.5
  },
- "goalie_start": {},
+ "goalie_start": {
+  "4347": 0.55,
+  "599": 0.45,
+  "2831": 0.4,
+  "4154": 0.6,
+  "1547": 1.0,
+  "416": 1.0
+ },
  "notizen": {
   "487": "Stand am 20.12. in Köln im Spielbericht, aber ohne Eiszeit; Grund unbekannt.",
   "4350": "Am 20.12. gegen Straubing im Spielbericht ohne Eiszeit; Grund unbekannt.",
@@ -330,13 +337,13 @@
   "1343": "Laut Wild Wings am 20.12. krank nicht im Kader.",
   "4913": "Blockte am 20.12. einen Schuss mit dem Knöchel, im Schlussdrittel nicht mehr dabei.",
   "1079": "Spieldauer-Disziplinarstrafe am 20.12. in Augsburg; mögliche Sperre über DEL-Strafbank.",
-  "3418": "Matchstrafe (5+Spieldauer) nach Stockcheck am 20.12. in Nürnberg; mögliche Sperre über DEL-Strafbank.",
+  "3418": "Spieldauer-Disziplinarstrafe am 20.12. in Nürnberg, laut Adler-Performance-Check für ein Spiel gesperrt (Sperre über DEL-Strafbank).",
   "4277": "Laut eishockeynews Oberkörperverletzung, Einsatz fraglich; fehlte auch am 20.12.",
   "2501": "Laut eishockeynews Augenverletzung, Einsatz fraglich; fehlte auch am 20.12.",
   "1903": "Fehlte zuletzt (auch 20.12.), Grund unbekannt.",
   "4919": "fehlte zuletzt, Grund unbekannt",
-  "1811": "fehlte zuletzt (auch 20.12.), Grund unbekannt",
-  "107": "fehlte zuletzt (auch 20.12.), Grund unbekannt",
+  "1811": "Fehlte zuletzt (auch 20.12.); laut Adler-Performance-Check (21.12.) ohne Grundangabe.",
+  "107": "Fehlte zuletzt (auch 20.12.); laut Adler-Performance-Check (21.12.) ohne Grundangabe.",
   "3122": "fehlte zuletzt, Grund unbekannt",
   "3584": "fehlte zuletzt, Grund unbekannt",
   "1657": "fehlte zuletzt, Grund unbekannt",
@@ -344,11 +351,30 @@
   "3307": "fehlte zuletzt (auch 20.12.), Grund unbekannt",
   "3576": "fehlte zuletzt (auch 20.12.), Grund unbekannt",
   "4148": "fehlte zuletzt, Grund unbekannt",
-  "1459": "Pausierte am 20.12. in Berlin, Williams startete."
+  "1459": "Pausierte am 20.12. in Berlin, Williams startete.",
+  "4317": "Fehlte am 20.12. in Nürnberg; laut Adler-Performance-Check (21.12.) zuletzt nicht dabei, Grund nicht genannt.",
+  "3530": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
+  "2387": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
+  "1168": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
+  "3446": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
+  "1836": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
+  "2133": "Am 20.12. nur gut 8 Minuten Eiszeit; keine Verletzungsmeldung gefunden."
  },
  "risiken": [
   {
-   "text": "Luis Janett (Nürnberg) ist als Starter nicht sicher. Treutle spielte am 20.12. gegen Straubing, Janett die drei Spiele davor; beim Heimspiel gegen Frankfurt spricht die Rotation für Janett, angekündigt ist noch nichts. Gleich teure Alternative: Jonas Neffin (Berlin, 3 Pucks, ebenfalls Rotation mit LaFontaine) oder Niklas Treutle (3).",
+   "text": "Luis Janett (Nürnberg) ist als Starter nicht sicher. Treutle spielte am 20.12. gegen Straubing (37 Saves), Janett die drei Spiele davor; für das Heimspiel gegen Frankfurt ist noch kein Starter angekündigt. Gleich teure Alternative: Felix Bick (Krefeld, 3 Pucks, ebenfalls Rotation mit Jatkola) oder Niklas Treutle (3).",
+   "schwer": false
+  },
+  {
+   "text": "Matthias Bittner (München) wird wohl nicht starten. Bibeau hielt am 20.12. gegen Krefeld zu null, Bittner spielte nur am 13. und 18.12.; eine gleich teure oder günstigere sichere Alternative gibt es unter den Alternativen nicht (Bibeau 5 Pucks, Gudlevskis 5 mit sicherem Start).",
+   "schwer": false
+  },
+  {
+   "text": "Hudson Elynuik (Straubing) fraglich. Fehlte am 20.12. in Nürnberg; laut Adler-Performance-Check (21.12.) fehlten zuletzt Daschner, Zimmermann und Elynuik ohne Angabe von Gründen. Alex Green ist für ein Spiel gesperrt.",
+   "schwer": false
+  },
+  {
+   "text": "Mehrere Stammspieler fehlten am 20.12. ohne Begründung. München ohne McKenna und Daubner, Nürnberg ohne Barratt, Augsburg ohne Lambert, Krefeld ohne Bruch; Meldungen dazu gibt es nicht.",
    "schwer": false
   },
   {
@@ -469,6 +495,26 @@
   }
  ],
  "quellen": [
+  {
+   "titel": "Adler Mannheim: Performance-Check Straubing Tigers (21.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/performance-check-straubing-tigers"
+  },
+  {
+   "titel": "Straubing Tigers: News (22.12.)",
+   "url": "https://www.straubing-tigers.de/"
+  },
+  {
+   "titel": "Red Bull München: News (22.12.)",
+   "url": "https://www.redbullmuenchen.de/de/news"
+  },
+  {
+   "titel": "eishockeynews: Verletztenliste der DEL (Stand 22.12.)",
+   "url": "https://www.eishockeynews.de/artikel/die-verletztenliste-der-deutschen-eishockey-liga-1270796"
+  },
+  {
+   "titel": "Adler Mannheim: Aktuelles (22.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles"
+  },
   {
    "titel": "DEL Boxscore Berlin – Ingolstadt 20.12.",
    "url": "https://www.penny-del.org/statistik/spieldetails/20122026_eisbaeren-berlin_gg_erc-ingolstadt_4582/boxscore"

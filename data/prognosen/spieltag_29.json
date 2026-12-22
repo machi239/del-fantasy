@@ -1,9 +1,9 @@
 {
  "spieltag": 29,
  "deadline": "Wed 23.12.2026 19:30",
- "erstellt": "22.12.2026 00:03",
+ "erstellt": "22.12.2026 14:09",
  "pucks": 60,
- "xp_gesamt": 33.0,
+ "xp_gesamt": 32.8,
  "aufstellung": [
   {
    "spieler_id": 4347,
@@ -13,9 +13,9 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": true,
-   "xp": 2.7,
+   "xp": 2.48,
    "gegner": "Löwen Frankfurt",
-   "p_start": 0.6
+   "p_start": 0.55
   },
   {
    "spieler_id": 2831,
@@ -90,15 +90,15 @@
    "p_start": null
   },
   {
-   "spieler_id": 2804,
-   "name": "Jakob Weber",
-   "team": "Nürnberg Ice Tigers",
-   "team_id": 14,
+   "spieler_id": 3533,
+   "name": "Adam Smith",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
    "pos": "def",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 0.96,
-   "gegner": "Löwen Frankfurt",
+   "preis": 3,
+   "dt_pass": false,
+   "xp": 1.52,
+   "gegner": "Iserlohn Roosters",
    "p_start": null
   },
   {
@@ -210,18 +210,6 @@
    "p_start": null
   },
   {
-   "spieler_id": 4317,
-   "name": "Hudson Elynuik",
-   "team": "Straubing Tigers",
-   "team_id": 6,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": false,
-   "xp": 0.97,
-   "gegner": "Adler Mannheim",
-   "p_start": null
-  },
-  {
    "spieler_id": 1704,
    "name": "Roman Kechter",
    "team": "Pinguins Bremerhaven",
@@ -255,6 +243,18 @@
    "dt_pass": true,
    "xp": 0.42,
    "gegner": "EHC Red Bull München",
+   "p_start": null
+  },
+  {
+   "spieler_id": 1896,
+   "name": "Philipp Krauß",
+   "team": "Augsburger Panther",
+   "team_id": 13,
+   "pos": "for",
+   "preis": 1,
+   "dt_pass": true,
+   "xp": 0.4,
+   "gegner": "Kölner Haie",
    "p_start": null
   }
  ]
