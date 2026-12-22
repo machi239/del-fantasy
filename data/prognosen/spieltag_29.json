@@ -1,7 +1,7 @@
 {
  "spieltag": 29,
  "deadline": "Wed 23.12.2026 19:30",
- "erstellt": "22.12.2026 19:19",
+ "erstellt": "22.12.2026 22:30",
  "pucks": 60,
  "xp_gesamt": 32.9,
  "aufstellung": [
@@ -78,6 +78,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 3533,
+   "name": "Adam Smith",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
+   "pos": "def",
+   "preis": 3,
+   "dt_pass": false,
+   "xp": 1.54,
+   "gegner": "Iserlohn Roosters",
+   "p_start": null
+  },
+  {
    "spieler_id": 4327,
    "name": "Lukas Klok",
    "team": "EHC Red Bull München",
@@ -87,18 +99,6 @@
    "dt_pass": true,
    "xp": 1.53,
    "gegner": "Schwenninger Wild Wings",
-   "p_start": null
-  },
-  {
-   "spieler_id": 3533,
-   "name": "Adam Smith",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "def",
-   "preis": 3,
-   "dt_pass": false,
-   "xp": 1.53,
-   "gegner": "Iserlohn Roosters",
    "p_start": null
   },
   {
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.81,
+   "xp": 2.83,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.63,
+   "xp": 2.65,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -145,7 +145,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.06,
+   "xp": 2.07,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
