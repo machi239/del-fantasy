@@ -1,5 +1,5 @@
 {
- "stand": "22.12.2026 18:57",
+ "stand": "22.12.2026 22:29",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -85,10 +85,10 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.26,
-   "p_draw60": 0.218,
-   "p_away60": 0.522,
-   "p_home_inkl_ot": 0.351,
+   "p_home60": 0.249,
+   "p_draw60": 0.216,
+   "p_away60": 0.535,
+   "p_home_inkl_ot": 0.349,
    "total": 5.78
   },
   "12-15": {
