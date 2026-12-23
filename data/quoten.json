@@ -1,5 +1,5 @@
 {
- "stand": "22.12.2026 22:29",
+ "stand": "23.12.2026 18:53",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -15,11 +15,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.521,
-   "p_draw60": 0.21,
-   "p_away60": 0.269,
-   "p_home_inkl_ot": 0.634,
-   "total": 6.17
+   "p_home60": 0.515,
+   "p_draw60": 0.213,
+   "p_away60": 0.272,
+   "p_home_inkl_ot": 0.629,
+   "total": 6.14
   },
   "14-44": {
    "spiel": "Nürnberg Ice Tigers - Löwen Frankfurt",
@@ -29,11 +29,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.573,
-   "p_draw60": 0.208,
-   "p_away60": 0.219,
-   "p_home_inkl_ot": 0.691,
-   "total": 5.62
+   "p_home60": 0.596,
+   "p_draw60": 0.202,
+   "p_away60": 0.202,
+   "p_home_inkl_ot": 0.711,
+   "total": 5.57
   },
   "5-8": {
    "spiel": "Krefeld Pinguine - Grizzlys Wolfsburg",
@@ -43,11 +43,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.402,
-   "p_draw60": 0.235,
+   "p_home60": 0.404,
+   "p_draw60": 0.233,
    "p_away60": 0.363,
-   "p_home_inkl_ot": 0.519,
-   "total": 5.65
+   "p_home_inkl_ot": 0.521,
+   "total": 5.78
   },
   "2-6": {
    "spiel": "Adler Mannheim - Straubing Tigers",
@@ -57,11 +57,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.517,
+   "p_home60": 0.529,
    "p_draw60": 0.216,
-   "p_away60": 0.267,
-   "p_home_inkl_ot": 0.64,
-   "total": 5.75
+   "p_away60": 0.255,
+   "p_home_inkl_ot": 0.641,
+   "total": 5.68
   },
   "9-1": {
    "spiel": "Pinguins Bremerhaven - ERC Ingolstadt",
@@ -71,11 +71,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.444,
-   "p_draw60": 0.223,
-   "p_away60": 0.333,
-   "p_home_inkl_ot": 0.558,
-   "total": 5.97
+   "p_home60": 0.41,
+   "p_draw60": 0.227,
+   "p_away60": 0.363,
+   "p_home_inkl_ot": 0.521,
+   "total": 5.74
   },
   "7-3": {
    "spiel": "Iserlohn Roosters - Eisbären Berlin",
@@ -85,11 +85,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.249,
-   "p_draw60": 0.216,
-   "p_away60": 0.535,
-   "p_home_inkl_ot": 0.349,
-   "total": 5.78
+   "p_home60": 0.245,
+   "p_draw60": 0.217,
+   "p_away60": 0.537,
+   "p_home_inkl_ot": 0.345,
+   "total": 5.79
   },
   "12-15": {
    "spiel": "EHC Red Bull München - Schwenninger Wild Wings",
@@ -99,11 +99,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.608,
-   "p_draw60": 0.201,
-   "p_away60": 0.191,
-   "p_home_inkl_ot": 0.723,
-   "total": 5.87
+   "p_home60": 0.63,
+   "p_draw60": 0.192,
+   "p_away60": 0.178,
+   "p_home_inkl_ot": 0.742,
+   "total": 5.77
   }
  }
 }
