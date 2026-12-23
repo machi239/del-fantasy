@@ -231,7 +231,6 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 4335,Alexander Peters,Schwenninger Wild Wings,def,2,False,0.37,0.18,EHC Red Bull München,False,24,1.2,,0.45,0.95,0.86,1,,,,
 3323,Vadim Schreiner,Schwenninger Wild Wings,for,2,True,0.36,0.18,EHC Red Bull München,False,22,3.2,Eiszeit steigt,0.73,1.14,0.86,0.5,,,,
 1887,Niklas Hübner,Schwenninger Wild Wings,def,1,True,0.35,0.35,EHC Red Bull München,False,30,1.6,Eiszeit steigt,0.34,1.2,0.86,1,,,,
-2689,Andy Miele,Pinguins Bremerhaven,for,1,False,0.35,0.35,ERC Ingolstadt,True,28,4.2,,0.32,1.06,1.05,1,,,,
 4100,Mitchell Hoelscher,Augsburger Panther,for,2,False,0.33,0.17,Kölner Haie,False,12,0.7,Einsatzquote 43%,0.76,1.08,0.95,0.43,,,,
 2199,Norwin Panocha,Iserlohn Roosters,def,1,True,0.31,0.31,Eisbären Berlin,True,27,2.4,Eiszeit steigt,0.28,1.2,0.9,1,,,,
 1313,Jakob Ustorf,Nürnberg Ice Tigers,for,2,True,0.31,0.15,Löwen Frankfurt,True,12,1.6,Eiszeit sinkt,0.67,0.85,1.09,0.5,,,,
@@ -372,6 +371,7 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 486,Mirko Pantkowski,Straubing Tigers,goal,1,True,-0.0,-0.0,Adler Mannheim,False,2,0.6,,,,,,0.0,0.29,3.08,23.8
 4911,Andreas Grin,ERC Ingolstadt,for,1,True,0.0,0.0,Pinguins Bremerhaven,False,1,0.1,faellt aus,0.24,1.0,0.98,0,,,,
 3581,Fabio Kose,Löwen Frankfurt,def,1,True,0.0,0.0,Nürnberg Ice Tigers,False,21,1.8,"Eiszeit steigt, faellt aus",0.21,1.2,0.86,0,,,,
+2689,Andy Miele,Pinguins Bremerhaven,for,1,False,0.0,0.0,ERC Ingolstadt,True,28,4.2,faellt aus,0.32,1.06,1.05,0,,,,
 1382,Boaz Bassen,Schwenninger Wild Wings,for,1,True,-0.0,-0.0,EHC Red Bull München,False,24,1.2,,-0.0,1.01,0.86,0.5,,,,
 506,Jonas Müller,Eisbären Berlin,def,4,True,0.0,0.0,Iserlohn Roosters,False,16,23.0,faellt aus,1.71,1.04,1.09,0,,,,
 4917,Moussa Hackert,EHC Red Bull München,def,1,True,0.0,0.0,Schwenninger Wild Wings,True,0,0.1,Einsatzquote 0%,0.19,1.0,1.14,0.0,,,,

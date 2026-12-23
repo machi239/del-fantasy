@@ -277,7 +277,7 @@
   "4149": 1,
   "4171": 1,
   "1079": 1,
-  "2689": 1,
+  "2689": 0,
   "1346": 1,
   "1339": 1,
   "3407": 1,
@@ -358,15 +358,22 @@
   "1168": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
   "3446": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
   "1836": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
-  "2133": "Am 20.12. nur gut 8 Minuten Eiszeit; keine Verletzungsmeldung gefunden."
+  "2133": "Am 20.12. nur gut 8 Minuten Eiszeit; keine Verletzungsmeldung gefunden.",
+  "2689": "Laut Fischtown (22.12.) in Augsburg verletzt, rund acht Wochen Ausfall.",
+  "2191": "Laut Fischtown (22.12.) nach Rückkehr wegen anhaltender Beschwerden erneut auf unbestimmte Zeit raus."
  },
  "risiken": [
   {
-   "text": "Luis Janett (Nürnberg) ist als Starter nicht sicher. Treutle spielte am 20.12. gegen Straubing (37 Saves), Janett die drei Spiele davor; für das Heimspiel gegen Frankfurt ist noch kein Starter angekündigt. Gleich teure Alternative: Felix Bick (Krefeld, 3 Pucks, ebenfalls Rotation mit Jatkola) oder Niklas Treutle (3).",
+   "text": "Andy Miele (Bremerhaven) fällt rund acht Wochen aus. Verletzte sich am 20.12. in Augsburg, laut Fischtown-Meldung 'Verletztenliste wächst weiter' vom 22.12.",
+   "schwer": true,
+   "bis": "2027-02-14"
+  },
+  {
+   "text": "Luis Janett (Nürnberg) ist als Starter nicht sicher. Treutle spielte am 20.12. gegen Straubing (37 Saves), Janett die drei Spiele davor; auch am Spieltag (23.12. mittags) ist kein Starter für das Heimspiel gegen Frankfurt angekündigt, die Ice Tigers haben keinen Vorbericht veröffentlicht. Gleich teure Alternative: Niklas Treutle (3 Pucks) oder Felix Bick (Krefeld, 3, ebenfalls Rotation mit Jatkola).",
    "schwer": false
   },
   {
-   "text": "Matthias Bittner (München) wird wohl nicht starten. Bibeau hielt am 20.12. gegen Krefeld zu null, Bittner spielte nur am 13. und 18.12.; eine gleich teure oder günstigere sichere Alternative gibt es unter den Alternativen nicht (Bibeau 5 Pucks, Gudlevskis 5 mit sicherem Start).",
+   "text": "Matthias Bittner (München) wird wohl nicht starten. Bibeau hielt am 20.12. gegen Krefeld zu null (dritter Shutout), Bittner spielte nur am 13. und 18.12.; der München-Vorbericht vom 22.12. nennt keinen Starter. Eine gleich teure oder günstigere sichere Alternative gibt es unter den Alternativen nicht (Bibeau 5 Pucks, Gudlevskis 5 mit sicherem Start).",
    "schwer": false
   },
   {
@@ -424,7 +431,7 @@
    "bis": "2026-12-27"
   },
   {
-   "text": "Bremerhaven ohne Görtz und Kapitän Wejse. Beide fielen am 08.12. gegen Wolfsburg verletzt aus (Görtz laut Sportdirektor wochenlang); Kechter, Reinwald und Jensen spielten am 11.12. in Iserlohn wieder. Weiter fehlen Bettahar, Conrad, Roßmy, Rausch, Krämmer.",
+   "text": "Bremerhaven mit acht Ausfällen. Laut Vereinsmeldung vom 22.12. fehlen Görtz, Wejse, Conrad und Bettahar (erneut Beschwerden, unbestimmt), dazu Saison-Aus für Roßmy, Krämmer und Rausch; neu Andy Miele (siehe eigener Eintrag).",
    "schwer": true,
    "bis": "2027-01-10"
   },
@@ -492,9 +499,41 @@
    "text": "Patrick Khodorenko verlässt Berlin. Vertrag am 11.12. aufgelöst; Ersatz Riley Damiani gab am 13.12. gegen Krefeld sein Debüt.",
    "schwer": false,
    "bis": "2027-03-07"
+  },
+  {
+   "text": "Keine neuen Ausfallmeldungen in den Vorberichten vom 22.12. Vorschauen von München, Köln, Frankfurt, Berlin, Mannheim und Wolfsburg nennen keine Personalprobleme; Straubing, Ingolstadt, Iserlohn, Krefeld und Nürnberg ohne Vorbericht (Stand 23.12. mittags).",
+   "schwer": false
   }
  ],
  "quellen": [
+  {
+   "titel": "Fischtown Pinguins: Verletztenliste wächst weiter (22.12.)",
+   "url": "https://fischtown-pinguins.de/verletztenliste-waechst-weiter/"
+  },
+  {
+   "titel": "Red Bull München: Vorschau 29. Spieltag gegen Schwenningen (22.12.)",
+   "url": "https://www.redbullmuenchen.de/de/news/del-vorschau-29-spieltag-ehc-red-bull-muenchen-empfaengt-schwenningen"
+  },
+  {
+   "titel": "Adler Mannheim: Der mentale Spagat (22.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/der-mentale-spagat"
+  },
+  {
+   "titel": "Kölner Haie: Heimspiel vor Weihnachten gegen Augsburg (22.12.)",
+   "url": "https://www.haie.de/news/heimspiel-vor-weihnachten-haie-am-mittwochabend-gegen-augsburg/"
+  },
+  {
+   "titel": "Löwen Frankfurt: Vorschau Nürnberg und Köln (22.12.)",
+   "url": "https://www.loewen-frankfurt.de/saison/aktuelles/details/vorschau-loewen-gegen-nuernberg-und-koeln"
+  },
+  {
+   "titel": "Eisbären Berlin: DEL-Endspurt vor Weihnachten (22.12.)",
+   "url": "https://www.eisbaeren.de/news/detail/del-endspurt-vor-weihnachten"
+  },
+  {
+   "titel": "Grizzlys Wolfsburg: Der letzte Tanz vor dem Fest (22.12.)",
+   "url": "https://www.grizzlys.de/news_2888.html"
+  },
   {
    "titel": "Adler Mannheim: Performance-Check Straubing Tigers (21.12.)",
    "url": "https://www.adler-mannheim.de/aktuelles/2026/12/performance-check-straubing-tigers"
