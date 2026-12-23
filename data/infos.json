@@ -1,5 +1,5 @@
 {
- "spieltag": 29,
+ "spieltag": 30,
  "availability": {
   "2804": 1,
   "1753": 0,
@@ -323,168 +323,13 @@
   "4898": 0,
   "4176": 0
  },
- "goalie_start": {
-  "4347": 1.0,
-  "599": 0.0,
-  "2831": 0.4,
-  "4154": 0.6,
-  "1547": 1.0,
-  "416": 1.0,
-  "4894": 0.0,
-  "4157": 1.0,
-  "4241": 0.0,
-  "516": 0.0,
-  "3570": 0.0,
-  "4898": 0.0,
-  "1211": 1.0,
-  "2182": 0.0,
-  "3593": 0.0,
-  "4153": 0.0
- },
- "notizen": {
-  "487": "Stand am 20.12. in Köln im Spielbericht, aber ohne Eiszeit; Grund unbekannt.",
-  "4350": "wieder im Aufgebot (Ice-Tigers-Liveticker 23.12.)",
-  "3323": "Laut Wild Wings am 20.12. angeschlagen nicht im Kader.",
-  "1705": "Laut Wild Wings am 20.12. angeschlagen nicht im Kader.",
-  "4912": "Laut Wild Wings am 20.12. krank nicht im Kader.",
-  "1343": "Laut Wild Wings am 20.12. krank nicht im Kader.",
-  "4913": "Blockte am 20.12. einen Schuss mit dem Knöchel, im Schlussdrittel nicht mehr dabei.",
-  "1079": "Spieldauer-Disziplinarstrafe am 20.12. in Augsburg; mögliche Sperre über DEL-Strafbank.",
-  "3418": "Spieldauer-Disziplinarstrafe am 20.12. in Nürnberg, laut Adler-Performance-Check für ein Spiel gesperrt (Sperre über DEL-Strafbank).",
-  "4277": "Laut eishockeynews Oberkörperverletzung, Einsatz fraglich; fehlte auch am 20.12.",
-  "2501": "Laut eishockeynews Augenverletzung, Einsatz fraglich; fehlte auch am 20.12.",
-  "1903": "Fehlte zuletzt (auch 20.12.), Grund unbekannt.",
-  "4919": "fehlte zuletzt, Grund unbekannt",
-  "1811": "Fehlte zuletzt (auch 20.12.); laut Adler-Performance-Check (21.12.) ohne Grundangabe.",
-  "107": "Fehlte zuletzt (auch 20.12.); laut Adler-Performance-Check (21.12.) ohne Grundangabe.",
-  "3122": "fehlte zuletzt, Grund unbekannt",
-  "3584": "fehlte zuletzt, Grund unbekannt",
-  "1657": "im Aufgebot",
-  "1666": "wieder im Aufgebot (Ice-Tigers-Liveticker 23.12.)",
-  "3307": "fehlte zuletzt (auch 20.12.), Grund unbekannt",
-  "3576": "fehlte zuletzt (auch 20.12.), Grund unbekannt",
-  "4148": "fehlte zuletzt, Grund unbekannt",
-  "1459": "Pausierte am 20.12. in Berlin, Williams startete.",
-  "4317": "Fehlte am 20.12. in Nürnberg; laut Adler-Performance-Check (21.12.) zuletzt nicht dabei, Grund nicht genannt.",
-  "3530": "im Aufgebot",
-  "2387": "wieder im Aufgebot (Ice-Tigers-Liveticker 23.12.)",
-  "1168": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
-  "3446": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
-  "1836": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
-  "2133": "Am 20.12. nur gut 8 Minuten Eiszeit; keine Verletzungsmeldung gefunden.",
-  "2689": "Laut Fischtown (22.12.) in Augsburg verletzt, rund acht Wochen Ausfall.",
-  "2191": "Laut Fischtown (22.12.) nach Rückkehr wegen anhaltender Beschwerden erneut auf unbestimmte Zeit raus.",
-  "4347": "Start bestätigt",
-  "599": "Backup laut Ice-Tigers-Liveticker",
-  "1072": "nicht im Aufgebot (Rückenprobleme)",
-  "4157": "Start bestätigt",
-  "4241": "Backup",
-  "516": "nicht im Aufgebot",
-  "3570": "nicht im Aufgebot",
-  "4898": "nicht im Aufgebot",
-  "1644": "nicht im Aufgebot (krank)",
-  "4176": "nicht im Aufgebot (krank)",
-  "2113": "nicht im Aufgebot (verletzt)",
-  "4251": "nicht im Aufgebot (verletzt)",
-  "507": "nicht im Aufgebot (verletzt)",
-  "4243": "nicht im Aufgebot (U20)",
-  "3433": "nicht im Aufgebot (zurück von U20)",
-  "3432": "Comeback nach Verletzung, im Aufgebot",
-  "1211": "Start bestätigt",
-  "3592": "nicht im Aufgebot (krank)",
-  "235": "nicht im Aufgebot",
-  "4323": "nicht im Aufgebot",
-  "1306": "im Aufgebot"
- },
+ "goalie_start": {},
+ "notizen": {},
  "risiken": [
-  {
-   "text": "Last-Minute-Stand 18:53. Offizielle Aufstellungen berücksichtigt: Nürnberg Ice Tigers, Kölner Haie, Augsburger Panther.",
-   "schwer": false
-  },
-  {
-   "text": "Frederik Storm (Köln) nicht im Aufgebot. Laut Haie-Liveticker krank, ebenso Tobin Brandt; Brückmann, Austin, Press und Noebels verletzt, Händel bei der U20. Juvonen startet im Tor, Tyrväinen gibt sein Comeback.",
-   "schwer": true
-  },
-  {
-   "text": "Luis Janett startet für Nürnberg. Laut Ice-Tigers-Liveticker fehlt nur Ryan Jones (Rücken); Barratt, Cates und Karrer sind zurück.",
-   "schwer": false
-  },
-  {
-   "text": "Tobias Ancicka startet für Augsburg. Laut AEV-Liveticker fehlen Zwickl (krank), Parkes und Malone; Lambert, Henriquez Morales und Wohlgemuth spielen.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Adler Mannheim noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Straubing Tigers noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von EHC Red Bull München noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Schwenninger Wild Wings noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Iserlohn Roosters noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Eisbären Berlin noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Krefeld Pinguine noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Grizzlys Wolfsburg noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Löwen Frankfurt noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Pinguins Bremerhaven noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von ERC Ingolstadt noch nicht veröffentlicht.",
-   "schwer": false
-  },
   {
    "text": "Andy Miele (Bremerhaven) fällt rund acht Wochen aus. Verletzte sich am 20.12. in Augsburg, laut Fischtown-Meldung 'Verletztenliste wächst weiter' vom 22.12.",
    "schwer": true,
    "bis": "2027-02-14"
-  },
-  {
-   "text": "Matthias Bittner (München) wird wohl nicht starten. Bibeau hielt am 20.12. gegen Krefeld zu null (dritter Shutout), Bittner spielte nur am 13. und 18.12.; der München-Vorbericht vom 22.12. nennt keinen Starter. Eine gleich teure oder günstigere sichere Alternative gibt es unter den Alternativen nicht (Bibeau 5 Pucks, Gudlevskis 5 mit sicherem Start).",
-   "schwer": false
-  },
-  {
-   "text": "Hudson Elynuik (Straubing) fraglich. Fehlte am 20.12. in Nürnberg; laut Adler-Performance-Check (21.12.) fehlten zuletzt Daschner, Zimmermann und Elynuik ohne Angabe von Gründen. Alex Green ist für ein Spiel gesperrt.",
-   "schwer": false
-  },
-  {
-   "text": "Matthias Plachta (Mannheim) möglicherweise angeschlagen. Stand am 20.12. in Köln im Spielbericht, hatte aber keine Eiszeit; eine Meldung der Adler gibt es dazu nicht.",
-   "schwer": false
-  },
-  {
-   "text": "Schwenningen mit Personalsorgen. Laut Spielbericht vom 20.12. fehlten Schreiner und Dziambor (angeschlagen), Bunnaman und Will Weber (krank), dazu Bittner verletzt und Hempel bei der U20; Trainer Walker spricht von grippeähnlichen Symptomen im Team.",
-   "schwer": false
-  },
-  {
-   "text": "Markus Phillips (Frankfurt) fraglich. Blockte am 20.12. gegen Wolfsburg einen Schuss mit dem Knöchel und fehlte im Schlussdrittel.",
-   "schwer": false
-  },
-  {
-   "text": "Rückkehrer am 20.12.: Ronning (Berlin), Toporowski (Augsburg), Fabio Wagner und Ryan Murphy (München) spielten wieder. Davidson (Berlin), Krauß (Augsburg), Dufour (Nürnberg), Leonhardt und McKenzie (Straubing) ebenfalls im Einsatz, trotz älterer Einträge in der eishockeynews-Verletztenliste.",
-   "schwer": false
   },
   {
    "text": "Robin Press (Köln) fällt länger aus. Laut Haie-Spielbericht fehlte er am 17.12. in Ingolstadt verletzt, laut Express fällt er länger aus (Dauer nicht genannt); auch im Adler-Performance-Check (19.12.) als verletzt geführt.",
@@ -585,18 +430,6 @@
    "text": "Patrick Khodorenko verlässt Berlin. Vertrag am 11.12. aufgelöst; Ersatz Riley Damiani gab am 13.12. gegen Krefeld sein Debüt.",
    "schwer": false,
    "bis": "2027-03-07"
-  },
-  {
-   "text": "Keine neuen Ausfallmeldungen in den Vorberichten vom 22.12. Vorschauen von München, Köln, Frankfurt, Berlin, Mannheim und Wolfsburg nennen keine Personalprobleme; Straubing, Ingolstadt, Iserlohn, Krefeld und Nürnberg ohne Vorbericht (Stand 23.12. mittags).",
-   "schwer": false
-  },
-  {
-   "text": "Mehrere Stammspieler fehlten am 20.12. ohne Begründung. München ohne McKenna und Daubner, Krefeld ohne Bruch; Meldungen dazu gibt es nicht.",
-   "schwer": false
-  },
-  {
-   "text": "Schwenningens Torhüter offen. Laut insideBW (23.12. früh) waren Eriksson und Wolf angeschlagen; Weber und Dziambor sollen zurückkehren, Schreiner, Feist und Bittner fehlen.",
-   "schwer": false
   }
  ],
  "quellen": [
