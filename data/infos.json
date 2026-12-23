@@ -31,7 +31,7 @@
   "2199": 1,
   "143": 0,
   "2191": 0,
-  "4323": 1,
+  "4323": 0,
   "1764": 1,
   "3167": 1,
   "2835": 1,
@@ -59,7 +59,7 @@
   "1903": 0.5,
   "4333": 1,
   "426": 1,
-  "3530": 0.5,
+  "3530": 1,
   "1904": 1,
   "990": 1,
   "4319": 1,
@@ -79,7 +79,7 @@
   "2420": 1,
   "3528": 0.5,
   "3553": 0.5,
-  "1644": 1,
+  "1644": 0,
   "4243": 0,
   "2172": 1,
   "1678": 1,
@@ -114,7 +114,7 @@
   "3557": 1,
   "27": 1,
   "1850": 1,
-  "507": 1,
+  "507": 0,
   "531": 1,
   "2122": 1,
   "1489": 0.5,
@@ -123,12 +123,12 @@
   "1069": 1,
   "599": 1,
   "100": 1,
-  "1072": 1,
+  "1072": 0,
   "104": 1,
   "4315": 1,
   "59": 1,
   "1863": 1,
-  "4350": 0.5,
+  "4350": 1,
   "80": 1,
   "648": 1,
   "1684": 1,
@@ -152,17 +152,17 @@
   "998": 1,
   "1451": 1,
   "2468": 0,
-  "3432": 0,
+  "3432": 1,
   "3433": 0,
   "3567": 1,
   "1985": 1,
   "500": 1,
-  "235": 1,
+  "235": 0,
   "268": 1,
-  "1306": 0.5,
+  "1306": 1,
   "1447": 0.5,
   "1553": 1,
-  "1657": 0.5,
+  "1657": 1,
   "1682": 0.5,
   "1868": 1,
   "1896": 1,
@@ -295,7 +295,7 @@
   "1658": 1,
   "2028": 1,
   "3597": 1,
-  "2387": 0.5,
+  "2387": 1,
   "2113": 0,
   "4314": 0,
   "3476": 0,
@@ -311,26 +311,39 @@
   "4345": 1,
   "1665": 1,
   "107": 0.5,
-  "1666": 0.5,
+  "1666": 1,
   "1822": 1,
   "4277": 0.5,
   "4919": 0.5,
-  "3570": 1,
+  "3570": 0,
   "3572": 1,
   "4912": 0.5,
-  "4913": 0.5
+  "4913": 0.5,
+  "4241": 1,
+  "4898": 0,
+  "4176": 0
  },
  "goalie_start": {
-  "4347": 0.55,
-  "599": 0.45,
+  "4347": 1.0,
+  "599": 0.0,
   "2831": 0.4,
   "4154": 0.6,
   "1547": 1.0,
-  "416": 1.0
+  "416": 1.0,
+  "4894": 0.0,
+  "4157": 1.0,
+  "4241": 0.0,
+  "516": 0.0,
+  "3570": 0.0,
+  "4898": 0.0,
+  "1211": 1.0,
+  "2182": 0.0,
+  "3593": 0.0,
+  "4153": 0.0
  },
  "notizen": {
   "487": "Stand am 20.12. in Köln im Spielbericht, aber ohne Eiszeit; Grund unbekannt.",
-  "4350": "Am 20.12. gegen Straubing im Spielbericht ohne Eiszeit; Grund unbekannt.",
+  "4350": "wieder im Aufgebot (Ice-Tigers-Liveticker 23.12.)",
   "3323": "Laut Wild Wings am 20.12. angeschlagen nicht im Kader.",
   "1705": "Laut Wild Wings am 20.12. angeschlagen nicht im Kader.",
   "4912": "Laut Wild Wings am 20.12. krank nicht im Kader.",
@@ -346,25 +359,58 @@
   "107": "Fehlte zuletzt (auch 20.12.); laut Adler-Performance-Check (21.12.) ohne Grundangabe.",
   "3122": "fehlte zuletzt, Grund unbekannt",
   "3584": "fehlte zuletzt, Grund unbekannt",
-  "1657": "fehlte zuletzt, Grund unbekannt",
-  "1666": "fehlte zuletzt (auch 20.12.), Grund unbekannt",
+  "1657": "im Aufgebot",
+  "1666": "wieder im Aufgebot (Ice-Tigers-Liveticker 23.12.)",
   "3307": "fehlte zuletzt (auch 20.12.), Grund unbekannt",
   "3576": "fehlte zuletzt (auch 20.12.), Grund unbekannt",
   "4148": "fehlte zuletzt, Grund unbekannt",
   "1459": "Pausierte am 20.12. in Berlin, Williams startete.",
   "4317": "Fehlte am 20.12. in Nürnberg; laut Adler-Performance-Check (21.12.) zuletzt nicht dabei, Grund nicht genannt.",
-  "3530": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
-  "2387": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
+  "3530": "im Aufgebot",
+  "2387": "wieder im Aufgebot (Ice-Tigers-Liveticker 23.12.)",
   "1168": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
   "3446": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
   "1836": "fehlte zuletzt (20.12. nicht im Spielbericht), Grund unbekannt",
   "2133": "Am 20.12. nur gut 8 Minuten Eiszeit; keine Verletzungsmeldung gefunden.",
   "2689": "Laut Fischtown (22.12.) in Augsburg verletzt, rund acht Wochen Ausfall.",
-  "2191": "Laut Fischtown (22.12.) nach Rückkehr wegen anhaltender Beschwerden erneut auf unbestimmte Zeit raus."
+  "2191": "Laut Fischtown (22.12.) nach Rückkehr wegen anhaltender Beschwerden erneut auf unbestimmte Zeit raus.",
+  "4347": "Start bestätigt",
+  "599": "Backup laut Ice-Tigers-Liveticker",
+  "1072": "nicht im Aufgebot (Rückenprobleme)",
+  "4157": "Start bestätigt",
+  "4241": "Backup",
+  "516": "nicht im Aufgebot",
+  "3570": "nicht im Aufgebot",
+  "4898": "nicht im Aufgebot",
+  "1644": "nicht im Aufgebot (krank)",
+  "4176": "nicht im Aufgebot (krank)",
+  "2113": "nicht im Aufgebot (verletzt)",
+  "4251": "nicht im Aufgebot (verletzt)",
+  "507": "nicht im Aufgebot (verletzt)",
+  "4243": "nicht im Aufgebot (U20)",
+  "3433": "nicht im Aufgebot (zurück von U20)",
+  "3432": "Comeback nach Verletzung, im Aufgebot",
+  "1211": "Start bestätigt",
+  "3592": "nicht im Aufgebot (krank)",
+  "235": "nicht im Aufgebot",
+  "4323": "nicht im Aufgebot",
+  "1306": "im Aufgebot"
  },
  "risiken": [
   {
-   "text": "Last-Minute-Stand 18:20. Offizielle Aufstellungen berücksichtigt: keine.",
+   "text": "Last-Minute-Stand 18:53. Offizielle Aufstellungen berücksichtigt: Nürnberg Ice Tigers, Kölner Haie, Augsburger Panther.",
+   "schwer": false
+  },
+  {
+   "text": "Frederik Storm (Köln) nicht im Aufgebot. Laut Haie-Liveticker krank, ebenso Tobin Brandt; Brückmann, Austin, Press und Noebels verletzt, Händel bei der U20. Juvonen startet im Tor, Tyrväinen gibt sein Comeback.",
+   "schwer": true
+  },
+  {
+   "text": "Luis Janett startet für Nürnberg. Laut Ice-Tigers-Liveticker fehlt nur Ryan Jones (Rücken); Barratt, Cates und Karrer sind zurück.",
+   "schwer": false
+  },
+  {
+   "text": "Tobias Ancicka startet für Augsburg. Laut AEV-Liveticker fehlen Zwickl (krank), Parkes und Malone; Lambert, Henriquez Morales und Wohlgemuth spielen.",
    "schwer": false
   },
   {
@@ -400,18 +446,6 @@
    "schwer": false
   },
   {
-   "text": "Aufstellung von Kölner Haie noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Augsburger Panther noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Nürnberg Ice Tigers noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
    "text": "Aufstellung von Löwen Frankfurt noch nicht veröffentlicht.",
    "schwer": false
   },
@@ -429,19 +463,11 @@
    "bis": "2027-02-14"
   },
   {
-   "text": "Luis Janett (Nürnberg) ist als Starter nicht sicher. Treutle spielte am 20.12. gegen Straubing (37 Saves), Janett die drei Spiele davor; auch am Spieltag (23.12. mittags) ist kein Starter für das Heimspiel gegen Frankfurt angekündigt, die Ice Tigers haben keinen Vorbericht veröffentlicht. Gleich teure Alternative: Niklas Treutle (3 Pucks) oder Felix Bick (Krefeld, 3, ebenfalls Rotation mit Jatkola). Laut tipsterio-Vorschau (21.12.) ist Treutle die Nummer eins, Janett sein Vertreter.",
-   "schwer": false
-  },
-  {
    "text": "Matthias Bittner (München) wird wohl nicht starten. Bibeau hielt am 20.12. gegen Krefeld zu null (dritter Shutout), Bittner spielte nur am 13. und 18.12.; der München-Vorbericht vom 22.12. nennt keinen Starter. Eine gleich teure oder günstigere sichere Alternative gibt es unter den Alternativen nicht (Bibeau 5 Pucks, Gudlevskis 5 mit sicherem Start).",
    "schwer": false
   },
   {
    "text": "Hudson Elynuik (Straubing) fraglich. Fehlte am 20.12. in Nürnberg; laut Adler-Performance-Check (21.12.) fehlten zuletzt Daschner, Zimmermann und Elynuik ohne Angabe von Gründen. Alex Green ist für ein Spiel gesperrt.",
-   "schwer": false
-  },
-  {
-   "text": "Mehrere Stammspieler fehlten am 20.12. ohne Begründung. München ohne McKenna und Daubner, Nürnberg ohne Barratt, Augsburg ohne Lambert, Krefeld ohne Bruch; Meldungen dazu gibt es nicht.",
    "schwer": false
   },
   {
@@ -563,9 +589,33 @@
   {
    "text": "Keine neuen Ausfallmeldungen in den Vorberichten vom 22.12. Vorschauen von München, Köln, Frankfurt, Berlin, Mannheim und Wolfsburg nennen keine Personalprobleme; Straubing, Ingolstadt, Iserlohn, Krefeld und Nürnberg ohne Vorbericht (Stand 23.12. mittags).",
    "schwer": false
+  },
+  {
+   "text": "Mehrere Stammspieler fehlten am 20.12. ohne Begründung. München ohne McKenna und Daubner, Krefeld ohne Bruch; Meldungen dazu gibt es nicht.",
+   "schwer": false
+  },
+  {
+   "text": "Schwenningens Torhüter offen. Laut insideBW (23.12. früh) waren Eriksson und Wolf angeschlagen; Weber und Dziambor sollen zurückkehren, Schreiner, Feist und Bittner fehlen.",
+   "schwer": false
   }
  ],
  "quellen": [
+  {
+   "titel": "Ice Tigers Liveticker Nürnberg – Frankfurt 23.12.",
+   "url": "https://liveticker.icetigers.de/"
+  },
+  {
+   "titel": "Kölner Haie Liveticker Köln – Augsburg 23.12.",
+   "url": "https://www.haie.de/liveticker/?tab=liveticker"
+  },
+  {
+   "titel": "AEV Liveticker Köln – Augsburg 23.12.",
+   "url": "https://liveticker.aev-panther.de/"
+  },
+  {
+   "titel": "insideBW: Wild Wings heute in München, Torwartfrage offen (23.12.)",
+   "url": "https://www.insidebw.de/wild-wings-heute-in-muenchen-die-torwartfrage-ist-noch-offen"
+  },
   {
    "titel": "DEL Boxscore Mannheim – Straubing 23.12. (noch leer)",
    "url": "https://www.penny-del.org/statistik/spieldetails/23122026_adler-mannheim_gg_straubing-tigers_4591/boxscore"
@@ -701,14 +751,6 @@
   {
    "titel": "Nürnberg Ice Tigers: News",
    "url": "https://www.icetigers.de/"
-  },
-  {
-   "titel": "Kölner Haie Liveticker 20.12. (Line-up)",
-   "url": "https://www.haie.de/liveticker/?tab=liveticker"
-  },
-  {
-   "titel": "AEV Liveticker Augsburg – Bremerhaven 20.12.",
-   "url": "https://liveticker.aev-panther.de/"
   },
   {
    "titel": "DEL Lineup Berlin – Ingolstadt 20.12.",
@@ -1029,10 +1071,6 @@
   {
    "titel": "Straubing Tigers: Verabschiedung Mirko Pantkowski (13.12.)",
    "url": "https://www.straubing-tigers.de/straubing-tigers-verabschieden-mirko-pantkowski/"
-  },
-  {
-   "titel": "Kölner Haie Liveticker Bremerhaven – Köln 13.12.2026",
-   "url": "https://www.haie.de/liveticker/?tab=liveticker"
   },
   {
    "titel": "Adler Mannheim: Schütz fehlt auf unbestimmte Zeit (12.12.)",

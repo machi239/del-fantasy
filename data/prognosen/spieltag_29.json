@@ -1,9 +1,9 @@
 {
  "spieltag": 29,
  "deadline": "Wed 23.12.2026 19:30",
- "erstellt": "23.12.2026 18:54",
+ "erstellt": "23.12.2026 19:16",
  "pucks": 60,
- "xp_gesamt": 33.0,
+ "xp_gesamt": 35.0,
  "aufstellung": [
   {
    "spieler_id": 4347,
@@ -13,9 +13,9 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": true,
-   "xp": 2.56,
+   "xp": 4.66,
    "gegner": "Löwen Frankfurt",
-   "p_start": 0.55
+   "p_start": 1.0
   },
   {
    "spieler_id": 2831,
@@ -174,15 +174,15 @@
    "p_start": null
   },
   {
-   "spieler_id": 1644,
-   "name": "Frederik Storm",
-   "team": "Kölner Haie",
-   "team_id": 11,
+   "spieler_id": 2504,
+   "name": "Tom Kühnhackl",
+   "team": "Adler Mannheim",
+   "team_id": 2,
    "pos": "for",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.49,
-   "gegner": "Augsburger Panther",
+   "xp": 1.44,
+   "gegner": "Straubing Tigers",
    "p_start": null
   },
   {
