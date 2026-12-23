@@ -1,9 +1,9 @@
 {
  "spieltag": 29,
  "deadline": "Wed 23.12.2026 19:30",
- "erstellt": "23.12.2026 16:52",
+ "erstellt": "23.12.2026 18:54",
  "pucks": 60,
- "xp_gesamt": 32.9,
+ "xp_gesamt": 33.0,
  "aufstellung": [
   {
    "spieler_id": 4347,
@@ -13,7 +13,7 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": true,
-   "xp": 2.48,
+   "xp": 2.56,
    "gegner": "Löwen Frankfurt",
    "p_start": 0.55
   },
@@ -25,21 +25,9 @@
    "pos": "goal",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.38,
+   "xp": 1.46,
    "gegner": "Schwenninger Wild Wings",
    "p_start": 0.4
-  },
-  {
-   "spieler_id": 1339,
-   "name": "Phillip Bruggisser",
-   "team": "Pinguins Bremerhaven",
-   "team_id": 9,
-   "pos": "def",
-   "preis": 5,
-   "dt_pass": true,
-   "xp": 2.71,
-   "gegner": "ERC Ingolstadt",
-   "p_start": null
   },
   {
    "spieler_id": 2411,
@@ -54,15 +42,15 @@
    "p_start": null
   },
   {
-   "spieler_id": 104,
-   "name": "Marcel Brandt",
-   "team": "Straubing Tigers",
-   "team_id": 6,
+   "spieler_id": 1339,
+   "name": "Phillip Bruggisser",
+   "team": "Pinguins Bremerhaven",
+   "team_id": 9,
    "pos": "def",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.59,
-   "gegner": "Adler Mannheim",
+   "xp": 2.6,
+   "gegner": "ERC Ingolstadt",
    "p_start": null
   },
   {
@@ -73,7 +61,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.61,
+   "xp": 1.6,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -85,7 +73,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.54,
+   "xp": 1.55,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -98,6 +86,18 @@
    "preis": 3,
    "dt_pass": true,
    "xp": 1.53,
+   "gegner": "Schwenninger Wild Wings",
+   "p_start": null
+  },
+  {
+   "spieler_id": 551,
+   "name": "Maximilian Kastner",
+   "team": "EHC Red Bull München",
+   "team_id": 12,
+   "pos": "def",
+   "preis": 3,
+   "dt_pass": true,
+   "xp": 1.51,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.83,
+   "xp": 2.84,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.65,
+   "xp": 2.66,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -145,7 +145,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.07,
+   "xp": 2.08,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -162,6 +162,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 3579,
+   "name": "Tyler Spezia",
+   "team": "Nürnberg Ice Tigers",
+   "team_id": 14,
+   "pos": "for",
+   "preis": 3,
+   "dt_pass": false,
+   "xp": 1.5,
+   "gegner": "Löwen Frankfurt",
+   "p_start": null
+  },
+  {
    "spieler_id": 1644,
    "name": "Frederik Storm",
    "team": "Kölner Haie",
@@ -169,7 +181,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.5,
+   "xp": 1.49,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -193,7 +205,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.04,
+   "xp": 1.05,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -217,7 +229,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.6,
+   "xp": 0.58,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -241,20 +253,8 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.42,
+   "xp": 0.41,
    "gegner": "EHC Red Bull München",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1896,
-   "name": "Philipp Krauß",
-   "team": "Augsburger Panther",
-   "team_id": 13,
-   "pos": "for",
-   "preis": 1,
-   "dt_pass": true,
-   "xp": 0.4,
-   "gegner": "Kölner Haie",
    "p_start": null
   }
  ]

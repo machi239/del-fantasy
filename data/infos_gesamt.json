@@ -365,12 +365,72 @@
  },
  "risiken": [
   {
+   "text": "Last-Minute-Stand 18:20. Offizielle Aufstellungen berücksichtigt: keine.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Adler Mannheim noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Straubing Tigers noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von EHC Red Bull München noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Schwenninger Wild Wings noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Iserlohn Roosters noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Eisbären Berlin noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Krefeld Pinguine noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Grizzlys Wolfsburg noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Kölner Haie noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Augsburger Panther noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Nürnberg Ice Tigers noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Löwen Frankfurt noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Pinguins Bremerhaven noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von ERC Ingolstadt noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
    "text": "Andy Miele (Bremerhaven) fällt rund acht Wochen aus. Verletzte sich am 20.12. in Augsburg, laut Fischtown-Meldung 'Verletztenliste wächst weiter' vom 22.12.",
    "schwer": true,
    "bis": "2027-02-14"
   },
   {
-   "text": "Luis Janett (Nürnberg) ist als Starter nicht sicher. Treutle spielte am 20.12. gegen Straubing (37 Saves), Janett die drei Spiele davor; auch am Spieltag (23.12. mittags) ist kein Starter für das Heimspiel gegen Frankfurt angekündigt, die Ice Tigers haben keinen Vorbericht veröffentlicht. Gleich teure Alternative: Niklas Treutle (3 Pucks) oder Felix Bick (Krefeld, 3, ebenfalls Rotation mit Jatkola).",
+   "text": "Luis Janett (Nürnberg) ist als Starter nicht sicher. Treutle spielte am 20.12. gegen Straubing (37 Saves), Janett die drei Spiele davor; auch am Spieltag (23.12. mittags) ist kein Starter für das Heimspiel gegen Frankfurt angekündigt, die Ice Tigers haben keinen Vorbericht veröffentlicht. Gleich teure Alternative: Niklas Treutle (3 Pucks) oder Felix Bick (Krefeld, 3, ebenfalls Rotation mit Jatkola). Laut tipsterio-Vorschau (21.12.) ist Treutle die Nummer eins, Janett sein Vertreter.",
    "schwer": false
   },
   {
@@ -515,6 +575,18 @@
   }
  ],
  "quellen": [
+  {
+   "titel": "DEL Boxscore Mannheim – Straubing 23.12. (noch leer)",
+   "url": "https://www.penny-del.org/statistik/spieldetails/23122026_adler-mannheim_gg_straubing-tigers_4591/boxscore"
+  },
+  {
+   "titel": "DEL Boxscore Nürnberg – Frankfurt 23.12. (noch leer)",
+   "url": "https://www.penny-del.org/statistik/spieldetails/23122026_nuernberg-ice-tigers_gg_loewen-frankfurt_4589/boxscore"
+  },
+  {
+   "titel": "tipsterio: Nürnberg – Frankfurt Vorschau 23.12.",
+   "url": "https://tipsterio.de/sportwetten-tipps/nuernberg-ice-tigers-vs-loewen-frankfurt-wett-tipp-prognose-23-12-2026"
+  },
   {
    "titel": "Fischtown Pinguins: Verletztenliste wächst weiter (22.12.)",
    "url": "https://fischtown-pinguins.de/verletztenliste-waechst-weiter/"
