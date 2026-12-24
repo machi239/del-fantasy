@@ -1,9 +1,9 @@
 {
  "spieltag": 30,
  "deadline": "Sun 27.12.2026 14:00",
- "erstellt": "24.12.2026 13:56",
+ "erstellt": "24.12.2026 15:08",
  "pucks": 60,
- "xp_gesamt": 34.0,
+ "xp_gesamt": 34.5,
  "aufstellung": [
   {
    "spieler_id": 4319,
@@ -13,19 +13,19 @@
    "pos": "goal",
    "preis": 4,
    "dt_pass": false,
-   "xp": 3.62,
+   "xp": 3.51,
    "gegner": "Krefeld Pinguine",
    "p_start": 1.0
   },
   {
-   "spieler_id": 4312,
-   "name": "Jack LaFontaine",
+   "spieler_id": 1069,
+   "name": "Jonas Neffin",
    "team": "Eisbären Berlin",
    "team_id": 3,
    "pos": "goal",
-   "preis": 2,
-   "dt_pass": false,
-   "xp": 2.04,
+   "preis": 3,
+   "dt_pass": true,
+   "xp": 2.74,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": 0.6
   },
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.77,
+   "xp": 3.02,
    "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
@@ -49,19 +49,19 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.67,
+   "xp": 2.88,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
   {
-   "spieler_id": 3533,
-   "name": "Adam Smith",
+   "spieler_id": 3412,
+   "name": "Mitchell Reinke",
    "team": "Eisbären Berlin",
    "team_id": 3,
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.55,
+   "xp": 1.51,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -73,20 +73,8 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.49,
+   "xp": 1.47,
    "gegner": "Löwen Frankfurt",
-   "p_start": null
-  },
-  {
-   "spieler_id": 4327,
-   "name": "Lukas Klok",
-   "team": "EHC Red Bull München",
-   "team_id": 12,
-   "pos": "def",
-   "preis": 3,
-   "dt_pass": true,
-   "xp": 1.46,
-   "gegner": "ERC Ingolstadt",
    "p_start": null
   },
   {
@@ -97,20 +85,32 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 0.95,
+   "xp": 1.0,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
   {
-   "spieler_id": 3575,
-   "name": "Chris Jandric",
-   "team": "Nürnberg Ice Tigers",
-   "team_id": 14,
+   "spieler_id": 1811,
+   "name": "Mario Zimmermann",
+   "team": "Straubing Tigers",
+   "team_id": 6,
+   "pos": "def",
+   "preis": 2,
+   "dt_pass": true,
+   "xp": 0.91,
+   "gegner": "Krefeld Pinguine",
+   "p_start": null
+  },
+  {
+   "spieler_id": 2199,
+   "name": "Norwin Panocha",
+   "team": "Iserlohn Roosters",
+   "team_id": 7,
    "pos": "def",
    "preis": 1,
-   "dt_pass": false,
-   "xp": 0.47,
-   "gegner": "Augsburger Panther",
+   "dt_pass": true,
+   "xp": 0.44,
+   "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
   {
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.84,
+   "xp": 2.75,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.66,
+   "xp": 2.64,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -145,20 +145,20 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.08,
+   "xp": 2.01,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
   {
-   "spieler_id": 3429,
-   "name": "Kristian Reichel",
-   "team": "Adler Mannheim",
-   "team_id": 2,
+   "spieler_id": 1796,
+   "name": "Markus Vikingstad",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.02,
-   "gegner": "Schwenninger Wild Wings",
+   "xp": 1.93,
+   "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
   {
@@ -169,20 +169,8 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.76,
+   "xp": 1.82,
    "gegner": "Nürnberg Ice Tigers",
-   "p_start": null
-  },
-  {
-   "spieler_id": 2504,
-   "name": "Tom Kühnhackl",
-   "team": "Adler Mannheim",
-   "team_id": 2,
-   "pos": "for",
-   "preis": 3,
-   "dt_pass": true,
-   "xp": 1.49,
-   "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
   {
@@ -193,7 +181,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.25,
+   "xp": 1.12,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -205,8 +193,32 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.03,
+   "xp": 1.11,
    "gegner": "Augsburger Panther",
+   "p_start": null
+  },
+  {
+   "spieler_id": 2798,
+   "name": "Luke Esposito",
+   "team": "Adler Mannheim",
+   "team_id": 2,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": false,
+   "xp": 1.08,
+   "gegner": "Schwenninger Wild Wings",
+   "p_start": null
+  },
+  {
+   "spieler_id": 1822,
+   "name": "Blaine Byron",
+   "team": "ERC Ingolstadt",
+   "team_id": 1,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": false,
+   "xp": 1.08,
+   "gegner": "EHC Red Bull München",
    "p_start": null
   },
   {
@@ -217,20 +229,8 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.6,
+   "xp": 0.53,
    "gegner": "Iserlohn Roosters",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1684,
-   "name": "Håkon Hänelt",
-   "team": "Schwenninger Wild Wings",
-   "team_id": 15,
-   "pos": "for",
-   "preis": 1,
-   "dt_pass": true,
-   "xp": 0.47,
-   "gegner": "Adler Mannheim",
    "p_start": null
   },
   {
@@ -241,20 +241,20 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.41,
+   "xp": 0.48,
    "gegner": "Nürnberg Ice Tigers",
    "p_start": null
   },
   {
-   "spieler_id": 2473,
-   "name": "Markus Schweiger",
-   "team": "Löwen Frankfurt",
-   "team_id": 44,
+   "spieler_id": 1684,
+   "name": "Håkon Hänelt",
+   "team": "Schwenninger Wild Wings",
+   "team_id": 15,
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.41,
-   "gegner": "Kölner Haie",
+   "xp": 0.46,
+   "gegner": "Adler Mannheim",
    "p_start": null
   }
  ]
