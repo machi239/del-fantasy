@@ -1,9 +1,9 @@
 {
  "spieltag": 30,
  "deadline": "Sun 27.12.2026 14:00",
- "erstellt": "23.12.2026 22:21",
+ "erstellt": "24.12.2026 13:56",
  "pucks": 60,
- "xp_gesamt": 34.4,
+ "xp_gesamt": 34.0,
  "aufstellung": [
   {
    "spieler_id": 4319,
@@ -28,18 +28,6 @@
    "xp": 2.04,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": 0.6
-  },
-  {
-   "spieler_id": 104,
-   "name": "Marcel Brandt",
-   "team": "Straubing Tigers",
-   "team_id": 6,
-   "pos": "def",
-   "preis": 5,
-   "dt_pass": true,
-   "xp": 2.94,
-   "gegner": "Krefeld Pinguine",
-   "p_start": null
   },
   {
    "spieler_id": 2411,
@@ -90,6 +78,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 4327,
+   "name": "Lukas Klok",
+   "team": "EHC Red Bull München",
+   "team_id": 12,
+   "pos": "def",
+   "preis": 3,
+   "dt_pass": true,
+   "xp": 1.46,
+   "gegner": "ERC Ingolstadt",
+   "p_start": null
+  },
+  {
    "spieler_id": 2804,
    "name": "Jakob Weber",
    "team": "Nürnberg Ice Tigers",
@@ -102,15 +102,15 @@
    "p_start": null
   },
   {
-   "spieler_id": 1887,
-   "name": "Niklas Hübner",
-   "team": "Schwenninger Wild Wings",
-   "team_id": 15,
+   "spieler_id": 3575,
+   "name": "Chris Jandric",
+   "team": "Nürnberg Ice Tigers",
+   "team_id": 14,
    "pos": "def",
    "preis": 1,
-   "dt_pass": true,
-   "xp": 0.38,
-   "gegner": "Adler Mannheim",
+   "dt_pass": false,
+   "xp": 0.47,
+   "gegner": "Augsburger Panther",
    "p_start": null
   },
   {
@@ -150,6 +150,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 3429,
+   "name": "Kristian Reichel",
+   "team": "Adler Mannheim",
+   "team_id": 2,
+   "pos": "for",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 2.02,
+   "gegner": "Schwenninger Wild Wings",
+   "p_start": null
+  },
+  {
    "spieler_id": 4324,
    "name": "Luke Toporowski",
    "team": "Augsburger Panther",
@@ -183,18 +195,6 @@
    "dt_pass": true,
    "xp": 1.25,
    "gegner": "ERC Ingolstadt",
-   "p_start": null
-  },
-  {
-   "spieler_id": 2798,
-   "name": "Luke Esposito",
-   "team": "Adler Mannheim",
-   "team_id": 2,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": false,
-   "xp": 1.03,
-   "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
   {
