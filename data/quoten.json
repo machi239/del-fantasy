@@ -1,9 +1,10 @@
 {
- "stand": "24.12.2026 22:18",
+ "stand": "25.12.2026 18:42",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
-  "bet365"
+  "bet365",
+  "unibet"
  ],
  "spiele": {
   "13-14": {
@@ -11,12 +12,13 @@
    "beginn": "27.12.2026 14:00",
    "buchmacher": [
     "pinnacle",
-    "bet365"
+    "bet365",
+    "unibet"
    ],
-   "p_home60": 0.392,
-   "p_draw60": 0.231,
-   "p_away60": 0.377,
-   "p_home_inkl_ot": 0.503,
+   "p_home60": 0.387,
+   "p_draw60": 0.227,
+   "p_away60": 0.386,
+   "p_home_inkl_ot": 0.498,
    "total": 5.88
   },
   "8-3": {
@@ -24,65 +26,70 @@
    "beginn": "27.12.2026 14:00",
    "buchmacher": [
     "pinnacle",
-    "bet365"
+    "bet365",
+    "unibet"
    ],
-   "p_home60": 0.27,
-   "p_draw60": 0.221,
-   "p_away60": 0.509,
-   "p_home_inkl_ot": 0.372,
-   "total": 5.7
+   "p_home60": 0.267,
+   "p_draw60": 0.218,
+   "p_away60": 0.515,
+   "p_home_inkl_ot": 0.368,
+   "total": 5.72
   },
   "9-7": {
    "spiel": "Pinguins Bremerhaven - Iserlohn Roosters",
    "beginn": "27.12.2026 16:30",
    "buchmacher": [
     "pinnacle",
-    "bet365"
+    "bet365",
+    "unibet"
    ],
-   "p_home60": 0.533,
-   "p_draw60": 0.22,
-   "p_away60": 0.247,
-   "p_home_inkl_ot": 0.652,
-   "total": 5.48
+   "p_home60": 0.519,
+   "p_draw60": 0.222,
+   "p_away60": 0.259,
+   "p_home_inkl_ot": 0.639,
+   "total": 5.49
   },
   "1-12": {
    "spiel": "ERC Ingolstadt - EHC Red Bull München",
    "beginn": "27.12.2026 16:30",
    "buchmacher": [
     "pinnacle",
-    "bet365"
+    "bet365",
+    "unibet"
    ],
-   "p_home60": 0.361,
-   "p_draw60": 0.221,
-   "p_away60": 0.418,
-   "p_home_inkl_ot": 0.471,
-   "total": 6.19
+   "p_home60": 0.35,
+   "p_draw60": 0.225,
+   "p_away60": 0.425,
+   "p_home_inkl_ot": 0.462,
+   "total": 6.15
   },
   "6-5": {
    "spiel": "Straubing Tigers - Krefeld Pinguine",
    "beginn": "27.12.2026 16:30",
    "buchmacher": [
     "pinnacle",
-    "bet365"
+    "bet365",
+    "unibet"
    ],
    "p_home60": 0.552,
-   "p_draw60": 0.212,
-   "p_away60": 0.235,
-   "p_home_inkl_ot": 0.674,
-   "total": 5.73
+   "p_draw60": 0.215,
+   "p_away60": 0.234,
+   "p_home_inkl_ot": 0.673,
+   "total": 5.78
   },
   "44-11": {
    "spiel": "Löwen Frankfurt - Kölner Haie",
    "beginn": "27.12.2026 19:00",
    "buchmacher": [
     "pinnacle",
-    "bet365"
+    "bet365",
+    "unibet"
    ],
-   "p_home60": 0.247,
+   "p_home60": 0.243,
    "p_draw60": 0.211,
-   "p_away60": 0.543,
-   "p_home_inkl_ot": 0.338,
-   "total": 5.79
+   "p_away60": 0.546,
+   "p_home_inkl_ot": 0.337,
+   "total": 5.81
   }
  }
 }
