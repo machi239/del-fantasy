@@ -1,7 +1,7 @@
 {
  "spieltag": 30,
  "deadline": "Sun 27.12.2026 14:00",
- "erstellt": "25.12.2026 18:58",
+ "erstellt": "25.12.2026 22:21",
  "pucks": 60,
  "xp_gesamt": 34.3,
  "aufstellung": [
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.58,
+   "xp": 2.59,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
