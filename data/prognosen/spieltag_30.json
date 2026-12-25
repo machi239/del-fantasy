@@ -1,7 +1,7 @@
 {
  "spieltag": 30,
  "deadline": "Sun 27.12.2026 14:00",
- "erstellt": "25.12.2026 16:49",
+ "erstellt": "25.12.2026 18:43",
  "pucks": 60,
  "xp_gesamt": 34.3,
  "aufstellung": [
@@ -13,21 +13,21 @@
    "pos": "goal",
    "preis": 4,
    "dt_pass": false,
-   "xp": 3.75,
+   "xp": 3.73,
    "gegner": "Krefeld Pinguine",
    "p_start": 1.0
   },
   {
-   "spieler_id": 1069,
-   "name": "Jonas Neffin",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
+   "spieler_id": 4347,
+   "name": "Luis Janett",
+   "team": "Nürnberg Ice Tigers",
+   "team_id": 14,
    "pos": "goal",
    "preis": 3,
    "dt_pass": true,
-   "xp": 2.4,
-   "gegner": "Grizzlys Wolfsburg",
-   "p_start": 0.6
+   "xp": 2.42,
+   "gegner": "Augsburger Panther",
+   "p_start": 0.8
   },
   {
    "spieler_id": 2411,
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.93,
+   "xp": 2.91,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
@@ -109,7 +109,7 @@
    "pos": "def",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.44,
+   "xp": 0.45,
    "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.68,
+   "xp": 2.69,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.57,
+   "xp": 2.58,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -145,7 +145,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.96,
+   "xp": 1.97,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -169,20 +169,8 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.89,
+   "xp": 1.88,
    "gegner": "Nürnberg Ice Tigers",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1822,
-   "name": "Blaine Byron",
-   "team": "ERC Ingolstadt",
-   "team_id": 1,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": false,
-   "xp": 1.09,
-   "gegner": "EHC Red Bull München",
    "p_start": null
   },
   {
@@ -210,6 +198,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 1822,
+   "name": "Blaine Byron",
+   "team": "ERC Ingolstadt",
+   "team_id": 1,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": false,
+   "xp": 1.08,
+   "gegner": "EHC Red Bull München",
+   "p_start": null
+  },
+  {
    "spieler_id": 4346,
    "name": "William Dufour",
    "team": "Nürnberg Ice Tigers",
@@ -217,7 +217,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.03,
+   "xp": 1.04,
    "gegner": "Augsburger Panther",
    "p_start": null
   },
@@ -229,7 +229,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.54,
+   "xp": 0.53,
    "gegner": "Iserlohn Roosters",
    "p_start": null
   },
