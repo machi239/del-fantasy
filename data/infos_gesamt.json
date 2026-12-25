@@ -31,7 +31,7 @@
   "2199": 1,
   "143": 0,
   "2191": 0,
-  "4323": 0,
+  "4323": 0.5,
   "1764": 1,
   "3167": 0.5,
   "2835": 1,
@@ -157,7 +157,7 @@
   "3567": 1,
   "1985": 1,
   "500": 1,
-  "235": 0,
+  "235": 0.5,
   "268": 1,
   "1306": 1,
   "1447": 0.5,
@@ -356,15 +356,18 @@
   "4919": "Fehlte zuletzt, Grund unbekannt.",
   "2501": "Augenverletzung, fehlte auch am 23.12.",
   "1903": "Angeschlagen, fehlte auch am 23.12.",
-  "1694": "Köln am 23.12. nur mit fünf Verteidigern, Sennhenn mit viel Eiszeit."
+  "1694": "Köln am 23.12. nur mit fünf Verteidigern, Sennhenn mit viel Eiszeit.",
+  "235": "Am 23.12. in Köln von Trainer Peters nicht berücksichtigt (kein Verletzungsgrund genannt).",
+  "4323": "Am 23.12. in Köln von Trainer Peters nicht berücksichtigt (kein Verletzungsgrund genannt).",
+  "3592": "Am 23.12. erneut krank; ab 26.12. bei der U20-WM."
  },
  "risiken": [
   {
-   "text": "Marcel Brandt (Straubing) fraglich. Der Kapitän schied am 23.12. in Mannheim im zweiten Drittel verletzt aus, laut Tigers-Spielbericht ohne Angaben zu Art und Dauer. Er steht in der Aufstellung (5 Pucks); gleich teure Alternative: Owen Headrick (Nürnberg, 5).",
+   "text": "Marcel Brandt (Straubing) fraglich. Der Kapitän schied am 23.12. in Mannheim im zweiten Drittel verletzt aus; bis 25.12. keine Angaben des Vereins zu Art und Dauer.",
    "schwer": true
   },
   {
-   "text": "Jack LaFontaine (Berlin) ist als Starter unsicher. Am 23.12. in Iserlohn spielte Neffin, zuvor LaFontaine am 18. und 20.12.; Berlin rotiert. Unter den Alternativen gibt es keinen Torhüter für 2 Pucks oder weniger, nächste Option für 3 Pucks: Luis Janett (Nürnberg, startete 23.12.) oder Adam Scheel (Frankfurt, am 23.12. aber nur Backup).",
+   "text": "Jonas Neffin (Berlin, in der Aufstellung) ist als Starter unsicher. Er spielte am 23.12. in Iserlohn, LaFontaine am 18. und 20.12.; Berlin rotiert, bis 25.12. keine Ankündigung für Wolfsburg. Alternative zum gleichen Preis (3 Pucks): Luis Janett (Nürnberg, startete 23.12.) oder Janne Juvonen (Köln, startete 23.12.).",
    "schwer": false
   },
   {
@@ -478,9 +481,25 @@
    "text": "Patrick Khodorenko verlässt Berlin. Vertrag am 11.12. aufgelöst; Ersatz Riley Damiani gab am 13.12. gegen Krefeld sein Debüt.",
    "schwer": false,
    "bis": "2027-03-07"
+  },
+  {
+   "text": "Köln mit Trainerwechsel vor dem Spiel in Frankfurt. Thomas Berglund und Co-Trainer Stridh wurden am 24.12. freigestellt, Manuel Kofler übernimmt interimsweise; Auswirkungen auf Aufstellung und Torhüter offen.",
+   "schwer": false
+  },
+  {
+   "text": "Augsburg ließ Parkes und Malone am 23.12. draußen. Laut AEV-Spielbericht Entscheidung von Trainer Peters ohne genannten Grund; Zwickl fehlte erneut krank. Ancicka stand im Tor.",
+   "schwer": false
   }
  ],
  "quellen": [
+  {
+   "titel": "AEV: Drei weitere Punkte zu Weihnachten – Sieg in Köln (23.12.)",
+   "url": "https://www.aev-panther.de/artikel/drei-weitere-punkte-zu-weihnachten/01a2a452-2861-7c6c-b5fc-4a9417bd1e48"
+  },
+  {
+   "titel": "Kölner Haie stellen Berglund und Stridh frei (24.12.)",
+   "url": "https://www.haie.de/news/die-koelner-haie-stellen-thomas-berglund-und-henrik-stridh-frei/"
+  },
   {
    "titel": "DEL Boxscore Mannheim – Straubing 23.12.",
    "url": "https://www.penny-del.org/statistik/spieldetails/23122026_adler-mannheim_gg_straubing-tigers_4591/boxscore"
