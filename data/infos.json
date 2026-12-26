@@ -325,9 +325,13 @@
   "3418": 1,
   "2189": 0.5
  },
- "goalie_start": {},
+ "goalie_start": {
+  "4347": 0.65,
+  "599": 0.35,
+  "4319": 0.95
+ },
  "notizen": {
-  "104": "Kapitän Brandt schied am 23.12. in Mannheim im zweiten Drittel verletzt aus (35. Min.), Art und Dauer unbekannt.",
+  "104": "Schied am 23.12. in Mannheim verletzt aus (35. Min.); bis 26.12. keine Vereinsangaben zu Art und Dauer.",
   "4312": "Neffin stand am 23.12. in Iserlohn im Tor (LaFontaine Backup); LaFontaine hatte 18. und 20.12. gespielt, Rotation offen.",
   "1069": "Startete am 23.12. in Iserlohn (21 Saves, Sieg n.P.).",
   "1547": "Am 23.12. gegen Ingolstadt nur Backup, Hungerecker spielte; Grund nicht genannt.",
@@ -359,15 +363,18 @@
   "1694": "Köln am 23.12. nur mit fünf Verteidigern, Sennhenn mit viel Eiszeit.",
   "235": "Am 23.12. in Köln von Trainer Peters nicht berücksichtigt (kein Verletzungsgrund genannt).",
   "4323": "Am 23.12. in Köln von Trainer Peters nicht berücksichtigt (kein Verletzungsgrund genannt).",
-  "3592": "Am 23.12. erneut krank; ab 26.12. bei der U20-WM."
+  "3592": "Am 23.12. erneut krank; ab 26.12. bei der U20-WM.",
+  "4347": "Startete 6 der letzten 10 Nürnberger Spiele, zuletzt 23.12.; Rotation mit Treutle, keine Ankündigung bis 26.12.",
+  "599": "Startete am 20.12.; Rotation mit Janett.",
+  "4319": "Startete die letzten 10 Straubinger Spiele in Folge."
  },
  "risiken": [
   {
-   "text": "Marcel Brandt (Straubing) fraglich. Der Kapitän schied am 23.12. in Mannheim im zweiten Drittel verletzt aus; bis 25.12. keine Angaben des Vereins zu Art und Dauer.",
+   "text": "Marcel Brandt (Straubing) fraglich. Der Kapitän schied am 23.12. in Mannheim im zweiten Drittel verletzt aus; bis 26.12. keine Angaben des Vereins zu Art und Dauer (Vereinsseite nur mit Weihnachtsgruß und Spielbericht).",
    "schwer": true
   },
   {
-   "text": "Jonas Neffin (Berlin, in der Aufstellung) ist als Starter unsicher. Er spielte am 23.12. in Iserlohn, LaFontaine am 18. und 20.12.; Berlin rotiert, bis 25.12. keine Ankündigung für Wolfsburg. Alternative zum gleichen Preis (3 Pucks): Luis Janett (Nürnberg, startete 23.12.) oder Janne Juvonen (Köln, startete 23.12.).",
+   "text": "Berliner Torhüter-Rotation offen. Neffin spielte am 23.12. in Iserlohn, LaFontaine am 18. und 20.12.; bis 26.12. keine Ankündigung für Wolfsburg.",
    "schwer": false
   },
   {
@@ -488,6 +495,10 @@
   },
   {
    "text": "Augsburg ließ Parkes und Malone am 23.12. draußen. Laut AEV-Spielbericht Entscheidung von Trainer Peters ohne genannten Grund; Zwickl fehlte erneut krank. Ancicka stand im Tor.",
+   "schwer": false
+  },
+  {
+   "text": "Luis Janett (Nürnberg, in der Aufstellung) ist als Starter nicht sicher. Nürnberg rotiert mit Treutle: Janett startete 6 der letzten 10 Spiele (zuletzt 23.12.), Treutle am 20.12.; bis 26.12. keine Ankündigung für Augsburg. Alternative zum gleichen Preis (3 Pucks): Janne Juvonen (Köln, startete 23.12.).",
    "schwer": false
   }
  ],
@@ -2019,6 +2030,18 @@
   {
    "titel": "Sportschau – Kader Ingolstadt gegen Kölner Haie, 27. Spieltag 2026/2027",
    "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189898/erc-ingolstadt_koelner-haie/spiel-kader"
+  },
+  {
+   "titel": "Kölner Haie: Startseite/News (Stand 26.12.)",
+   "url": "https://www.haie.de/"
+  },
+  {
+   "titel": "hockeyweb.de: DEL-News 24.–25.12.",
+   "url": "https://www.hockeyweb.de/"
+  },
+  {
+   "titel": "hessenschau: So will Collins die Löwen aufrichten (23.12.)",
+   "url": "https://www.hessenschau.de/sport/eishockey/so-will-trainer-rob-collins-die-loewen-frankfurt-aufrichten-v1,collins-vorstellung-loewen-100.html"
   }
  ],
  "odds": {},
