@@ -123,7 +123,7 @@
   "1069": 1,
   "599": 1,
   "100": 1,
-  "1072": 0,
+  "1072": 0.5,
   "104": 0.5,
   "4315": 1,
   "59": 1,
@@ -145,7 +145,7 @@
   "3581": 0,
   "102": 1,
   "4342": 1,
-  "4347": 1,
+  "4347": 0.5,
   "1211": 1,
   "3593": 1,
   "2351": 1,
@@ -326,14 +326,16 @@
   "2189": 0.5
  },
  "goalie_start": {
-  "4347": 0.65,
-  "599": 0.35,
-  "4319": 0.95
+  "4347": 0.3,
+  "599": 0.7,
+  "4319": 0.95,
+  "1069": 0.6,
+  "4312": 0.4
  },
  "notizen": {
-  "104": "Schied am 23.12. in Mannheim verletzt aus (35. Min.); bis 26.12. keine Vereinsangaben zu Art und Dauer.",
+  "104": "Schied am 23.12. in Mannheim verletzt aus (35. Min.); bis 27.12. keine offizielle Diagnose, Einsatz gegen Krefeld offen (tipsterio-Vorschau, Vereinsseite ohne Meldung).",
   "4312": "Neffin stand am 23.12. in Iserlohn im Tor (LaFontaine Backup); LaFontaine hatte 18. und 20.12. gespielt, Rotation offen.",
-  "1069": "Startete am 23.12. in Iserlohn (21 Saves, Sieg n.P.).",
+  "1069": "Startete am 23.12. in Iserlohn (21 Saves, Sieg n.P.); Start in Wolfsburg bis 12:46 nicht bestätigt (Boxscore leer).",
   "1547": "Am 23.12. gegen Ingolstadt nur Backup, Hungerecker spielte; Grund nicht genannt.",
   "1451": "Startete am 23.12. gegen Ingolstadt statt Gudlevskis.",
   "4338": "Am 23.12. in Nürnberg nur Backup, Brenner spielte (Scheel war zuvor im Dauereinsatz).",
@@ -364,17 +366,47 @@
   "235": "Am 23.12. in Köln von Trainer Peters nicht berücksichtigt (kein Verletzungsgrund genannt).",
   "4323": "Am 23.12. in Köln von Trainer Peters nicht berücksichtigt (kein Verletzungsgrund genannt).",
   "3592": "Am 23.12. erneut krank; ab 26.12. bei der U20-WM.",
-  "4347": "Startete 6 der letzten 10 Nürnberger Spiele, zuletzt 23.12.; Rotation mit Treutle, keine Ankündigung bis 26.12.",
-  "599": "Startete am 20.12.; Rotation mit Janett.",
-  "4319": "Startete die letzten 10 Straubinger Spiele in Folge."
+  "4347": "Laut AEV-Forum (27.12., unbestätigt) verletzt; startete 23.12. gegen Frankfurt. Keine Vereinsmeldung.",
+  "599": "Startete am 20.12. gegen Straubing; wahrscheinlicher Starter in Augsburg, falls Janett verletzt fehlt.",
+  "4319": "Startete die letzten 10 Straubinger Spiele in Folge.",
+  "1072": "Fehlte am 23.12. wegen Rückenproblemen (eishockey-magazin); laut AEV-Forum fehlt Nürnberg am 27.12. nur Janett – Einsatz möglich.",
+  "4277": "Einsatz entscheidet sich laut Roosters-Vorbericht (27.12.) von Tag zu Tag."
  },
  "risiken": [
   {
-   "text": "Marcel Brandt (Straubing) fraglich. Der Kapitän schied am 23.12. in Mannheim im zweiten Drittel verletzt aus; bis 26.12. keine Angaben des Vereins zu Art und Dauer (Vereinsseite nur mit Weihnachtsgruß und Spielbericht).",
+   "text": "Last-Minute-Stand 12:46 Uhr. Offizielle Aufstellungen berücksichtigt: keine.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Augsburger Panther noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Nürnberg Ice Tigers noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Grizzlys Wolfsburg noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Aufstellung von Eisbären Berlin noch nicht veröffentlicht.",
+   "schwer": false
+  },
+  {
+   "text": "Jonas Neffin (Berlin, in der Aufstellung) ist als Starter nicht bestätigt. DEL-Boxscore Wolfsburg – Berlin um 12:46 Uhr noch leer, keine Ankündigung des Vereins; Neffin spielte am 23.12. in Iserlohn, LaFontaine am 18. und 20.12. Alternative zum gleichen Preis (3 Pucks): Janne Juvonen (Köln, Spiel erst 19:00; Trainerwechsel zu Kofler, Torhüterwahl offen).",
+   "schwer": false
+  },
+  {
+   "text": "Marcel Brandt (Straubing) fraglich. Schied am 23.12. in Mannheim verletzt aus; bis 27.12. keine offizielle Diagnose, Einsatz gegen Krefeld laut Vorschau offen.",
    "schwer": true
   },
   {
-   "text": "Berliner Torhüter-Rotation offen. Neffin spielte am 23.12. in Iserlohn, LaFontaine am 18. und 20.12.; bis 26.12. keine Ankündigung für Wolfsburg.",
+   "text": "Nürnberg wohl ohne Luis Janett. Laut AEV-Forum (27.12.) fehlt den Ice Tigers nur Janett verletzt (keine Vereinsbestätigung); dann dürfte Treutle in Augsburg starten. Augsburg ohne bekannte Ausfälle.",
+   "schwer": false
+  },
+  {
+   "text": "Mac Hollowell (Iserlohn) weiter fraglich. Laut Roosters-Vorbericht vom 27.12. entscheidet sich sein Einsatz von Tag zu Tag; sonst keine Veränderungen. Radionovs bei der U20-WM.",
    "schwer": false
   },
   {
@@ -496,13 +528,33 @@
   {
    "text": "Augsburg ließ Parkes und Malone am 23.12. draußen. Laut AEV-Spielbericht Entscheidung von Trainer Peters ohne genannten Grund; Zwickl fehlte erneut krank. Ancicka stand im Tor.",
    "schwer": false
-  },
-  {
-   "text": "Luis Janett (Nürnberg, in der Aufstellung) ist als Starter nicht sicher. Nürnberg rotiert mit Treutle: Janett startete 6 der letzten 10 Spiele (zuletzt 23.12.), Treutle am 20.12.; bis 26.12. keine Ankündigung für Augsburg. Alternative zum gleichen Preis (3 Pucks): Janne Juvonen (Köln, startete 23.12.).",
-   "schwer": false
   }
  ],
  "quellen": [
+  {
+   "titel": "DEL Boxscore Augsburg – Nürnberg 27.12. (12:46 noch leer)",
+   "url": "https://www.penny-del.org/statistik/spieldetails/27122026_augsburger-panther_gg_nuernberg-ice-tigers_4596/boxscore"
+  },
+  {
+   "titel": "DEL Boxscore Wolfsburg – Berlin 27.12. (12:46 noch leer)",
+   "url": "https://www.penny-del.org/statistik/spieldetails/27122026_grizzlys-wolfsburg_gg_eisbaeren-berlin_4600/boxscore"
+  },
+  {
+   "titel": "AEV-Forum: 30. Spieltag Augsburg – Nürnberg (27.12.)",
+   "url": "https://www.aev-forum.de/viewtopic.php?p=1593644"
+  },
+  {
+   "titel": "Nürnberg Ice Tigers: News (27.12.)",
+   "url": "https://www.icetigers.de/"
+  },
+  {
+   "titel": "Eisbären Berlin: News (27.12.)",
+   "url": "https://www.eisbaeren.de/"
+  },
+  {
+   "titel": "berlinecho: Eisbären in Wolfsburg (25.12.)",
+   "url": "https://berlinecho.de/eisbaeren-wolfsburg-grizzlys-27-dezember-2026/"
+  },
   {
    "titel": "AEV: Drei weitere Punkte zu Weihnachten – Sieg in Köln (23.12.)",
    "url": "https://www.aev-panther.de/artikel/drei-weitere-punkte-zu-weihnachten/01a2a452-2861-7c6c-b5fc-4a9417bd1e48"
@@ -714,14 +766,6 @@
   {
    "titel": "Krefeld Pinguine: Verlieren beim Spitzenreiter (21.12.)",
    "url": "https://krefeld-pinguine.de/news/krefeld-pinguine-verlieren-beim-spitzenreiter/"
-  },
-  {
-   "titel": "Eisbären Berlin: News",
-   "url": "https://www.eisbaeren.de/"
-  },
-  {
-   "titel": "Nürnberg Ice Tigers: News",
-   "url": "https://www.icetigers.de/"
   },
   {
    "titel": "DEL Lineup Berlin – Ingolstadt 20.12.",
@@ -2042,6 +2086,38 @@
   {
    "titel": "hessenschau: So will Collins die Löwen aufrichten (23.12.)",
    "url": "https://www.hessenschau.de/sport/eishockey/so-will-trainer-rob-collins-die-loewen-frankfurt-aufrichten-v1,collins-vorstellung-loewen-100.html"
+  },
+  {
+   "titel": "AEV-Forum: 30. Spieltag Augsburg – Nürnberg",
+   "url": "https://www.aev-forum.de/viewtopic.php?p=1593642"
+  },
+  {
+   "titel": "Iserlohn Roosters: Spieltag 30 @ Bremerhaven",
+   "url": "https://iserlohn-roosters.de/2026/12/27/spieltag-30-roosters-bremerhaven/"
+  },
+  {
+   "titel": "eishockeynews: Vorschau 30. Spieltag",
+   "url": "https://www.eishockeynews.de/artikel/duell-der-trainerwechsel-klubs-derby-der-ueberraschungsteams-1284206"
+  },
+  {
+   "titel": "tipsterio: Wolfsburg – Berlin 27.12.",
+   "url": "https://tipsterio.de/sportwetten-tipps/grizzlys-wolfsburg-vs-eisbaeren-berlin-wett-tipp-prognose-27-12-2026"
+  },
+  {
+   "titel": "tipsterio: Straubing – Krefeld 27.12.",
+   "url": "https://tipsterio.de/sportwetten-tipps/straubing-tigers-vs-krefeld-pinguine-wett-tipp-prognose-27-12-2026"
+  },
+  {
+   "titel": "tipsterio: Augsburg – Nürnberg 27.12.",
+   "url": "https://tipsterio.de/sportwetten-tipps/augsburger-panther-vs-nuernberg-ice-tigers-wett-tipp-prognose-27-12-2026"
+  },
+  {
+   "titel": "Eishockey-Magazin: Ice Tigers gegen Frankfurt",
+   "url": "https://eishockey-magazin.com/ice-tigers-gegen-frankfurt-nur-kurz-gefordert/archives/335645"
+  },
+  {
+   "titel": "Kölner Haie: Haie am Sonntagabend in Frankfurt gefordert",
+   "url": "https://www.haie.de/news/haie-am-sonntagabend-in-frankfurt-gefordert/"
   }
  ],
  "odds": {},
