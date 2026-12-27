@@ -1,5 +1,5 @@
 {
- "stand": "26.12.2026 21:09",
+ "stand": "27.12.2026 18:21",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -7,76 +7,6 @@
   "unibet"
  ],
  "spiele": {
-  "13-14": {
-   "spiel": "Augsburger Panther - Nürnberg Ice Tigers",
-   "beginn": "27.12.2026 14:00",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.387,
-   "p_draw60": 0.227,
-   "p_away60": 0.386,
-   "p_home_inkl_ot": 0.498,
-   "total": 5.88
-  },
-  "8-3": {
-   "spiel": "Grizzlys Wolfsburg - Eisbären Berlin",
-   "beginn": "27.12.2026 14:00",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.264,
-   "p_draw60": 0.218,
-   "p_away60": 0.518,
-   "p_home_inkl_ot": 0.365,
-   "total": 5.72
-  },
-  "9-7": {
-   "spiel": "Pinguins Bremerhaven - Iserlohn Roosters",
-   "beginn": "27.12.2026 16:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.519,
-   "p_draw60": 0.222,
-   "p_away60": 0.259,
-   "p_home_inkl_ot": 0.639,
-   "total": 5.49
-  },
-  "1-12": {
-   "spiel": "ERC Ingolstadt - EHC Red Bull München",
-   "beginn": "27.12.2026 16:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.35,
-   "p_draw60": 0.225,
-   "p_away60": 0.425,
-   "p_home_inkl_ot": 0.462,
-   "total": 6.15
-  },
-  "6-5": {
-   "spiel": "Straubing Tigers - Krefeld Pinguine",
-   "beginn": "27.12.2026 16:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.552,
-   "p_draw60": 0.215,
-   "p_away60": 0.234,
-   "p_home_inkl_ot": 0.673,
-   "total": 5.78
-  },
   "44-11": {
    "spiel": "Löwen Frankfurt - Kölner Haie",
    "beginn": "27.12.2026 19:00",
@@ -85,11 +15,23 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.243,
-   "p_draw60": 0.211,
-   "p_away60": 0.546,
-   "p_home_inkl_ot": 0.337,
-   "total": 5.81
+   "p_home60": 0.255,
+   "p_draw60": 0.21,
+   "p_away60": 0.535,
+   "p_home_inkl_ot": 0.35,
+   "total": 5.77
+  },
+  "3-13": {
+   "spiel": "Eisbären Berlin - Augsburger Panther",
+   "beginn": "29.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle"
+   ],
+   "p_home60": 0.56,
+   "p_draw60": 0.218,
+   "p_away60": 0.222,
+   "p_home_inkl_ot": 0.686,
+   "total": 6.01
   }
  }
 }
