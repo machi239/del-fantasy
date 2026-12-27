@@ -1,5 +1,5 @@
 {
- "spieltag": 30,
+ "spieltag": 37,
  "availability": {
   "2804": 1,
   "1753": 0,
@@ -123,7 +123,7 @@
   "1069": 1,
   "599": 1,
   "100": 1,
-  "1072": 0.5,
+  "1072": 0,
   "104": 0.5,
   "4315": 1,
   "59": 1,
@@ -145,7 +145,7 @@
   "3581": 0,
   "102": 1,
   "4342": 1,
-  "4347": 0.5,
+  "4347": 0,
   "1211": 1,
   "3593": 1,
   "2351": 1,
@@ -323,104 +323,12 @@
   "4898": 0,
   "4176": 0,
   "3418": 1,
-  "2189": 0.5
+  "2189": 0.5,
+  "4894": 1
  },
- "goalie_start": {
-  "4347": 0.3,
-  "599": 0.7,
-  "4319": 0.95,
-  "1069": 0.6,
-  "4312": 0.4
- },
- "notizen": {
-  "104": "Schied am 23.12. in Mannheim verletzt aus (35. Min.); bis 27.12. keine offizielle Diagnose, Einsatz gegen Krefeld offen (tipsterio-Vorschau, Vereinsseite ohne Meldung).",
-  "4312": "Neffin stand am 23.12. in Iserlohn im Tor (LaFontaine Backup); LaFontaine hatte 18. und 20.12. gespielt, Rotation offen.",
-  "1069": "Startete am 23.12. in Iserlohn (21 Saves, Sieg n.P.); Start in Wolfsburg bis 12:46 nicht bestätigt (Boxscore leer).",
-  "1547": "Am 23.12. gegen Ingolstadt nur Backup, Hungerecker spielte; Grund nicht genannt.",
-  "1451": "Startete am 23.12. gegen Ingolstadt statt Gudlevskis.",
-  "4338": "Am 23.12. in Nürnberg nur Backup, Brenner spielte (Scheel war zuvor im Dauereinsatz).",
-  "1088": "Nach Pause wegen persönlicher Gründe am 23.12. in Nürnberg im Tor.",
-  "416": "Kam am 23.12. in Krefeld nach 5 Gegentoren von Weitzmann (34. Min.) ins Spiel, hielt danach alles.",
-  "157": "Startete am 23.12. in Krefeld, nach 5 Gegentoren ausgewechselt.",
-  "4342": "Startete am 23.12. gegen Wolfsburg (Bick Backup).",
-  "4317": "Fiel am 23.12. in Mannheim erneut aus, Grund nicht genannt.",
-  "3072": "Fehlte zuletzt, Grund unbekannt.",
-  "1328": "Fehlte zuletzt (23.12. in Bremerhaven), Grund unbekannt.",
-  "3307": "Fehlte zuletzt, Grund unbekannt.",
-  "4307": "Am 23.12. im Kader, aber ohne Eiszeit (zuvor erkrankt).",
-  "1850": "Fehlte am 23.12. in München wegen Grippe.",
-  "3323": "Fehlte am 23.12. angeschlagen.",
-  "3167": "Fehlte zuletzt, Grund unbekannt.",
-  "1382": "Fehlte zuletzt, Grund unbekannt.",
-  "3556": "Fehlte zuletzt (23.12. gegen Schwenningen), Grund unbekannt; München lt. Manager mit Verletzten.",
-  "1168": "Fehlte zuletzt, Grund unbekannt.",
-  "3446": "Fehlte zuletzt, Grund unbekannt.",
-  "3597": "Fehlte zuletzt (23.12. in Krefeld), Grund unbekannt.",
-  "3122": "Fehlte zuletzt, Grund unbekannt.",
-  "1644": "Am 23.12. krank.",
-  "2189": "Am 23.12. im Kader, aber ohne Eiszeit.",
-  "4919": "Fehlte zuletzt, Grund unbekannt.",
-  "2501": "Augenverletzung, fehlte auch am 23.12.",
-  "1903": "Angeschlagen, fehlte auch am 23.12.",
-  "1694": "Köln am 23.12. nur mit fünf Verteidigern, Sennhenn mit viel Eiszeit.",
-  "235": "Am 23.12. in Köln von Trainer Peters nicht berücksichtigt (kein Verletzungsgrund genannt).",
-  "4323": "Am 23.12. in Köln von Trainer Peters nicht berücksichtigt (kein Verletzungsgrund genannt).",
-  "3592": "Am 23.12. erneut krank; ab 26.12. bei der U20-WM.",
-  "4347": "Laut AEV-Forum (27.12., unbestätigt) verletzt; startete 23.12. gegen Frankfurt. Keine Vereinsmeldung.",
-  "599": "Startete am 20.12. gegen Straubing; wahrscheinlicher Starter in Augsburg, falls Janett verletzt fehlt.",
-  "4319": "Startete die letzten 10 Straubinger Spiele in Folge.",
-  "1072": "Fehlte am 23.12. wegen Rückenproblemen (eishockey-magazin); laut AEV-Forum fehlt Nürnberg am 27.12. nur Janett – Einsatz möglich.",
-  "4277": "Einsatz entscheidet sich laut Roosters-Vorbericht (27.12.) von Tag zu Tag."
- },
+ "goalie_start": {},
+ "notizen": {},
  "risiken": [
-  {
-   "text": "Last-Minute-Stand 12:46 Uhr. Offizielle Aufstellungen berücksichtigt: keine.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Augsburger Panther noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Nürnberg Ice Tigers noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Grizzlys Wolfsburg noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Aufstellung von Eisbären Berlin noch nicht veröffentlicht.",
-   "schwer": false
-  },
-  {
-   "text": "Jonas Neffin (Berlin, in der Aufstellung) ist als Starter nicht bestätigt. DEL-Boxscore Wolfsburg – Berlin um 12:46 Uhr noch leer, keine Ankündigung des Vereins; Neffin spielte am 23.12. in Iserlohn, LaFontaine am 18. und 20.12. Alternative zum gleichen Preis (3 Pucks): Janne Juvonen (Köln, Spiel erst 19:00; Trainerwechsel zu Kofler, Torhüterwahl offen).",
-   "schwer": false
-  },
-  {
-   "text": "Marcel Brandt (Straubing) fraglich. Schied am 23.12. in Mannheim verletzt aus; bis 27.12. keine offizielle Diagnose, Einsatz gegen Krefeld laut Vorschau offen.",
-   "schwer": true
-  },
-  {
-   "text": "Nürnberg wohl ohne Luis Janett. Laut AEV-Forum (27.12.) fehlt den Ice Tigers nur Janett verletzt (keine Vereinsbestätigung); dann dürfte Treutle in Augsburg starten. Augsburg ohne bekannte Ausfälle.",
-   "schwer": false
-  },
-  {
-   "text": "Mac Hollowell (Iserlohn) weiter fraglich. Laut Roosters-Vorbericht vom 27.12. entscheidet sich sein Einsatz von Tag zu Tag; sonst keine Veränderungen. Radionovs bei der U20-WM.",
-   "schwer": false
-  },
-  {
-   "text": "Torhüterwechsel am 23.12. bei mehreren Teams. Bremerhaven mit Hungerecker statt Gudlevskis, Frankfurt mit Brenner statt Scheel, Krefeld mit Jatkola, Nürnberg mit Janett, Wolfsburg wechselte Weitzmann nach fünf Gegentoren gegen Strahlmeier aus.",
-   "schwer": false
-  },
-  {
-   "text": "Köln mit dünner Abwehr. Laut Liveticker fehlten am 23.12. Brückmann, Austin, Press und Noebels verletzt, Storm krank, dazu Händel und Späth bei der U20; Köln spielte mit nur fünf Verteidigern.",
-   "schwer": false
-  },
-  {
-   "text": "Schwenningen ohne Feist und Schreiner. Feist hatte Grippe, Schreiner angeschlagen; Weber, Dziambor und Bunnaman zurück. Schwenningen spielt erst am 26.01. wieder in diesem Spieltag.",
-   "schwer": false
-  },
   {
    "text": "Andy Miele (Bremerhaven) fällt rund acht Wochen aus. Verletzte sich am 20.12. in Augsburg, laut Fischtown-Meldung 'Verletztenliste wächst weiter' vom 22.12.",
    "schwer": true,
@@ -520,23 +428,35 @@
    "text": "Patrick Khodorenko verlässt Berlin. Vertrag am 11.12. aufgelöst; Ersatz Riley Damiani gab am 13.12. gegen Krefeld sein Debüt.",
    "schwer": false,
    "bis": "2027-03-07"
-  },
-  {
-   "text": "Köln mit Trainerwechsel vor dem Spiel in Frankfurt. Thomas Berglund und Co-Trainer Stridh wurden am 24.12. freigestellt, Manuel Kofler übernimmt interimsweise; Auswirkungen auf Aufstellung und Torhüter offen.",
-   "schwer": false
-  },
-  {
-   "text": "Augsburg ließ Parkes und Malone am 23.12. draußen. Laut AEV-Spielbericht Entscheidung von Trainer Peters ohne genannten Grund; Zwickl fehlte erneut krank. Ancicka stand im Tor.",
-   "schwer": false
   }
  ],
  "quellen": [
   {
-   "titel": "DEL Boxscore Augsburg – Nürnberg 27.12. (12:46 noch leer)",
+   "titel": "DEL Lineup Augsburg – Nürnberg 27.12. (13:22 noch leer)",
+   "url": "https://www.penny-del.org/statistik/spieldetails/27122026_augsburger-panther_gg_nuernberg-ice-tigers_4596/lineup"
+  },
+  {
+   "titel": "DEL Lineup Wolfsburg – Berlin 27.12. (13:22 noch leer)",
+   "url": "https://www.penny-del.org/statistik/spieldetails/27122026_grizzlys-wolfsburg_gg_eisbaeren-berlin_4600/lineup"
+  },
+  {
+   "titel": "AEV-Forum: 30. Spieltag Augsburg – Nürnberg (27.12.)",
+   "url": "https://www.aev-forum.de/viewtopic.php?p=1593656"
+  },
+  {
+   "titel": "Sportschau: Aufstellung Wolfsburg – Berlin 27.12. (13:22 noch keine Daten)",
+   "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12189964/grizzlys-wolfsburg_eisbaeren-berlin/taktische-aufstellung"
+  },
+  {
+   "titel": "Eisbären Berlin: Spielinfo Wolfsburg – Berlin 27.12.",
+   "url": "https://www.eisbaeren.de/events/detail/grizzlys-wolfsburg-eisbaeren-berlin-19"
+  },
+  {
+   "titel": "DEL Boxscore Augsburg – Nürnberg 27.12. (13:22 noch leer)",
    "url": "https://www.penny-del.org/statistik/spieldetails/27122026_augsburger-panther_gg_nuernberg-ice-tigers_4596/boxscore"
   },
   {
-   "titel": "DEL Boxscore Wolfsburg – Berlin 27.12. (12:46 noch leer)",
+   "titel": "DEL Boxscore Wolfsburg – Berlin 27.12. (13:22 noch leer)",
    "url": "https://www.penny-del.org/statistik/spieldetails/27122026_grizzlys-wolfsburg_gg_eisbaeren-berlin_4600/boxscore"
   },
   {
@@ -2121,5 +2041,5 @@
   }
  ],
  "odds": {},
- "odds_quellen": []
+ "odds_quellen": {}
 }
