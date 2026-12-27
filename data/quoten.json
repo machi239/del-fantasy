@@ -1,5 +1,5 @@
 {
- "stand": "27.12.2026 18:21",
+ "stand": "27.12.2026 21:41",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -7,31 +7,82 @@
   "unibet"
  ],
  "spiele": {
-  "44-11": {
-   "spiel": "Löwen Frankfurt - Kölner Haie",
-   "beginn": "27.12.2026 19:00",
+  "11-12": {
+   "spiel": "Kölner Haie - EHC Red Bull München",
+   "beginn": "29.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
-    "bet365",
     "unibet"
    ],
-   "p_home60": 0.255,
-   "p_draw60": 0.21,
-   "p_away60": 0.535,
-   "p_home_inkl_ot": 0.35,
-   "total": 5.77
+   "p_home60": 0.352,
+   "p_draw60": 0.236,
+   "p_away60": 0.412,
+   "p_home_inkl_ot": 0.467,
+   "total": 5.97
   },
   "3-13": {
    "spiel": "Eisbären Berlin - Augsburger Panther",
    "beginn": "29.12.2026 19:30",
    "buchmacher": [
+    "pinnacle",
+    "unibet"
+   ],
+   "p_home60": 0.566,
+   "p_draw60": 0.206,
+   "p_away60": 0.228,
+   "p_home_inkl_ot": 0.681,
+   "total": 6.18
+  },
+  "5-9": {
+   "spiel": "Krefeld Pinguine - Pinguins Bremerhaven",
+   "beginn": "29.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle",
+    "unibet"
+   ],
+   "p_home60": 0.343,
+   "p_draw60": 0.243,
+   "p_away60": 0.414,
+   "p_home_inkl_ot": 0.462,
+   "total": 5.58
+  },
+  "6-8": {
+   "spiel": "Straubing Tigers - Grizzlys Wolfsburg",
+   "beginn": "29.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle",
+    "unibet"
+   ],
+   "p_home60": 0.517,
+   "p_draw60": 0.227,
+   "p_away60": 0.256,
+   "p_home_inkl_ot": 0.643,
+   "total": 5.76
+  },
+  "15-44": {
+   "spiel": "Schwenninger Wild Wings - Löwen Frankfurt",
+   "beginn": "29.12.2026 19:30",
+   "buchmacher": [
+    "pinnacle",
+    "unibet"
+   ],
+   "p_home60": 0.481,
+   "p_draw60": 0.23,
+   "p_away60": 0.289,
+   "p_home_inkl_ot": 0.606,
+   "total": 5.58
+  },
+  "1-7": {
+   "spiel": "ERC Ingolstadt - Iserlohn Roosters",
+   "beginn": "30.12.2026 19:30",
+   "buchmacher": [
     "pinnacle"
    ],
-   "p_home60": 0.56,
-   "p_draw60": 0.218,
-   "p_away60": 0.222,
-   "p_home_inkl_ot": 0.686,
-   "total": 6.01
+   "p_home60": 0.574,
+   "p_draw60": 0.216,
+   "p_away60": 0.21,
+   "p_home_inkl_ot": 0.698,
+   "total": 5.88
   }
  }
 }
