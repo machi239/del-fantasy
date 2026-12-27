@@ -206,8 +206,8 @@ spieltag,datum,uhrzeit,heim,gast,heim_id,gast_id,tore_heim,tore_gast,entscheidun
 29,2026-12-23,19:30,Kölner Haie,Augsburger Panther,11,13,1,4,REG,beendet,4588,/statistik/spieldetails/23122026_koelner-haie_gg_augsburger-panther_4588,ja
 29,2026-12-23,19:30,Nürnberg Ice Tigers,Löwen Frankfurt,14,44,5,1,REG,beendet,4589,/statistik/spieldetails/23122026_nuernberg-ice-tigers_gg_loewen-frankfurt_4589,ja
 29,2026-12-23,19:30,Pinguins Bremerhaven,ERC Ingolstadt,9,1,5,4,SO,beendet,4592,/statistik/spieldetails/23122026_pinguins-bremerhaven_gg_erc-ingolstadt_4592,ja
-30,2026-12-27,14:00,Augsburger Panther,Nürnberg Ice Tigers,13,14,0,0,REG,beendet,4596,/statistik/spieldetails/27122026_augsburger-panther_gg_nuernberg-ice-tigers_4596,
-30,2026-12-27,14:00,Grizzlys Wolfsburg,Eisbären Berlin,8,3,2,3,REG,beendet,4600,/statistik/spieldetails/27122026_grizzlys-wolfsburg_gg_eisbaeren-berlin_4600,
+30,2026-12-27,14:00,Augsburger Panther,Nürnberg Ice Tigers,13,14,4,5,REG,beendet,4596,/statistik/spieldetails/27122026_augsburger-panther_gg_nuernberg-ice-tigers_4596,
+30,2026-12-27,14:00,Grizzlys Wolfsburg,Eisbären Berlin,8,3,5,7,REG,beendet,4600,/statistik/spieldetails/27122026_grizzlys-wolfsburg_gg_eisbaeren-berlin_4600,
 30,2026-12-27,16:30,ERC Ingolstadt,EHC Red Bull München,1,12,,,,offen,,,
 30,2026-12-27,16:30,Pinguins Bremerhaven,Iserlohn Roosters,9,7,,,,offen,,,
 30,2026-12-27,16:30,Straubing Tigers,Krefeld Pinguine,6,5,,,,offen,,,
