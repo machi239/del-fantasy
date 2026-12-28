@@ -1,22 +1,10 @@
 {
  "spieltag": 37,
  "deadline": "Thu 31.12.2026 13:00",
- "erstellt": "28.12.2026 16:03",
+ "erstellt": "28.12.2026 18:00",
  "pucks": 60,
- "xp_gesamt": 32.8,
+ "xp_gesamt": 33.2,
  "aufstellung": [
-  {
-   "spieler_id": 4338,
-   "name": "Adam Scheel",
-   "team": "Löwen Frankfurt",
-   "team_id": 44,
-   "pos": "goal",
-   "preis": 3,
-   "dt_pass": false,
-   "xp": 2.12,
-   "gegner": "Iserlohn Roosters",
-   "p_start": 0.8
-  },
   {
    "spieler_id": 1211,
    "name": "Tobias Ancicka",
@@ -25,9 +13,21 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": true,
-   "xp": 2.11,
+   "xp": 2.64,
    "gegner": "Grizzlys Wolfsburg",
-   "p_start": 0.6
+   "p_start": 0.8
+  },
+  {
+   "spieler_id": 4338,
+   "name": "Adam Scheel",
+   "team": "Löwen Frankfurt",
+   "team_id": 44,
+   "pos": "goal",
+   "preis": 3,
+   "dt_pass": false,
+   "xp": 2.27,
+   "gegner": "Iserlohn Roosters",
+   "p_start": 0.8
   },
   {
    "spieler_id": 1339,
@@ -37,20 +37,8 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.72,
+   "xp": 2.64,
    "gegner": "Kölner Haie",
-   "p_start": null
-  },
-  {
-   "spieler_id": 3870,
-   "name": "Kyle Wood",
-   "team": "Augsburger Panther",
-   "team_id": 13,
-   "pos": "def",
-   "preis": 4,
-   "dt_pass": false,
-   "xp": 2.02,
-   "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
   {
@@ -61,32 +49,32 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.72,
+   "xp": 1.76,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
   {
-   "spieler_id": 3412,
-   "name": "Mitchell Reinke",
+   "spieler_id": 3533,
+   "name": "Adam Smith",
    "team": "Eisbären Berlin",
    "team_id": 3,
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.52,
+   "xp": 1.63,
    "gegner": "Adler Mannheim",
    "p_start": null
   },
   {
-   "spieler_id": 1694,
-   "name": "Jan Luca Sennhenn",
-   "team": "Kölner Haie",
-   "team_id": 11,
+   "spieler_id": 4701,
+   "name": "Brandon Davidson",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
    "pos": "def",
    "preis": 3,
-   "dt_pass": true,
-   "xp": 1.41,
-   "gegner": "Pinguins Bremerhaven",
+   "dt_pass": false,
+   "xp": 1.51,
+   "gegner": "Adler Mannheim",
    "p_start": null
   },
   {
@@ -97,8 +85,20 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 0.95,
+   "xp": 1.0,
    "gegner": "EHC Red Bull München",
+   "p_start": null
+  },
+  {
+   "spieler_id": 1811,
+   "name": "Mario Zimmermann",
+   "team": "Straubing Tigers",
+   "team_id": 6,
+   "pos": "def",
+   "preis": 2,
+   "dt_pass": true,
+   "xp": 0.96,
+   "gegner": "ERC Ingolstadt",
    "p_start": null
   },
   {
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.76,
+   "xp": 2.64,
    "gegner": "Adler Mannheim",
    "p_start": null
   },
@@ -133,7 +133,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.65,
+   "xp": 2.56,
    "gegner": "Adler Mannheim",
    "p_start": null
   },
@@ -145,7 +145,19 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 2.15,
+   "xp": 2.11,
+   "gegner": "Grizzlys Wolfsburg",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3472,
+   "name": "Donald D.J. Busdeker",
+   "team": "Augsburger Panther",
+   "team_id": 13,
+   "pos": "for",
+   "preis": 4,
+   "dt_pass": false,
+   "xp": 2.01,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -157,7 +169,7 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 2.02,
+   "xp": 1.98,
    "gegner": "Adler Mannheim",
    "p_start": null
   },
@@ -181,20 +193,8 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.13,
+   "xp": 1.11,
    "gegner": "Straubing Tigers",
-   "p_start": null
-  },
-  {
-   "spieler_id": 4317,
-   "name": "Hudson Elynuik",
-   "team": "Straubing Tigers",
-   "team_id": 6,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": false,
-   "xp": 1.08,
-   "gegner": "ERC Ingolstadt",
    "p_start": null
   },
   {
@@ -205,19 +205,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 1.01,
-   "gegner": "Grizzlys Wolfsburg",
-   "p_start": null
-  },
-  {
-   "spieler_id": 2090,
-   "name": "Felix Maegaard Scheel",
-   "team": "Augsburger Panther",
-   "team_id": 13,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 0.98,
+   "xp": 1.0,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -234,6 +222,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 4345,
+   "name": "Noah Samanski",
+   "team": "Nürnberg Ice Tigers",
+   "team_id": 14,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": true,
+   "xp": 0.96,
+   "gegner": "EHC Red Bull München",
+   "p_start": null
+  },
+  {
    "spieler_id": 1896,
    "name": "Philipp Krauß",
    "team": "Augsburger Panther",
@@ -241,20 +241,20 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.57,
+   "xp": 0.53,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
   {
-   "spieler_id": 1704,
-   "name": "Roman Kechter",
-   "team": "Pinguins Bremerhaven",
-   "team_id": 9,
+   "spieler_id": 1684,
+   "name": "Håkon Hänelt",
+   "team": "Schwenninger Wild Wings",
+   "team_id": 15,
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.5,
-   "gegner": "Kölner Haie",
+   "xp": 0.49,
+   "gegner": "Krefeld Pinguine",
    "p_start": null
   }
  ]
