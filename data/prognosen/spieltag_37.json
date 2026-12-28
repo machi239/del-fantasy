@@ -1,7 +1,7 @@
 {
  "spieltag": 37,
  "deadline": "Thu 31.12.2026 13:00",
- "erstellt": "27.12.2026 21:41",
+ "erstellt": "28.12.2026 16:03",
  "pucks": 60,
  "xp_gesamt": 32.8,
  "aufstellung": [
@@ -42,15 +42,15 @@
    "p_start": null
   },
   {
-   "spieler_id": 2411,
-   "name": "Nicolas Mattinen",
-   "team": "Adler Mannheim",
-   "team_id": 2,
+   "spieler_id": 3870,
+   "name": "Kyle Wood",
+   "team": "Augsburger Panther",
+   "team_id": 13,
    "pos": "def",
-   "preis": 5,
+   "preis": 4,
    "dt_pass": false,
-   "xp": 2.5,
-   "gegner": "Eisbären Berlin",
+   "xp": 2.02,
+   "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
   {
@@ -78,15 +78,15 @@
    "p_start": null
   },
   {
-   "spieler_id": 3533,
-   "name": "Adam Smith",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
+   "spieler_id": 1694,
+   "name": "Jan Luca Sennhenn",
+   "team": "Kölner Haie",
+   "team_id": 11,
    "pos": "def",
    "preis": 3,
-   "dt_pass": false,
-   "xp": 1.5,
-   "gegner": "Adler Mannheim",
+   "dt_pass": true,
+   "xp": 1.41,
+   "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
   {
@@ -186,6 +186,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 4317,
+   "name": "Hudson Elynuik",
+   "team": "Straubing Tigers",
+   "team_id": 6,
+   "pos": "for",
+   "preis": 2,
+   "dt_pass": false,
+   "xp": 1.08,
+   "gegner": "ERC Ingolstadt",
+   "p_start": null
+  },
+  {
    "spieler_id": 1306,
    "name": "Tim Wohlgemuth",
    "team": "Augsburger Panther",
@@ -243,18 +255,6 @@
    "dt_pass": true,
    "xp": 0.5,
    "gegner": "Kölner Haie",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1684,
-   "name": "Håkon Hänelt",
-   "team": "Schwenninger Wild Wings",
-   "team_id": 15,
-   "pos": "for",
-   "preis": 1,
-   "dt_pass": true,
-   "xp": 0.49,
-   "gegner": "Krefeld Pinguine",
    "p_start": null
   }
  ]

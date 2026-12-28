@@ -2,14 +2,14 @@
  "spieltag": 37,
  "availability": {
   "2804": 1,
-  "1753": 0,
+  "1753": 1,
   "4308": 1,
   "1704": 1,
   "3391": 1,
   "1790": 0,
   "1763": 0,
   "1901": 1,
-  "1655": 1,
+  "1655": 0.5,
   "3958": 0.5,
   "2501": 0.5,
   "516": 0,
@@ -38,7 +38,7 @@
   "92": 1,
   "3412": 1,
   "4344": 0,
-  "4317": 0.5,
+  "4317": 1,
   "1659": 1,
   "2510": 1,
   "1397": 1,
@@ -108,7 +108,7 @@
   "506": 0,
   "3410": 1,
   "2209": 1,
-  "2121": 1,
+  "2121": 0.5,
   "4318": 1,
   "1811": 1,
   "3557": 1,
@@ -310,10 +310,10 @@
   "3579": 1,
   "4345": 1,
   "1665": 1,
-  "107": 0.5,
+  "107": 0,
   "1666": 1,
   "1822": 1,
-  "4277": 0.5,
+  "4277": 1,
   "4919": 0.5,
   "3570": 0,
   "3572": 1,
@@ -324,10 +324,28 @@
   "4176": 0,
   "3418": 1,
   "2189": 0.5,
-  "4894": 1
+  "4894": 1,
+  "928": 0.5
  },
  "goalie_start": {},
- "notizen": {},
+ "notizen": {
+  "1753": "DeSousa (München) zurück, spielte am 23.12.",
+  "4277": "Hollowell (Iserlohn) am 27.12. in Bremerhaven zurück im Line-up.",
+  "4317": "Elynuik (Straubing) spielte am 27.12. gegen Krefeld wieder.",
+  "3418": "Green (Straubing) nach abgesessener Sperre am 27.12. zurück.",
+  "2121": "J.-C. Beaudin (Straubing) am 27.12. nicht im Aufgebot, Grund unbekannt.",
+  "1655": "Jentzsch (Straubing) am 27.12. nicht im Aufgebot, Grund unbekannt.",
+  "928": "Köhler (Krefeld) fehlte am 27.12. in Straubing, Grund unbekannt.",
+  "1674": "Proske (Krefeld) am 27.12. überzählig.",
+  "107": "Daschner (Straubing) verletzt, unbestimmte Zeit; fehlte auch am 27.12.",
+  "1850": "Feist (Schwenningen) fehlte am 23.12. krankheitsbedingt.",
+  "235": "Parkes (Augsburg) am 23.12. in Köln vom Trainer nicht berücksichtigt (überzählig).",
+  "4323": "Malone (Augsburg) am 23.12. in Köln vom Trainer nicht berücksichtigt (überzählig).",
+  "2019": "Borzecki (Iserlohn) am 27.12. nicht im Line-up (für Hollowell), Grund unbekannt.",
+  "1547": "Gudlevskis (Bremerhaven) zuletzt zweimal Ersatz: am 23.12. und 27.12. startete Hungerecker.",
+  "4338": "Scheel (Frankfurt) stand am 27.12. gegen Köln im Tor; am 23.12. in Nürnberg Brenner (Pause nach Dauereinsatz).",
+  "1211": "Ancicka (Augsburg) startete 18.–23.12., Augsburg rotiert aber (Peyton Jones am 11./13.12.)."
+ },
  "risiken": [
   {
    "text": "Andy Miele (Bremerhaven) fällt rund acht Wochen aus. Verletzte sich am 20.12. in Augsburg, laut Fischtown-Meldung 'Verletztenliste wächst weiter' vom 22.12.",
@@ -355,12 +373,7 @@
    "bis": "2027-01-05"
   },
   {
-   "text": "Colt Conrad (Bremerhaven) fällt drei bis vier Wochen aus. Laut Nordsee-Zeitung vom 01.12.; Friesen spielte am 08.12. wieder.",
-   "schwer": false,
-   "bis": "2026-12-27"
-  },
-  {
-   "text": "Bremerhaven weiter mit vielen Ausfällen. Laut Vereinsmeldung vom 22.12. fehlen Görtz, Conrad und Bettahar (unbestimmt), Saison-Aus für Roßmy, Krämmer und Rausch, Miele rund acht Wochen; Wejse kehrte am 23.12. zurück, Reinwald im Kader ohne Eiszeit. Gegen Ingolstadt stand Hungerecker statt Gudlevskis im Tor.",
+   "text": "Bremerhaven weiter mit vielen Ausfällen. Laut Vereinsmeldung vom 22.12. fehlen Görtz, Conrad und Bettahar (unbestimmt), Saison-Aus für Roßmy, Krämmer und Rausch, Miele rund acht Wochen; Wejse spielt wieder, Reinwald im Kader ohne Eiszeit. Am 23.12. (Ingolstadt) und 27.12. (Iserlohn, 3:2 n.V.) stand Hungerecker statt Gudlevskis im Tor.",
    "schwer": true,
    "bis": "2027-01-10"
   },
@@ -428,9 +441,57 @@
    "text": "Patrick Khodorenko verlässt Berlin. Vertrag am 11.12. aufgelöst; Ersatz Riley Damiani gab am 13.12. gegen Krefeld sein Debüt.",
    "schwer": false,
    "bis": "2027-03-07"
+  },
+  {
+   "text": "Torhüter Tobias Ancicka (Augsburg, p_start 0.6) unsicher. Augsburg rotiert gelegentlich mit Peyton Jones; einzige Alternative gleichen Preises aus der Liste ist Jonas Neffin (Berlin, 3 Pucks), der aber ebenfalls nur p_start 0.6 hat (Berlin wechselt mit LaFontaine; Neffin stand am 27.12. in Wolfsburg im Tor).",
+   "schwer": false
   }
  ],
  "quellen": [
+  {
+   "titel": "Eisbären: Auswärtssieg mit 12 Toren in Wolfsburg (27.12.)",
+   "url": "https://www.eisbaeren.de/news/detail/auswaertssieg-mit-12-toren-in-niedersachsen"
+  },
+  {
+   "titel": "Red Bull München: Derby-Sieg in Ingolstadt (27.12.)",
+   "url": "https://www.redbullmuenchen.de/de/news/del-30-spieltag-ehc-red-bull-muenchen-gewinnt-gegen-erc-ingolstadt"
+  },
+  {
+   "titel": "ERC Ingolstadt: Eigentor leitet Niederlage ein (27.12.)",
+   "url": "https://www.erc-ingolstadt.de/saison/eigentor-leitet-niederlage-ein"
+  },
+  {
+   "titel": "Straubing Tigers: 7:2 gegen Krefeld (27.12.)",
+   "url": "https://www.straubing-tigers.de/straubing-tigers-schicken-krefeld-pinguine-mit-72-nach-hause/"
+  },
+  {
+   "titel": "Kölner Haie: 1:3-Niederlage in Frankfurt (27.12.)",
+   "url": "https://www.haie.de/news/30-13-niederlage-in-frankfurt/"
+  },
+  {
+   "titel": "Iserlohn Roosters: Thomas-Doppelpack sichert Punkt in Bremerhaven (27.12.)",
+   "url": "https://iserlohn-roosters.de/2026/12/27/thomas-doppelpack-sichert-den-roosters-einen-punkt-in-bremerhaven/"
+  },
+  {
+   "titel": "AEV: News-Übersicht (27.12.)",
+   "url": "https://www.aev-panther.de/panther/news"
+  },
+  {
+   "titel": "Adler Mannheim: Niederlage gegen Ilves (27.12.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2026/12/niederlage-gegen-ilves"
+  },
+  {
+   "titel": "Schwäbische: Münchner Heimserie hält – Wild Wings verpassen Überraschung (23.12.)",
+   "url": "https://www.schwaebische.de/regional/zollernalb/muenchner-heimserie-haelt-wild-wings-verpassen-die-ueberraschung-5109588"
+  },
+  {
+   "titel": "Krefeld Pinguine: News",
+   "url": "https://krefeld-pinguine.de/news/"
+  },
+  {
+   "titel": "ERC Ingolstadt: News (28.12.)",
+   "url": "https://www.erc-ingolstadt.de/news"
+  },
   {
    "titel": "DEL Lineup Augsburg – Nürnberg 27.12. (13:22 noch leer)",
    "url": "https://www.penny-del.org/statistik/spieldetails/27122026_augsburger-panther_gg_nuernberg-ice-tigers_4596/lineup"
@@ -462,14 +523,6 @@
   {
    "titel": "AEV-Forum: 30. Spieltag Augsburg – Nürnberg (27.12.)",
    "url": "https://www.aev-forum.de/viewtopic.php?p=1593644"
-  },
-  {
-   "titel": "Nürnberg Ice Tigers: News (27.12.)",
-   "url": "https://www.icetigers.de/"
-  },
-  {
-   "titel": "Eisbären Berlin: News (27.12.)",
-   "url": "https://www.eisbaeren.de/"
   },
   {
    "titel": "berlinecho: Eisbären in Wolfsburg (25.12.)",
@@ -602,22 +655,6 @@
   {
    "titel": "Adler Mannheim: Performance-Check Straubing Tigers (21.12.)",
    "url": "https://www.adler-mannheim.de/aktuelles/2026/12/performance-check-straubing-tigers"
-  },
-  {
-   "titel": "Straubing Tigers: News (22.12.)",
-   "url": "https://www.straubing-tigers.de/"
-  },
-  {
-   "titel": "Red Bull München: News (22.12.)",
-   "url": "https://www.redbullmuenchen.de/de/news"
-  },
-  {
-   "titel": "eishockeynews: Verletztenliste der DEL (Stand 22.12.)",
-   "url": "https://www.eishockeynews.de/artikel/die-verletztenliste-der-deutschen-eishockey-liga-1270796"
-  },
-  {
-   "titel": "Adler Mannheim: Aktuelles (22.12.)",
-   "url": "https://www.adler-mannheim.de/aktuelles"
   },
   {
    "titel": "DEL Boxscore Berlin – Ingolstadt 20.12.",
@@ -890,10 +927,6 @@
   {
    "titel": "ERC Ingolstadt: News (13.12.)",
    "url": "https://www.erc-ingolstadt.de/"
-  },
-  {
-   "titel": "Red Bull München: News",
-   "url": "https://www.redbullmuenchen.de/de/news"
   },
   {
    "titel": "Krefeld Pinguine: News",
@@ -1568,10 +1601,6 @@
    "url": "https://www.penny-del.org/statistik/spieldetails/20112026_pinguins-bremerhaven_gg_adler-mannheim_4508/boxscore"
   },
   {
-   "titel": "eishockeynews: Verletztenliste der DEL",
-   "url": "https://www.eishockeynews.de/artikel/die-verletztenliste-der-deutschen-eishockey-liga-1270796"
-  },
-  {
    "titel": "eishockeynews: Wagner fällt lange aus",
    "url": "https://www.eishockeynews.de/artikel/verletzungsschock-vor-spielemarathon-wagner-faellt-lange-aus-1270916"
   },
@@ -1748,14 +1777,6 @@
    "url": "https://www.eisbaeren.de/news"
   },
   {
-   "titel": "Straubing Tigers: News",
-   "url": "https://www.straubing-tigers.de/"
-  },
-  {
-   "titel": "Adler Mannheim: Aktuelles",
-   "url": "https://www.adler-mannheim.de/aktuelles"
-  },
-  {
    "titel": "eishockeynews: Haie und Adler souverän im CHL-Viertelfinale (17.11.)",
    "url": "https://www.eishockeynews.de/artikel/tore-zu-wichtigen-zeitpunkten-koeln-und-mannheim-ziehen-souveraen-ins-viertelfinale-ein-1272332"
   },
@@ -1908,10 +1929,6 @@
    "url": "https://www.schwenninger-wildwings.de/spielbericht/spaete-aufholjagd-scheitert/"
   },
   {
-   "titel": "DEL Kadernews",
-   "url": "https://www.penny-del.org/news/detail/news-update-kaderplanung-in-der-penny-del-1"
-  },
-  {
    "titel": "RNZ: Adler gegen Köln 4:2",
    "url": "https://www.rnz.de/sport/sportregional_artikel,-Adler-Mannheim-gegen-Koelner-Haie-Beim-Klassiker-gelingt-den-Adlern-ein-42-Sieg-_arid,2489972.html"
   },
@@ -2012,10 +2029,6 @@
    "url": "https://www.aev-forum.de/viewtopic.php?p=1593642"
   },
   {
-   "titel": "Iserlohn Roosters: Spieltag 30 @ Bremerhaven",
-   "url": "https://iserlohn-roosters.de/2026/12/27/spieltag-30-roosters-bremerhaven/"
-  },
-  {
    "titel": "eishockeynews: Vorschau 30. Spieltag",
    "url": "https://www.eishockeynews.de/artikel/duell-der-trainerwechsel-klubs-derby-der-ueberraschungsteams-1284206"
   },
@@ -2034,12 +2047,8 @@
   {
    "titel": "Eishockey-Magazin: Ice Tigers gegen Frankfurt",
    "url": "https://eishockey-magazin.com/ice-tigers-gegen-frankfurt-nur-kurz-gefordert/archives/335645"
-  },
-  {
-   "titel": "Kölner Haie: Haie am Sonntagabend in Frankfurt gefordert",
-   "url": "https://www.haie.de/news/haie-am-sonntagabend-in-frankfurt-gefordert/"
   }
  ],
  "odds": {},
- "odds_quellen": {}
+ "odds_quellen": []
 }
