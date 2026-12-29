@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026 19:48",
+ "stand": "29.12.2026 23:14",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -20,6 +20,18 @@
    "p_away60": 0.225,
    "p_home_inkl_ot": 0.682,
    "total": 5.97
+  },
+  "11-9": {
+   "spiel": "Kölner Haie - Pinguins Bremerhaven",
+   "beginn": "31.12.2026 13:00",
+   "buchmacher": [
+    "pinnacle"
+   ],
+   "p_home60": 0.545,
+   "p_draw60": 0.209,
+   "p_away60": 0.246,
+   "p_home_inkl_ot": 0.665,
+   "total": 5.71
   }
  }
 }
