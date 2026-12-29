@@ -11,14 +11,14 @@
   "1901": 1,
   "1655": 0.5,
   "3958": 0.5,
-  "2501": 0.5,
+  "2501": 1,
   "516": 0,
   "3575": 1,
   "1653": 0,
   "3695": 0,
   "1983": 0,
   "130": 1,
-  "2133": 1,
+  "2133": 0.5,
   "1075": 1,
   "1404": 1,
   "1823": 1,
@@ -152,7 +152,7 @@
   "998": 1,
   "1451": 1,
   "2468": 0,
-  "3432": 1,
+  "3432": 0.5,
   "3433": 0,
   "3567": 1,
   "1985": 1,
@@ -162,11 +162,11 @@
   "1306": 1,
   "1447": 0.5,
   "1553": 1,
-  "1657": 1,
+  "1657": 0.5,
   "1682": 0.5,
   "1868": 1,
   "1896": 1,
-  "1998": 1,
+  "1998": 0.5,
   "2090": 1,
   "3592": 0,
   "3594": 1,
@@ -185,7 +185,7 @@
   "3430": 1,
   "3580": 0,
   "3582": 1,
-  "4148": 1,
+  "4148": 0.5,
   "4338": 1,
   "4339": 1,
   "4340": 1,
@@ -225,7 +225,7 @@
   "4701": 1,
   "3533": 1,
   "4311": 0,
-  "487": 0.5,
+  "487": 1,
   "3429": 1,
   "2754": 1,
   "2125": 1,
@@ -250,12 +250,12 @@
   "4143": 0,
   "4146": 0,
   "4330": 1,
-  "4331": 1,
+  "4331": 0.5,
   "4911": 0,
   "2813": 0.5,
   "2877": 1,
   "551": 1,
-  "1364": 1,
+  "1364": 0.5,
   "2117": 1,
   "2174": 1,
   "2831": 1,
@@ -300,7 +300,7 @@
   "4314": 0,
   "3476": 0,
   "1425": 1,
-  "1796": 1,
+  "1796": 0.5,
   "546": 1,
   "3584": 0.5,
   "3465": 0,
@@ -335,7 +335,7 @@
   "3418": "Green (Straubing) nach abgesessener Sperre am 27.12. zurück.",
   "2121": "J.-C. Beaudin (Straubing) am 27.12. nicht im Aufgebot, Grund unbekannt.",
   "1655": "Jentzsch (Straubing) am 27.12. nicht im Aufgebot, Grund unbekannt.",
-  "928": "Köhler (Krefeld) fehlte am 27.12. in Straubing, Grund unbekannt.",
+  "928": "Köhler (Krefeld) fehlte am 27.12. in Straubing als einziger Ausfall laut Tigers-Bericht, Grund unbekannt.",
   "1674": "Proske (Krefeld) am 27.12. überzählig.",
   "107": "Daschner (Straubing) verletzt, unbestimmte Zeit; fehlte auch am 27.12.",
   "1850": "Feist (Schwenningen) fehlte am 23.12. krankheitsbedingt.",
@@ -343,8 +343,22 @@
   "4323": "Malone (Augsburg) am 23.12. in Köln vom Trainer nicht berücksichtigt (überzählig).",
   "2019": "Borzecki (Iserlohn) am 27.12. nicht im Line-up (für Hollowell), Grund unbekannt.",
   "1547": "Gudlevskis (Bremerhaven) zuletzt zweimal Ersatz: am 23.12. und 27.12. startete Hungerecker.",
-  "4338": "Scheel (Frankfurt) stand am 27.12. gegen Köln im Tor; am 23.12. in Nürnberg Brenner (Pause nach Dauereinsatz).",
-  "1211": "Ancicka (Augsburg) startete 18.–23.12., Augsburg rotiert aber (Peyton Jones am 11./13.12.)."
+  "4338": "Scheel (Frankfurt) stand am 27.12. gegen Köln im Tor; am 23.12. Brenner.",
+  "1211": "Ancicka (Augsburg) startete die letzten vier Spiele (18.–27.12.); Peyton Jones zuletzt nur Ersatz.",
+  "1796": "Vikingstad (Berlin) am 27.12. in Wolfsburg nicht im Aufgebot (laut Eisbären-Spielbericht), Grund unbekannt.",
+  "2133": "Krening (München) fehlte am 27.12. in Ingolstadt, Grund unbekannt.",
+  "1364": "Eisenschmid (München) fehlte am 27.12. in Ingolstadt, Grund unbekannt.",
+  "3446": "McKenna (München) fehlte am 18.–27.12., Grund unbekannt.",
+  "1168": "Daubner (München) fehlte seit 18.12., Grund unbekannt.",
+  "3432": "Tyrväinen (Köln) spielte am 23.12. nach Pause, fehlte am 27.12.; laut München-Vorschau (28.12.) fällt er aus.",
+  "1998": "Hanke (Augsburg) am 27.12. gegen Nürnberg nicht im Line-up, Grund unbekannt.",
+  "1657": "Henriquez-Morales (Augsburg) am 27.12. gegen Nürnberg nicht im Line-up, Grund unbekannt.",
+  "4331": "Wasenden (Ingolstadt) fehlte am 27.12. gegen München, Grund unbekannt.",
+  "4148": "Glover (Frankfurt) fehlte am 27.12. gegen Köln, Grund unbekannt.",
+  "2501": "Bennett (Mannheim) spielt beim Spengler Cup (26.12. gegen SCL Tigers im Line-up).",
+  "487": "Plachta (Mannheim) spielt beim Spengler Cup (26.12. gegen SCL Tigers im Line-up).",
+  "3428": "Fohrler (Mannheim) spielt beim Spengler Cup; Mannheim ohne DEL-Spiel am 27.12.",
+  "1404": "Justin Schütz (Mannheim) spielte am 26.12. beim Spengler Cup wieder."
  },
  "risiken": [
   {
@@ -443,7 +457,15 @@
    "bis": "2027-03-07"
   },
   {
-   "text": "Torhüter Tobias Ancicka (Augsburg, p_start 0.6) unsicher. Augsburg rotiert gelegentlich mit Peyton Jones; einzige Alternative gleichen Preises aus der Liste ist Jonas Neffin (Berlin, 3 Pucks), der aber ebenfalls nur p_start 0.6 hat (Berlin wechselt mit LaFontaine; Neffin stand am 27.12. in Wolfsburg im Tor).",
+   "text": "Markus Vikingstad (Berlin, Aufstellung) fraglich. Am 27.12. in Wolfsburg laut Eisbären-Spielbericht nicht im Aufgebot, Grund nicht genannt; Klarheit nach dem Heimspiel gegen Augsburg am 29.12.",
+   "schwer": true
+  },
+  {
+   "text": "Philipp Krening (München, Aufstellung) fraglich. Fehlte am 27.12. in Ingolstadt (ebenso Eisenschmid und McKenna), Grund nicht veröffentlicht; Klarheit nach dem Spiel in Köln am 29.12.",
+   "schwer": true
+  },
+  {
+   "text": "Köln vor dem Spiel gegen Bremerhaven (31.12.) geschwächt. Laut München-Vorschau fehlen Tyrväinen, Press und Austin, Händel ist bei der U20-WM; Interimstrainer Manuel Kofler nach Freistellung von Thomas Berglund (24.12.).",
    "schwer": false
   }
  ],
@@ -1749,10 +1771,6 @@
    "url": "https://www.redbullmuenchen.de/de/news/del-16-spieltag-ehc-red-bull-muenchen-gewinnt-gegen-krefeld-pinguine"
   },
   {
-   "titel": "Ice Tigers Liveticker Nürnberg - Iserlohn (15.11.)",
-   "url": "https://liveticker.icetigers.de/"
-  },
-  {
    "titel": "RNZ: Adler feiern Arbeitssieg gegen Ingolstadt (15.11.)",
    "url": "https://www.rnz.de/sport/sportregional_artikel,-Adler-Mannheim-gegen-Ingolstadt-Greifvoegel-feiern-Arbeitssieg-gegen-ERC-Ingolstadt-_arid,2484009.html"
   },
@@ -2047,6 +2065,34 @@
   {
    "titel": "Eishockey-Magazin: Ice Tigers gegen Frankfurt",
    "url": "https://eishockey-magazin.com/ice-tigers-gegen-frankfurt-nur-kurz-gefordert/archives/335645"
+  },
+  {
+   "titel": "Red Bull München: Vorschau 31. Spieltag in Köln",
+   "url": "https://www.redbullmuenchen.de/de/news/del-vorschau-31-spieltag-ehc-red-bull-muenchen-zu-gast-in-koeln"
+  },
+  {
+   "titel": "Haie: News-Übersicht (Freistellung Berglund/Stridh)",
+   "url": "https://www.haie.de/news"
+  },
+  {
+   "titel": "Straubing Tigers schicken Krefeld mit 7:2 nach Hause",
+   "url": "https://www.straubing-tigers.de/straubing-tigers-schicken-krefeld-pinguine-mit-72-nach-hause"
+  },
+  {
+   "titel": "Krefeld Pinguine: Schwarzer Tag in Straubing",
+   "url": "https://krefeld-pinguine.de/news/schwarzer-tag-in-straubing-pinguine-verlieren-am-pulverturm/"
+  },
+  {
+   "titel": "watson.ch: Spengler Cup, SCL Tigers – Adler Mannheim (Aufstellung)",
+   "url": "https://www.watson.ch/sport/eishockey/443448369-spengler-cup-scl-tigers-gewinnen-gegen-die-adler-mannheim"
+  },
+  {
+   "titel": "eishockeynews: Berlin gewinnt in Wolfsburg, Nürnberg schlägt Augsburg",
+   "url": "https://eishockeynews.de/artikel/ronning-doppelpack-und-shorthander-berlin-gewinnt-zwoelf-tore-spektakel-in-wolfsburg-nuernberg-schlaegt-augsburg-1284382"
+  },
+  {
+   "titel": "Fischtown Pinguins: News",
+   "url": "https://www.fischtown-pinguins.de/news"
   }
  ],
  "odds": {},
