@@ -212,11 +212,11 @@ spieltag,datum,uhrzeit,heim,gast,heim_id,gast_id,tore_heim,tore_gast,entscheidun
 30,2026-12-27,16:30,Pinguins Bremerhaven,Iserlohn Roosters,9,7,3,2,OT,beendet,4597,/statistik/spieldetails/27122026_pinguins-bremerhaven_gg_iserlohn-roosters_4597,ja
 30,2026-12-27,16:30,Straubing Tigers,Krefeld Pinguine,6,5,7,2,REG,beendet,4599,/statistik/spieldetails/27122026_straubing-tigers_gg_krefeld-pinguine_4599,ja
 30,2026-12-27,19:00,Löwen Frankfurt,Kölner Haie,44,11,3,1,REG,beendet,4595,/statistik/spieldetails/27122026_loewen-frankfurt_gg_koelner-haie_4595,ja
-31,2026-12-29,19:30,Eisbären Berlin,Augsburger Panther,3,13,,,,offen,,,
-31,2026-12-29,19:30,Krefeld Pinguine,Pinguins Bremerhaven,5,9,,,,offen,,,
-31,2026-12-29,19:30,Kölner Haie,EHC Red Bull München,11,12,,,,offen,,,
-31,2026-12-29,19:30,Schwenninger Wild Wings,Löwen Frankfurt,15,44,,,,offen,,,
-31,2026-12-29,19:30,Straubing Tigers,Grizzlys Wolfsburg,6,8,,,,offen,,,
+31,2026-12-29,19:30,Eisbären Berlin,Augsburger Panther,3,13,1,0,REG,beendet,4602,/statistik/spieldetails/29122026_eisbaeren-berlin_gg_augsburger-panther_4602,
+31,2026-12-29,19:30,Krefeld Pinguine,Pinguins Bremerhaven,5,9,1,0,REG,beendet,4603,/statistik/spieldetails/29122026_krefeld-pinguine_gg_pinguins-bremerhaven_4603,
+31,2026-12-29,19:30,Kölner Haie,EHC Red Bull München,11,12,0,1,REG,beendet,4601,/statistik/spieldetails/29122026_koelner-haie_gg_ehc-red-bull-muenchen_4601,
+31,2026-12-29,19:30,Schwenninger Wild Wings,Löwen Frankfurt,15,44,0,0,REG,beendet,4605,/statistik/spieldetails/29122026_schwenninger-wild-wings_gg_loewen-frankfurt_4605,
+31,2026-12-29,19:30,Straubing Tigers,Grizzlys Wolfsburg,6,8,1,1,REG,beendet,4604,/statistik/spieldetails/29122026_straubing-tigers_gg_grizzlys-wolfsburg_4604,
 31,2026-12-30,19:30,ERC Ingolstadt,Iserlohn Roosters,1,7,,,,offen,,,
 37,2026-12-31,13:00,Kölner Haie,Pinguins Bremerhaven,11,9,,,,offen,,,
 32,2027-01-02,18:00,Iserlohn Roosters,Kölner Haie,7,11,,,,offen,,,
