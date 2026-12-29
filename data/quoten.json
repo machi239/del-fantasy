@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026 01:38",
+ "stand": "29.12.2026 19:48",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -7,76 +7,6 @@
   "unibet"
  ],
  "spiele": {
-  "11-12": {
-   "spiel": "Kölner Haie - EHC Red Bull München",
-   "beginn": "29.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.36,
-   "p_draw60": 0.227,
-   "p_away60": 0.414,
-   "p_home_inkl_ot": 0.476,
-   "total": 5.97
-  },
-  "3-13": {
-   "spiel": "Eisbären Berlin - Augsburger Panther",
-   "beginn": "29.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.581,
-   "p_draw60": 0.199,
-   "p_away60": 0.22,
-   "p_home_inkl_ot": 0.691,
-   "total": 6.19
-  },
-  "5-9": {
-   "spiel": "Krefeld Pinguine - Pinguins Bremerhaven",
-   "beginn": "29.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.355,
-   "p_draw60": 0.235,
-   "p_away60": 0.41,
-   "p_home_inkl_ot": 0.473,
-   "total": 5.58
-  },
-  "6-8": {
-   "spiel": "Straubing Tigers - Grizzlys Wolfsburg",
-   "beginn": "29.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.523,
-   "p_draw60": 0.216,
-   "p_away60": 0.261,
-   "p_home_inkl_ot": 0.638,
-   "total": 5.76
-  },
-  "15-44": {
-   "spiel": "Schwenninger Wild Wings - Löwen Frankfurt",
-   "beginn": "29.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "bet365",
-    "unibet"
-   ],
-   "p_home60": 0.516,
-   "p_draw60": 0.216,
-   "p_away60": 0.269,
-   "p_home_inkl_ot": 0.633,
-   "total": 5.59
-  },
   "1-7": {
    "spiel": "ERC Ingolstadt - Iserlohn Roosters",
    "beginn": "30.12.2026 19:30",
@@ -85,10 +15,10 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.565,
-   "p_draw60": 0.202,
-   "p_away60": 0.233,
-   "p_home_inkl_ot": 0.672,
+   "p_home60": 0.575,
+   "p_draw60": 0.2,
+   "p_away60": 0.225,
+   "p_home_inkl_ot": 0.682,
    "total": 5.97
   }
  }
