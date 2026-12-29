@@ -1,9 +1,9 @@
 {
  "spieltag": 37,
  "deadline": "Thu 31.12.2026 13:00",
- "erstellt": "29.12.2026 20:12",
+ "erstellt": "29.12.2026 23:15",
  "pucks": 60,
- "xp_gesamt": 33.0,
+ "xp_gesamt": 32.9,
  "aufstellung": [
   {
    "spieler_id": 1211,
@@ -37,20 +37,8 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.61,
+   "xp": 2.4,
    "gegner": "Kölner Haie",
-   "p_start": null
-  },
-  {
-   "spieler_id": 2411,
-   "name": "Nicolas Mattinen",
-   "team": "Adler Mannheim",
-   "team_id": 2,
-   "pos": "def",
-   "preis": 5,
-   "dt_pass": false,
-   "xp": 2.51,
-   "gegner": "Eisbären Berlin",
    "p_start": null
   },
   {
@@ -78,6 +66,30 @@
    "p_start": null
   },
   {
+   "spieler_id": 1694,
+   "name": "Jan Luca Sennhenn",
+   "team": "Kölner Haie",
+   "team_id": 11,
+   "pos": "def",
+   "preis": 3,
+   "dt_pass": true,
+   "xp": 1.48,
+   "gegner": "Pinguins Bremerhaven",
+   "p_start": null
+  },
+  {
+   "spieler_id": 1868,
+   "name": "Alec McCrea",
+   "team": "Augsburger Panther",
+   "team_id": 13,
+   "pos": "def",
+   "preis": 3,
+   "dt_pass": true,
+   "xp": 1.41,
+   "gegner": "Grizzlys Wolfsburg",
+   "p_start": null
+  },
+  {
    "spieler_id": 2804,
    "name": "Jakob Weber",
    "team": "Nürnberg Ice Tigers",
@@ -87,18 +99,6 @@
    "dt_pass": true,
    "xp": 1.0,
    "gegner": "EHC Red Bull München",
-   "p_start": null
-  },
-  {
-   "spieler_id": 1811,
-   "name": "Mario Zimmermann",
-   "team": "Straubing Tigers",
-   "team_id": 6,
-   "pos": "def",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 0.97,
-   "gegner": "ERC Ingolstadt",
    "p_start": null
   },
   {
@@ -174,6 +174,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 4318,
+   "name": "Jamieson Rees",
+   "team": "Straubing Tigers",
+   "team_id": 6,
+   "pos": "for",
+   "preis": 3,
+   "dt_pass": false,
+   "xp": 1.51,
+   "gegner": "ERC Ingolstadt",
+   "p_start": null
+  },
+  {
    "spieler_id": 1822,
    "name": "Blaine Byron",
    "team": "ERC Ingolstadt",
@@ -219,18 +231,6 @@
    "dt_pass": true,
    "xp": 0.91,
    "gegner": "Grizzlys Wolfsburg",
-   "p_start": null
-  },
-  {
-   "spieler_id": 931,
-   "name": "Philip Gogulla",
-   "team": "Krefeld Pinguine",
-   "team_id": 5,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 0.89,
-   "gegner": "Schwenninger Wild Wings",
    "p_start": null
   },
   {
