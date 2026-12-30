@@ -1,5 +1,5 @@
 {
- "stand": "29.12.2026 23:14",
+ "stand": "30.12.2026 19:25",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -12,25 +12,73 @@
    "beginn": "30.12.2026 19:30",
    "buchmacher": [
     "pinnacle",
-    "bet365",
     "unibet"
    ],
-   "p_home60": 0.575,
-   "p_draw60": 0.2,
-   "p_away60": 0.225,
-   "p_home_inkl_ot": 0.682,
-   "total": 5.97
+   "p_home60": 0.562,
+   "p_draw60": 0.206,
+   "p_away60": 0.232,
+   "p_home_inkl_ot": 0.677,
+   "total": 6.09
   },
   "11-9": {
    "spiel": "Kölner Haie - Pinguins Bremerhaven",
    "beginn": "31.12.2026 13:00",
    "buchmacher": [
+    "pinnacle",
+    "bet365"
+   ],
+   "p_home60": 0.511,
+   "p_draw60": 0.216,
+   "p_away60": 0.274,
+   "p_home_inkl_ot": 0.624,
+   "total": 5.66
+  },
+  "3-5": {
+   "spiel": "Eisbären Berlin - Krefeld Pinguine",
+   "beginn": "02.01.2027 20:00",
+   "buchmacher": [
     "pinnacle"
    ],
-   "p_home60": 0.545,
-   "p_draw60": 0.209,
-   "p_away60": 0.246,
-   "p_home_inkl_ot": 0.665,
+   "p_home60": 0.6,
+   "p_draw60": 0.211,
+   "p_away60": 0.189,
+   "p_home_inkl_ot": 0.723,
+   "total": 5.81
+  },
+  "13-15": {
+   "spiel": "Augsburger Panther - Schwenninger Wild Wings",
+   "beginn": "02.01.2027 20:00",
+   "buchmacher": [
+    "pinnacle"
+   ],
+   "p_home60": 0.524,
+   "p_draw60": 0.223,
+   "p_away60": 0.252,
+   "p_home_inkl_ot": 0.652,
+   "total": 6.0
+  },
+  "12-6": {
+   "spiel": "EHC Red Bull München - Straubing Tigers",
+   "beginn": "03.01.2027 14:00",
+   "buchmacher": [
+    "pinnacle"
+   ],
+   "p_home60": 0.491,
+   "p_draw60": 0.228,
+   "p_away60": 0.281,
+   "p_home_inkl_ot": 0.613,
+   "total": 5.78
+  },
+  "8-14": {
+   "spiel": "Grizzlys Wolfsburg - Nürnberg Ice Tigers",
+   "beginn": "03.01.2027 19:00",
+   "buchmacher": [
+    "pinnacle"
+   ],
+   "p_home60": 0.377,
+   "p_draw60": 0.244,
+   "p_away60": 0.38,
+   "p_home_inkl_ot": 0.498,
    "total": 5.71
   }
  }
