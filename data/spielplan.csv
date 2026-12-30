@@ -217,7 +217,7 @@ spieltag,datum,uhrzeit,heim,gast,heim_id,gast_id,tore_heim,tore_gast,entscheidun
 31,2026-12-29,19:30,Kölner Haie,EHC Red Bull München,11,12,1,3,REG,beendet,4601,/statistik/spieldetails/29122026_koelner-haie_gg_ehc-red-bull-muenchen_4601,ja
 31,2026-12-29,19:30,Schwenninger Wild Wings,Löwen Frankfurt,15,44,1,3,REG,beendet,4605,/statistik/spieldetails/29122026_schwenninger-wild-wings_gg_loewen-frankfurt_4605,ja
 31,2026-12-29,19:30,Straubing Tigers,Grizzlys Wolfsburg,6,8,3,4,OT,beendet,4604,/statistik/spieldetails/29122026_straubing-tigers_gg_grizzlys-wolfsburg_4604,ja
-31,2026-12-30,19:30,ERC Ingolstadt,Iserlohn Roosters,1,7,,,,offen,,,
+31,2026-12-30,19:30,ERC Ingolstadt,Iserlohn Roosters,1,7,1,0,REG,beendet,4606,/statistik/spieldetails/30122026_erc-ingolstadt_gg_iserlohn-roosters_4606,
 37,2026-12-31,13:00,Kölner Haie,Pinguins Bremerhaven,11,9,,,,offen,,,
 32,2027-01-02,18:00,Iserlohn Roosters,Kölner Haie,7,11,,,,offen,,,
 32,2027-01-02,20:00,Augsburger Panther,Schwenninger Wild Wings,13,15,,,,offen,,,
