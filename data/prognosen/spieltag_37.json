@@ -1,9 +1,9 @@
 {
  "spieltag": 37,
  "deadline": "Thu 31.12.2026 13:00",
- "erstellt": "30.12.2026 19:26",
+ "erstellt": "30.12.2026 19:44",
  "pucks": 60,
- "xp_gesamt": 31.8,
+ "xp_gesamt": 32.0,
  "aufstellung": [
   {
    "spieler_id": 4338,
@@ -13,7 +13,7 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": false,
-   "xp": 2.54,
+   "xp": 2.6,
    "gegner": "Iserlohn Roosters",
    "p_start": 0.85
   },
@@ -25,7 +25,7 @@
    "pos": "goal",
    "preis": 3,
    "dt_pass": true,
-   "xp": 2.19,
+   "xp": 2.17,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": 0.7
   },
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.46,
+   "xp": 2.47,
    "gegner": "Eisbären Berlin",
    "p_start": null
   },
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.26,
+   "xp": 2.27,
    "gegner": "Kölner Haie",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": false,
-   "xp": 2.06,
+   "xp": 2.07,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -97,7 +97,7 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 0.99,
+   "xp": 1.0,
    "gegner": "EHC Red Bull München",
    "p_start": null
   },
@@ -109,7 +109,7 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 0.97,
+   "xp": 0.96,
    "gegner": "ERC Ingolstadt",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.76,
+   "xp": 2.77,
    "gegner": "Adler Mannheim",
    "p_start": null
   },
@@ -133,7 +133,19 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.62,
+   "xp": 2.63,
+   "gegner": "Adler Mannheim",
+   "p_start": null
+  },
+  {
+   "spieler_id": 92,
+   "name": "Leonhard Pföderl",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
+   "pos": "for",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 1.85,
    "gegner": "Adler Mannheim",
    "p_start": null
   },
@@ -147,18 +159,6 @@
    "dt_pass": false,
    "xp": 1.85,
    "gegner": "Grizzlys Wolfsburg",
-   "p_start": null
-  },
-  {
-   "spieler_id": 92,
-   "name": "Leonhard Pföderl",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "for",
-   "preis": 4,
-   "dt_pass": true,
-   "xp": 1.84,
-   "gegner": "Adler Mannheim",
    "p_start": null
   },
   {
@@ -241,7 +241,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.4,
+   "xp": 0.41,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -253,7 +253,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.4,
+   "xp": 0.41,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   }
