@@ -1,7 +1,7 @@
 {
  "spieltag": 37,
  "deadline": "Thu 31.12.2026 13:00",
- "erstellt": "30.12.2026 17:17",
+ "erstellt": "30.12.2026 19:26",
  "pucks": 60,
  "xp_gesamt": 31.8,
  "aufstellung": [
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": true,
-   "xp": 2.22,
+   "xp": 2.26,
    "gegner": "Kölner Haie",
    "p_start": null
   },
