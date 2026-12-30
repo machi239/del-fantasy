@@ -1,21 +1,21 @@
 {
  "spieltag": 37,
  "deadline": "Thu 31.12.2026 13:00",
- "erstellt": "30.12.2026 19:44",
+ "erstellt": "30.12.2026 23:08",
  "budget": 60,
  "pucks": 60,
  "auslaender": 9,
- "xp_gesamt": 32.0,
+ "xp_gesamt": 31.9,
  "spiele": [
   {
    "spiel": "Kölner Haie - Pinguins Bremerhaven",
    "datum": "2026-12-31",
    "uhrzeit": "13:00",
    "quelle": "Quoten",
-   "xg_heim": 3.2,
-   "xg_gast": 2.46,
-   "p_heim_60": 0.536,
-   "p_gast_60": 0.299
+   "xg_heim": 3.23,
+   "xg_gast": 2.44,
+   "p_heim_60": 0.545,
+   "p_gast_60": 0.291
   },
   {
    "spiel": "Eisbären Berlin - Adler Mannheim",
@@ -153,7 +153,7 @@
    "dt_pass": true,
    "gewaehlt_pct": 29.0,
    "spiele": 31,
-   "xp": 2.27,
+   "xp": 2.25,
    "gegner_id": 11,
    "heim": false,
    "hinweis": "",
@@ -837,7 +837,7 @@
     "dt_pass": true,
     "gewaehlt_pct": 11.1,
     "spiele": 31,
-    "xp": 1.91,
+    "xp": 1.92,
     "gegner_id": 9,
     "heim": true,
     "hinweis": "Eiszeit steigt",
