@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026 19:25",
+ "stand": "30.12.2026 23:07",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -7,19 +7,6 @@
   "unibet"
  ],
  "spiele": {
-  "1-7": {
-   "spiel": "ERC Ingolstadt - Iserlohn Roosters",
-   "beginn": "30.12.2026 19:30",
-   "buchmacher": [
-    "pinnacle",
-    "unibet"
-   ],
-   "p_home60": 0.562,
-   "p_draw60": 0.206,
-   "p_away60": 0.232,
-   "p_home_inkl_ot": 0.677,
-   "total": 6.09
-  },
   "11-9": {
    "spiel": "Kölner Haie - Pinguins Bremerhaven",
    "beginn": "31.12.2026 13:00",
@@ -27,11 +14,11 @@
     "pinnacle",
     "bet365"
    ],
-   "p_home60": 0.511,
-   "p_draw60": 0.216,
-   "p_away60": 0.274,
-   "p_home_inkl_ot": 0.624,
-   "total": 5.66
+   "p_home60": 0.521,
+   "p_draw60": 0.212,
+   "p_away60": 0.267,
+   "p_home_inkl_ot": 0.632,
+   "total": 5.67
   },
   "3-5": {
    "spiel": "Eisbären Berlin - Krefeld Pinguine",
@@ -63,11 +50,23 @@
    "buchmacher": [
     "pinnacle"
    ],
-   "p_home60": 0.491,
-   "p_draw60": 0.228,
-   "p_away60": 0.281,
-   "p_home_inkl_ot": 0.613,
-   "total": 5.78
+   "p_home60": 0.466,
+   "p_draw60": 0.234,
+   "p_away60": 0.3,
+   "p_home_inkl_ot": 0.591,
+   "total": 5.52
+  },
+  "44-1": {
+   "spiel": "Löwen Frankfurt - ERC Ingolstadt",
+   "beginn": "03.01.2027 16:30",
+   "buchmacher": [
+    "pinnacle"
+   ],
+   "p_home60": 0.251,
+   "p_draw60": 0.227,
+   "p_away60": 0.522,
+   "p_home_inkl_ot": 0.349,
+   "total": 5.88
   },
   "8-14": {
    "spiel": "Grizzlys Wolfsburg - Nürnberg Ice Tigers",
