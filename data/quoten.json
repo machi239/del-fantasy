@@ -1,5 +1,5 @@
 {
- "stand": "30.12.2026 23:07",
+ "stand": "31.12.2026 19:41",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -7,77 +7,96 @@
   "unibet"
  ],
  "spiele": {
-  "11-9": {
-   "spiel": "Kölner Haie - Pinguins Bremerhaven",
-   "beginn": "31.12.2026 13:00",
+  "7-11": {
+   "spiel": "Iserlohn Roosters - Kölner Haie",
+   "beginn": "02.01.2027 18:00",
    "buchmacher": [
     "pinnacle",
-    "bet365"
+    "bet365",
+    "unibet"
    ],
-   "p_home60": 0.521,
-   "p_draw60": 0.212,
-   "p_away60": 0.267,
-   "p_home_inkl_ot": 0.632,
-   "total": 5.67
+   "p_home60": 0.343,
+   "p_draw60": 0.231,
+   "p_away60": 0.426,
+   "p_home_inkl_ot": 0.456,
+   "total": 5.78
   },
   "3-5": {
    "spiel": "Eisbären Berlin - Krefeld Pinguine",
    "beginn": "02.01.2027 20:00",
    "buchmacher": [
-    "pinnacle"
+    "pinnacle",
+    "bet365"
    ],
-   "p_home60": 0.6,
-   "p_draw60": 0.211,
-   "p_away60": 0.189,
-   "p_home_inkl_ot": 0.723,
-   "total": 5.81
+   "p_home60": 0.649,
+   "p_draw60": 0.185,
+   "p_away60": 0.166,
+   "p_home_inkl_ot": 0.751,
+   "total": 5.86
   },
   "13-15": {
    "spiel": "Augsburger Panther - Schwenninger Wild Wings",
    "beginn": "02.01.2027 20:00",
    "buchmacher": [
-    "pinnacle"
+    "pinnacle",
+    "bet365"
    ],
-   "p_home60": 0.524,
-   "p_draw60": 0.223,
-   "p_away60": 0.252,
-   "p_home_inkl_ot": 0.652,
+   "p_home60": 0.534,
+   "p_draw60": 0.21,
+   "p_away60": 0.256,
+   "p_home_inkl_ot": 0.646,
    "total": 6.0
   },
   "12-6": {
    "spiel": "EHC Red Bull München - Straubing Tigers",
    "beginn": "03.01.2027 14:00",
    "buchmacher": [
-    "pinnacle"
+    "pinnacle",
+    "bet365"
    ],
-   "p_home60": 0.466,
-   "p_draw60": 0.234,
-   "p_away60": 0.3,
-   "p_home_inkl_ot": 0.591,
-   "total": 5.52
+   "p_home60": 0.514,
+   "p_draw60": 0.217,
+   "p_away60": 0.27,
+   "p_home_inkl_ot": 0.625,
+   "total": 5.44
   },
   "44-1": {
    "spiel": "Löwen Frankfurt - ERC Ingolstadt",
    "beginn": "03.01.2027 16:30",
    "buchmacher": [
-    "pinnacle"
+    "pinnacle",
+    "bet365"
    ],
-   "p_home60": 0.251,
-   "p_draw60": 0.227,
-   "p_away60": 0.522,
-   "p_home_inkl_ot": 0.349,
-   "total": 5.88
+   "p_home60": 0.285,
+   "p_draw60": 0.224,
+   "p_away60": 0.492,
+   "p_home_inkl_ot": 0.388,
+   "total": 5.85
+  },
+  "2-9": {
+   "spiel": "Adler Mannheim - Pinguins Bremerhaven",
+   "beginn": "03.01.2027 16:30",
+   "buchmacher": [
+    "pinnacle",
+    "bet365"
+   ],
+   "p_home60": 0.577,
+   "p_draw60": 0.199,
+   "p_away60": 0.224,
+   "p_home_inkl_ot": 0.687,
+   "total": 5.85
   },
   "8-14": {
    "spiel": "Grizzlys Wolfsburg - Nürnberg Ice Tigers",
    "beginn": "03.01.2027 19:00",
    "buchmacher": [
-    "pinnacle"
+    "pinnacle",
+    "bet365"
    ],
-   "p_home60": 0.377,
-   "p_draw60": 0.244,
-   "p_away60": 0.38,
-   "p_home_inkl_ot": 0.498,
+   "p_home60": 0.386,
+   "p_draw60": 0.232,
+   "p_away60": 0.381,
+   "p_home_inkl_ot": 0.5,
    "total": 5.71
   }
  }
