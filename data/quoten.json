@@ -1,5 +1,5 @@
 {
- "stand": "31.12.2026 19:41",
+ "stand": "31.12.2026 22:52",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -26,26 +26,28 @@
    "beginn": "02.01.2027 20:00",
    "buchmacher": [
     "pinnacle",
-    "bet365"
+    "bet365",
+    "unibet"
    ],
-   "p_home60": 0.649,
-   "p_draw60": 0.185,
-   "p_away60": 0.166,
-   "p_home_inkl_ot": 0.751,
-   "total": 5.86
+   "p_home60": 0.637,
+   "p_draw60": 0.19,
+   "p_away60": 0.173,
+   "p_home_inkl_ot": 0.741,
+   "total": 5.94
   },
   "13-15": {
    "spiel": "Augsburger Panther - Schwenninger Wild Wings",
    "beginn": "02.01.2027 20:00",
    "buchmacher": [
     "pinnacle",
-    "bet365"
+    "bet365",
+    "unibet"
    ],
-   "p_home60": 0.534,
+   "p_home60": 0.523,
    "p_draw60": 0.21,
-   "p_away60": 0.256,
-   "p_home_inkl_ot": 0.646,
-   "total": 6.0
+   "p_away60": 0.267,
+   "p_home_inkl_ot": 0.634,
+   "total": 5.96
   },
   "12-6": {
    "spiel": "EHC Red Bull München - Straubing Tigers",
@@ -67,10 +69,10 @@
     "pinnacle",
     "bet365"
    ],
-   "p_home60": 0.285,
-   "p_draw60": 0.224,
-   "p_away60": 0.492,
-   "p_home_inkl_ot": 0.388,
+   "p_home60": 0.277,
+   "p_draw60": 0.221,
+   "p_away60": 0.502,
+   "p_home_inkl_ot": 0.379,
    "total": 5.85
   },
   "2-9": {
