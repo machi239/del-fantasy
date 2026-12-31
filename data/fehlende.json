@@ -77,17 +77,23 @@
   "zuletzt_gespielt": "2026-12-20",
   "verpasst": "2026-12-29"
  },
- "4331": {
-  "name": "Emil Kvernmo Wasenden",
+ "2131": {
+  "name": "Edwin Tropmann",
   "team_id": "1",
-  "zuletzt_gespielt": "2026-12-23",
-  "verpasst": "2026-12-27"
+  "zuletzt_gespielt": "2026-12-27",
+  "verpasst": "2026-12-30"
+ },
+ "3576": {
+  "name": "Riley Barber",
+  "team_id": "1",
+  "zuletzt_gespielt": "2026-12-27",
+  "verpasst": "2026-12-30"
  },
  "2019": {
   "name": "Jakub Borzecki",
   "team_id": "7",
   "zuletzt_gespielt": "2026-12-23",
-  "verpasst": "2026-12-27"
+  "verpasst": "2026-12-30"
  },
  "4915": {
   "name": "Gage Quinney",

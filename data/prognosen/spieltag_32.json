@@ -1,22 +1,10 @@
 {
  "spieltag": 32,
  "deadline": "Sat 02.01.2027 18:00",
- "erstellt": "31.12.2026 14:39",
+ "erstellt": "31.12.2026 15:45",
  "pucks": 60,
- "xp_gesamt": 32.5,
+ "xp_gesamt": 32.8,
  "aufstellung": [
-  {
-   "spieler_id": 1459,
-   "name": "Jonas Stettmer",
-   "team": "ERC Ingolstadt",
-   "team_id": 1,
-   "pos": "goal",
-   "preis": 4,
-   "dt_pass": true,
-   "xp": 2.81,
-   "gegner": "Löwen Frankfurt",
-   "p_start": 0.8
-  },
   {
    "spieler_id": 1211,
    "name": "Tobias Ancicka",
@@ -30,6 +18,18 @@
    "p_start": 0.8
   },
   {
+   "spieler_id": 4312,
+   "name": "Jack LaFontaine",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
+   "pos": "goal",
+   "preis": 2,
+   "dt_pass": false,
+   "xp": 2.06,
+   "gegner": "Krefeld Pinguine",
+   "p_start": 0.6
+  },
+  {
    "spieler_id": 2411,
    "name": "Nicolas Mattinen",
    "team": "Adler Mannheim",
@@ -37,8 +37,20 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.81,
+   "xp": 2.8,
    "gegner": "Pinguins Bremerhaven",
+   "p_start": null
+  },
+  {
+   "spieler_id": 2868,
+   "name": "Sam Ruopp",
+   "team": "ERC Ingolstadt",
+   "team_id": 1,
+   "pos": "def",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 1.96,
+   "gegner": "Löwen Frankfurt",
    "p_start": null
   },
   {
@@ -66,27 +78,15 @@
    "p_start": null
   },
   {
-   "spieler_id": 4321,
-   "name": "Noel Hoefenmayer",
-   "team": "Augsburger Panther",
-   "team_id": 13,
+   "spieler_id": 1748,
+   "name": "Peter Spornberger",
+   "team": "Iserlohn Roosters",
+   "team_id": 7,
    "pos": "def",
-   "preis": 3,
-   "dt_pass": false,
-   "xp": 1.57,
-   "gegner": "Schwenninger Wild Wings",
-   "p_start": null
-  },
-  {
-   "spieler_id": 4327,
-   "name": "Lukas Klok",
-   "team": "EHC Red Bull München",
-   "team_id": 12,
-   "pos": "def",
-   "preis": 3,
+   "preis": 2,
    "dt_pass": true,
-   "xp": 1.4,
-   "gegner": "Straubing Tigers",
+   "xp": 1.04,
+   "gegner": "Kölner Haie",
    "p_start": null
   },
   {
@@ -97,7 +97,7 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 0.97,
+   "xp": 0.96,
    "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
@@ -109,7 +109,7 @@
    "pos": "def",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.53,
+   "xp": 0.57,
    "gegner": "Kölner Haie",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.84,
+   "xp": 2.83,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -133,8 +133,20 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.7,
+   "xp": 2.69,
    "gegner": "Krefeld Pinguine",
+   "p_start": null
+  },
+  {
+   "spieler_id": 80,
+   "name": "Yasin Ehliz",
+   "team": "EHC Red Bull München",
+   "team_id": 12,
+   "pos": "for",
+   "preis": 5,
+   "dt_pass": true,
+   "xp": 2.23,
+   "gegner": "Straubing Tigers",
    "p_start": null
   },
   {
@@ -169,20 +181,8 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.52,
+   "xp": 1.51,
    "gegner": "Nürnberg Ice Tigers",
-   "p_start": null
-  },
-  {
-   "spieler_id": 2504,
-   "name": "Tom Kühnhackl",
-   "team": "Adler Mannheim",
-   "team_id": 2,
-   "pos": "for",
-   "preis": 3,
-   "dt_pass": true,
-   "xp": 1.34,
-   "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
   {
@@ -193,7 +193,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.15,
+   "xp": 1.21,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -229,7 +229,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 0.86,
+   "xp": 0.85,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -241,7 +241,7 @@
    "pos": "for",
    "preis": 1,
    "dt_pass": true,
-   "xp": 0.43,
+   "xp": 0.47,
    "gegner": "Kölner Haie",
    "p_start": null
   },
