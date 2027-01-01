@@ -3,7 +3,7 @@
  "availability": {
   "2804": 1,
   "1753": 1,
-  "4308": 0.5,
+  "4308": 1,
   "1704": 1,
   "3391": 1,
   "1790": 0,
@@ -91,7 +91,7 @@
   "2194": 0,
   "4349": 1,
   "1435": 1,
-  "3323": 0.5,
+  "3323": 0,
   "478": 0,
   "4335": 1,
   "3585": 1,
@@ -119,8 +119,8 @@
   "2122": 1,
   "1489": 1,
   "1564": 1,
-  "3428": 1,
-  "1069": 1,
+  "3428": 0.5,
+  "1069": 0.5,
   "599": 1,
   "100": 1,
   "1072": 0,
@@ -131,14 +131,14 @@
   "4350": 1,
   "80": 1,
   "648": 1,
-  "1684": 1,
+  "1684": 0,
   "597": 1,
   "3560": 1,
   "3559": 0,
   "4160": 0,
   "4312": 1,
   "3072": 0.5,
-  "122": 0,
+  "122": 0.5,
   "4154": 1,
   "3472": 1,
   "4498": 1,
@@ -208,7 +208,7 @@
   "3586": 0,
   "16": 1,
   "2801": 0.5,
-  "554": 1,
+  "554": 0.5,
   "2798": 1,
   "1441": 1,
   "4157": 1,
@@ -228,7 +228,7 @@
   "487": 1,
   "3429": 1,
   "2754": 1,
-  "2125": 1,
+  "2125": 0.5,
   "1382": 1,
   "1343": 1,
   "499": 1,
@@ -321,7 +321,7 @@
   "4913": 0.5,
   "4241": 1,
   "4898": 0,
-  "4176": 0,
+  "4176": 1,
   "3418": 1,
   "2189": 0.5,
   "4894": 1,
@@ -330,9 +330,64 @@
   "4140": 0.5,
   "4915": 0.5
  },
- "goalie_start": {},
- "notizen": {},
+ "goalie_start": {
+  "4312": 0.7,
+  "1069": 0.3,
+  "1211": 0.8,
+  "3593": 0.2
+ },
+ "notizen": {
+  "1684": "Verletzt im Spiel gegen Frankfurt (29.12.), laut Wild Wings Ausfalldauer offen",
+  "3323": "Einsatz in Augsburg laut Wild Wings sehr unwahrscheinlich",
+  "122": "Laut Trainer David (29.12.) auf dem Sprung zurück ins Team",
+  "1069": "Stand am 29.12. nicht im Kader (Neiße Backup), Grund unbekannt",
+  "4312": "Startete 29.12. (Shutout); Neffin zuletzt nicht im Kader",
+  "1211": "29.12. in Berlin startete Jones; vorher 4 Starts in Folge",
+  "3428": "Beim Spengler Cup überzählig",
+  "554": "Beim Spengler Cup überzählig",
+  "2125": "Beim Spengler Cup überzählig",
+  "1682": "AEV am 29.12. ohne Ausfälle, also überzählig",
+  "1896": "AEV am 29.12. ohne Ausfälle, also überzählig",
+  "4176": "Spielte am 31.12. gegen Bremerhaven wieder",
+  "4308": "Spielte am 31.12. in Köln wieder",
+  "3523": "Am 29.12. für Kuhn aus dem Line-up, überzählig"
+ },
  "risiken": [
+  {
+   "text": "Jack LaFontaine (Berlin) ist als Starter nicht sicher. Er und Neffin wechseln sich ab; am 29.12. stand LaFontaine im Tor, Neffin fehlte im Kader (Grund unbekannt). Keine Alternative gleichen oder geringeren Preises (2) in den Alternativen; günstigste Option ist Jonas Neffin (3) mit geringerer Startchance.",
+   "schwer": false
+  },
+  {
+   "text": "Tobias Ancicka (Augsburg) ist als Starter nicht ganz sicher. Am 29.12. in Berlin begann Peyton Jones; gegen Schwenningen zu Hause ist Ancicka wahrscheinlicher. Keine Alternative bis Preis 3 mit sicherem Start; Jonas Neffin (3) hat eine geringere Startchance.",
+   "schwer": false
+  },
+  {
+   "text": "Schwenningen mit Trainerwechsel und Ausfällen. Steve Walker ist weg, Craig Streu coacht interimsweise; laut Vorbericht (31.12.) fehlen Bittner, Valk und Hänelt, Schreiner ist sehr unwahrscheinlich.",
+   "schwer": false
+  },
+  {
+   "text": "Mathias Niederberger (München) steht vor der Rückkehr. Trainer David nach dem Sieg in Köln: 'auf dem Sprung zurück ins Team'; Bibeau/Bittner damit gegen Straubing nicht sicher.",
+   "schwer": false
+  },
+  {
+   "text": "Jonas Müller (Berlin) fällt weiter aus. Thrombose, laut Eisbären auf unbestimmte Zeit; auch im Vorbericht zum Krefeld-Spiel als Ausfall genannt.",
+   "schwer": true,
+   "bis": "2027-02-07"
+  },
+  {
+   "text": "Daniel Wirt (Frankfurt) fällt weiter aus. Laut eishockeynews-Verletztenliste noch bis Januar.",
+   "schwer": false,
+   "bis": "2027-01-15"
+  },
+  {
+   "text": "Jakin Smallwood (Ingolstadt) fällt weiter aus. Oberkörperverletzung, noch ohne Einsatz; Rückkehr nicht gemeldet.",
+   "schwer": false,
+   "bis": "2027-01-17"
+  },
+  {
+   "text": "Mannheim beim Spengler Cup ohne Fohrler, Macek und Heim (überzählig). Ehl weiter verletzt, Reichel und Schütz wieder dabei.",
+   "schwer": false
+  },
   {
    "text": "Markus Vikingstad (Berlin) fällt mehrere Wochen aus. Handverletzung im Schlussdrittel in Iserlohn am 23.12., Mitteilung der Eisbären vom 29.12.; Berlin damit ohne Müller, Bergmann, Veilleux und Vikingstad.",
    "schwer": true,
@@ -379,11 +434,6 @@
    "bis": "2027-03-07"
   },
   {
-   "text": "Jonas Müller (Berlin) fällt langfristig aus. Laut Eisbären-Meldung vom 19.11. krankheitsbedingt auf unbestimmte Zeit.",
-   "schwer": true,
-   "bis": "2026-12-31"
-  },
-  {
    "text": "Rausch, Roßmy und Krämmer (Bremerhaven) Saison-Aus. Schwere Knieverletzungen.",
    "schwer": true,
    "bis": "2027-03-07"
@@ -394,24 +444,9 @@
    "bis": "2027-03-01"
   },
   {
-   "text": "Jakin Smallwood (Ingolstadt) mehrere Monate raus. Oberkörperverletzung vom Saisonauftakt; laut eishockeynews-Verletztenliste weiter mehrere Monate.",
-   "schwer": false,
-   "bis": "2026-12-31"
-  },
-  {
    "text": "Kevin Wall nicht mehr in Krefeld. Vertrag am 22.09. aufgelöst; Nachfolger Phil Varone (ID 2631) spielt seit 02.10.",
    "schwer": false,
    "bis": "2027-03-07"
-  },
-  {
-   "text": "Daniel Wirt (Frankfurt) fällt weiter aus. Oberkörperverletzung, am 21.10. operiert; laut Radio Frankfurt (27.11.) Rückkehr im Dezember möglich.",
-   "schwer": false,
-   "bis": "2026-12-31"
-  },
-  {
-   "text": "Mathias Niederberger (München) fällt voraussichtlich bis Jahresende aus. Unterkörperverletzung vom 23.10.; Bibeau ist die Nummer 1 (Shutout am 29.11.).",
-   "schwer": false,
-   "bis": "2026-12-31"
   },
   {
    "text": "Maksim Matushkin (Frankfurt) fällt weiter aus. Unterkörperverletzung; laut eishockeynews noch bis Februar, Frankfurter Vorschau (08.12.): Biro, Matushkin, Wirt fehlen weiter.",
@@ -441,8 +476,72 @@
  ],
  "quellen": [
   {
-   "titel": "DEL Boxscore Köln – Bremerhaven 31.12. (noch leer)",
+   "titel": "Wild Wings: Alles investieren – Vorbericht Augsburg (31.12.)",
+   "url": "https://www.schwenninger-wildwings.de/aktuell/alles-investieren/"
+  },
+  {
+   "titel": "DEL Boxscore Köln – Bremerhaven 31.12.",
    "url": "https://www.penny-del.org/statistik/spieldetails/31122026_koelner-haie_gg_pinguins-bremerhaven_4642/boxscore"
+  },
+  {
+   "titel": "Kölner Haie: 2:3 zum Jahresabschluss (31.12.)",
+   "url": "https://www.haie.de/news/23-zum-jahresabschluss-knappe-ot-niederlage-gegen-bremerhaven/"
+  },
+  {
+   "titel": "MagentaSport/presseportal: Köln – Bremerhaven 2:3 OT (31.12.)",
+   "url": "https://www.presseportal.de/pm/147981/6418714"
+  },
+  {
+   "titel": "eisbaerlin.de: 4:0 gegen Augsburg, Neffin nicht im Kader (29.12.)",
+   "url": "https://eisbaerlin.de/blog/2026/12/29/40-zum-jahresabschluss-liam-kirk-und-das-starke-powerplay-fuehren-die-eisbaeren-berlin-zum-heimsieg-gegen-augsburg/"
+  },
+  {
+   "titel": "Eisbären: 4:0-Heimerfolg über Augsburg (29.12.)",
+   "url": "https://www.eisbaeren.de/news/detail/40-heimspielerfolg-ueber-augsburger-panther"
+  },
+  {
+   "titel": "tipsterio: Berlin – Krefeld Vorschau 02.01.",
+   "url": "https://tipsterio.de/sportwetten-tipps/eisbaeren-berlin-vs-krefeld-pinguine-wett-tipp-prognose-02-01-2027"
+  },
+  {
+   "titel": "tipsterio: Mannheim – Bremerhaven Vorschau 03.01.",
+   "url": "https://tipsterio.de/sportwetten-tipps/adler-mannheim-vs-fischtown-pinguins-wett-tipp-prognose-03-01-2027"
+  },
+  {
+   "titel": "RNZ: Adler beim Spengler Cup 1:8 (30.12.)",
+   "url": "https://www.rnz.de/sport/sportregional_artikel,-Spengler-Cup-in-Davos-Adler-Mannheim-erleben-ein-Debakel-_arid,2522885.html"
+  },
+  {
+   "titel": "hockeyweb: Trainer David über Sieg in Köln, Niederberger vor Rückkehr",
+   "url": "https://hockeyweb.de/del/m%C3%BCnchens-trainer-oliver-david-%C3%BCber-den-sieg-in-k%C3%B6ln-lob-f%C3%BCr-matthias-bittner-116084"
+  },
+  {
+   "titel": "eishockeynews: Verletztenliste der DEL",
+   "url": "https://www.eishockeynews.de/artikel/die-verletztenliste-der-deutschen-eishockey-league-1270796"
+  },
+  {
+   "titel": "Iserlohn Roosters: 3:4 n.V. in Ingolstadt (30.12.)",
+   "url": "https://iserlohn-roosters.de/2026/12/30/comeback-wird-nicht-belohnt-43-niederlage-nach-overtime-in-ingolstadt/"
+  },
+  {
+   "titel": "AEV: Nichts zu holen beim Meister – keine Ausfälle (29.12.)",
+   "url": "https://www.aev-panther.de/artikel/nichts-zu-holen-beim-meister/01a2c34c-12de-785f-962d-add5dc057d3c"
+  },
+  {
+   "titel": "AEV: Sonderzug aus Schwenningen erwartet (30.12.)",
+   "url": "https://www.aev-panther.de/artikel/sonderzug-aus-schwenningen-erwartet/01a2bc19-f8d1-7a11-9140-dc713747ebde"
+  },
+  {
+   "titel": "Löwen Frankfurt: Sieg in Schwenningen (29.12.)",
+   "url": "https://www.loewen-frankfurt.de/saison/aktuelles/details/loewen-beenden-das-jahr-mit-einem-auswaertscoup"
+  },
+  {
+   "titel": "eishockeynews: Eisbären ohne erkrankten Müller",
+   "url": "https://www.eishockeynews.de/artikel/ein-schock-fuer-uns-eisbaeren-muessen-vorerst-auf-erkrankten-mueller-verzichten-1273010"
+  },
+  {
+   "titel": "petzpowerplay: DEL-Verletzungsreport",
+   "url": "https://petzpowerplay.de/del-verletzungsreport"
   },
   {
    "titel": "DEL Lineup Köln – Bremerhaven 31.12. (noch leer)",
@@ -455,10 +554,6 @@
   {
    "titel": "Sportschau: Aufstellung Köln – Bremerhaven 31.12. (noch keine Daten)",
    "url": "https://www.sportschau.de/live-und-ergebnisse/eishockey/deutschland-del/ma12190102/koelner-haie_fischtown-pinguins/taktische-aufstellung"
-  },
-  {
-   "titel": "AEV: Nichts zu holen beim Meister (29.12.)",
-   "url": "https://www.aev-panther.de/artikel/nichts-zu-holen-beim-meister/01a2c34c-12de-785f-962d-add5dc057d3c"
   },
   {
    "titel": "DEL Boxscore Berlin – Augsburg 29.12.",
@@ -1165,10 +1260,6 @@
    "url": "https://www.penny-del.org/statistik/spieldetails/10122026_nuernberg-ice-tigers_gg_erc-ingolstadt_4560/boxscore"
   },
   {
-   "titel": "eishockeynews: Verletztenliste der DEL",
-   "url": "https://www.eishockeynews.de/artikel/die-verletztenliste-der-deutschen-eishockey-league-1270796"
-  },
-  {
    "titel": "Red Bull München: Vorschau 25. Spieltag gegen Berlin",
    "url": "https://www.redbullmuenchen.de/de/news/del-vorschau-25-spieltag-red-bull-muenchen-empfaengt-die-eisbaeren-berlin"
   },
@@ -1307,10 +1398,6 @@
   {
    "titel": "Grizzlys: Bremerhaven nach Penalties niedergerungen",
    "url": "https://www.grizzlys.de/news_2874.html"
-  },
-  {
-   "titel": "petzpowerplay: DEL-Verletzungsreport (03.12.)",
-   "url": "https://petzpowerplay.de/del-verletzungsreport"
   },
   {
    "titel": "Oddsportal: DEL-Quoten (Freitagsspiele noch ohne Quoten)",
@@ -1671,10 +1758,6 @@
   {
    "titel": "eishockeynews: Wagner fällt lange aus",
    "url": "https://www.eishockeynews.de/artikel/verletzungsschock-vor-spielemarathon-wagner-faellt-lange-aus-1270916"
-  },
-  {
-   "titel": "eishockeynews: Eisbären vorerst ohne Müller",
-   "url": "https://www.eishockeynews.de/artikel/ein-schock-fuer-uns-eisbaeren-muessen-vorerst-auf-erkrankten-mueller-verzichten-1273010"
   },
   {
    "titel": "Wild Wings: Dramatischer Auswärtssieg (20.11.)",

@@ -1,6 +1,18 @@
 {
- "stand": "2026-12-31 21:53",
+ "stand": "2027-01-01 14:08",
  "sperren": [
+  {
+   "spieler_id": "3591",
+   "name": "Robin Norell",
+   "team_id": "7",
+   "spiele": 1,
+   "gemeldet": "2027-01-01",
+   "gesperrte_spiele": [
+    "2027-01-02"
+   ],
+   "titel": "Ein Spiel Sperre für Iserlohns Robin Norell",
+   "url": "https://www.penny-del.org/fair-play/strafbank/detail/ein-spiel-sperre-fuer-iserlohns-robin-norell"
+  },
   {
    "spieler_id": "3418",
    "name": "Alex Green",
@@ -63,18 +75,6 @@
    ],
    "titel": "Zwei Spiele Sperre für Augsburgs Maximilian Glötzl",
    "url": "https://www.penny-del.org/fair-play/strafbank/detail/zwei-spiele-sperre-fuer-augsburgs-maximilian-gloetzl"
-  },
-  {
-   "spieler_id": "4349",
-   "name": "Austin Magera",
-   "team_id": "14",
-   "spiele": 1,
-   "gemeldet": "2026-10-17",
-   "gesperrte_spiele": [
-    "2026-10-18"
-   ],
-   "titel": "Ein Spiel Sperre für Austin Magera, Geldstrafen gegen Bremerhaven und Nürnberg",
-   "url": "https://www.penny-del.org/fair-play/strafbank/detail/ein-spiel-sperre-fuer-austin-magera-geldstrafen-gegen-bremerhaven-und-nuernberg"
   }
  ]
 }

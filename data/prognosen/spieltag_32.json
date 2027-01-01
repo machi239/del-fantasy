@@ -1,10 +1,22 @@
 {
  "spieltag": 32,
  "deadline": "Sat 02.01.2027 18:00",
- "erstellt": "31.12.2026 22:53",
+ "erstellt": "01.01.2027 15:08",
  "pucks": 60,
- "xp_gesamt": 33.5,
+ "xp_gesamt": 33.8,
  "aufstellung": [
+  {
+   "spieler_id": 4312,
+   "name": "Jack LaFontaine",
+   "team": "Eisbären Berlin",
+   "team_id": 3,
+   "pos": "goal",
+   "preis": 2,
+   "dt_pass": false,
+   "xp": 2.5,
+   "gegner": "Krefeld Pinguine",
+   "p_start": 0.7
+  },
   {
    "spieler_id": 1211,
    "name": "Tobias Ancicka",
@@ -16,18 +28,6 @@
    "xp": 2.35,
    "gegner": "Schwenninger Wild Wings",
    "p_start": 0.8
-  },
-  {
-   "spieler_id": 4312,
-   "name": "Jack LaFontaine",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "goal",
-   "preis": 2,
-   "dt_pass": false,
-   "xp": 2.14,
-   "gegner": "Krefeld Pinguine",
-   "p_start": 0.6
   },
   {
    "spieler_id": 2411,
@@ -78,6 +78,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 4327,
+   "name": "Lukas Klok",
+   "team": "EHC Red Bull München",
+   "team_id": 12,
+   "pos": "def",
+   "preis": 3,
+   "dt_pass": true,
+   "xp": 1.42,
+   "gegner": "Straubing Tigers",
+   "p_start": null
+  },
+  {
    "spieler_id": 1748,
    "name": "Peter Spornberger",
    "team": "Iserlohn Roosters",
@@ -87,18 +99,6 @@
    "dt_pass": true,
    "xp": 0.98,
    "gegner": "Kölner Haie",
-   "p_start": null
-  },
-  {
-   "spieler_id": 2804,
-   "name": "Jakob Weber",
-   "team": "Nürnberg Ice Tigers",
-   "team_id": 14,
-   "pos": "def",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 0.96,
-   "gegner": "Grizzlys Wolfsburg",
    "p_start": null
   },
   {
@@ -234,18 +234,6 @@
    "p_start": null
   },
   {
-   "spieler_id": 1306,
-   "name": "Tim Wohlgemuth",
-   "team": "Augsburger Panther",
-   "team_id": 13,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 0.86,
-   "gegner": "Schwenninger Wild Wings",
-   "p_start": null
-  },
-  {
    "spieler_id": 1659,
    "name": "Maximilian Eisenmenger",
    "team": "Iserlohn Roosters",
@@ -255,6 +243,18 @@
    "dt_pass": true,
    "xp": 0.44,
    "gegner": "Kölner Haie",
+   "p_start": null
+  },
+  {
+   "spieler_id": 597,
+   "name": "Sebastian Uvira",
+   "team": "Schwenninger Wild Wings",
+   "team_id": 15,
+   "pos": "for",
+   "preis": 1,
+   "dt_pass": true,
+   "xp": 0.4,
+   "gegner": "Augsburger Panther",
    "p_start": null
   }
  ]
