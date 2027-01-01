@@ -1,9 +1,9 @@
 {
  "spieltag": 32,
  "deadline": "Sat 02.01.2027 18:00",
- "erstellt": "01.01.2027 17:48",
+ "erstellt": "01.01.2027 19:51",
  "pucks": 60,
- "xp_gesamt": 33.8,
+ "xp_gesamt": 33.9,
  "aufstellung": [
   {
    "spieler_id": 4312,
@@ -13,7 +13,7 @@
    "pos": "goal",
    "preis": 2,
    "dt_pass": false,
-   "xp": 2.5,
+   "xp": 2.51,
    "gegner": "Krefeld Pinguine",
    "p_start": 0.7
   },
@@ -37,7 +37,7 @@
    "pos": "def",
    "preis": 5,
    "dt_pass": false,
-   "xp": 3.02,
+   "xp": 2.97,
    "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
@@ -49,7 +49,7 @@
    "pos": "def",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.93,
+   "xp": 1.95,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -61,7 +61,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": false,
-   "xp": 1.79,
+   "xp": 1.8,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -85,7 +85,7 @@
    "pos": "def",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.42,
+   "xp": 1.48,
    "gegner": "Straubing Tigers",
    "p_start": null
   },
@@ -97,7 +97,7 @@
    "pos": "def",
    "preis": 2,
    "dt_pass": true,
-   "xp": 0.98,
+   "xp": 0.99,
    "gegner": "Kölner Haie",
    "p_start": null
   },
@@ -121,7 +121,7 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.9,
+   "xp": 2.92,
    "gegner": "Krefeld Pinguine",
    "p_start": null
   },
@@ -133,8 +133,20 @@
    "pos": "for",
    "preis": 5,
    "dt_pass": false,
-   "xp": 2.76,
+   "xp": 2.77,
    "gegner": "Krefeld Pinguine",
+   "p_start": null
+  },
+  {
+   "spieler_id": 80,
+   "name": "Yasin Ehliz",
+   "team": "EHC Red Bull München",
+   "team_id": 12,
+   "pos": "for",
+   "preis": 5,
+   "dt_pass": true,
+   "xp": 2.36,
+   "gegner": "Straubing Tigers",
    "p_start": null
   },
   {
@@ -145,20 +157,8 @@
    "pos": "for",
    "preis": 4,
    "dt_pass": true,
-   "xp": 1.94,
+   "xp": 1.95,
    "gegner": "Krefeld Pinguine",
-   "p_start": null
-  },
-  {
-   "spieler_id": 3429,
-   "name": "Kristian Reichel",
-   "team": "Adler Mannheim",
-   "team_id": 2,
-   "pos": "for",
-   "preis": 4,
-   "dt_pass": true,
-   "xp": 1.9,
-   "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
   {
@@ -181,7 +181,7 @@
    "pos": "for",
    "preis": 3,
    "dt_pass": true,
-   "xp": 1.43,
+   "xp": 1.4,
    "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
@@ -193,7 +193,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.19,
+   "xp": 1.21,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -205,7 +205,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.08,
+   "xp": 1.06,
    "gegner": "Pinguins Bremerhaven",
    "p_start": null
   },
@@ -217,20 +217,8 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": true,
-   "xp": 0.92,
+   "xp": 0.93,
    "gegner": "Grizzlys Wolfsburg",
-   "p_start": null
-  },
-  {
-   "spieler_id": 2126,
-   "name": "Eric Hördler",
-   "team": "Eisbären Berlin",
-   "team_id": 3,
-   "pos": "for",
-   "preis": 2,
-   "dt_pass": true,
-   "xp": 0.88,
-   "gegner": "Krefeld Pinguine",
    "p_start": null
   },
   {
@@ -255,6 +243,18 @@
    "dt_pass": true,
    "xp": 0.4,
    "gegner": "Augsburger Panther",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3592,
+   "name": "Sebastian Zwickl",
+   "team": "Augsburger Panther",
+   "team_id": 13,
+   "pos": "for",
+   "preis": 1,
+   "dt_pass": true,
+   "xp": 0.39,
+   "gegner": "Schwenninger Wild Wings",
    "p_start": null
   }
  ]
