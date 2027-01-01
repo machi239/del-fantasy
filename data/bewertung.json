@@ -15,7 +15,7 @@
      "schnitt": 4.33,
      "summe": 82.2,
      "median_stufe": 45.1,
-     "abstand": 1.62,
+     "abstand": 1.61,
      "fair": 4,
      "sicherheit": "deutlich"
     }
@@ -27,12 +27,26 @@
      "team_id": "11",
      "preis": 3,
      "dt_pass": false,
-     "spiele": 19,
-     "schnitt": -0.83,
-     "summe": -15.8,
+     "spiele": 20,
+     "schnitt": -0.75,
+     "summe": -15.0,
      "median_stufe": 45.1,
-     "abstand": 2.66,
+     "abstand": 2.61,
      "fair": 2,
+     "sicherheit": "deutlich"
+    },
+    {
+     "id": "416",
+     "name": "Dustin Strahlmeier",
+     "team_id": "8",
+     "preis": 5,
+     "dt_pass": true,
+     "spiele": 25,
+     "schnitt": 0.42,
+     "summe": 10.4,
+     "median_stufe": 46.1,
+     "abstand": 1.55,
+     "fair": 4,
      "sicherheit": "deutlich"
     },
     {
@@ -50,20 +64,6 @@
      "sicherheit": "deutlich"
     },
     {
-     "id": "416",
-     "name": "Dustin Strahlmeier",
-     "team_id": "8",
-     "preis": 5,
-     "dt_pass": true,
-     "spiele": 25,
-     "schnitt": 0.42,
-     "summe": 10.4,
-     "median_stufe": 44.6,
-     "abstand": 1.49,
-     "fair": 4,
-     "sicherheit": "deutlich"
-    },
-    {
      "id": "2351",
      "name": "Devin Williams",
      "team_id": "1",
@@ -73,7 +73,7 @@
      "schnitt": -1.05,
      "summe": -11.6,
      "median_stufe": 18.8,
-     "abstand": 1.33,
+     "abstand": 1.32,
      "fair": 1,
      "sicherheit": "knapp"
     },
@@ -87,7 +87,7 @@
      "schnitt": 3.14,
      "summe": 22.0,
      "median_stufe": 45.1,
-     "abstand": 1.01,
+     "abstand": 1.0,
      "fair": 2,
      "sicherheit": "knapp"
     }
@@ -106,7 +106,7 @@
      "schnitt": 2.25,
      "summe": 69.8,
      "median_stufe": 34.6,
-     "abstand": 1.59,
+     "abstand": 1.6,
      "fair": 5,
      "sicherheit": "deutlich"
     },
@@ -116,11 +116,11 @@
      "team_id": "9",
      "preis": 4,
      "dt_pass": false,
-     "spiele": 31,
-     "schnitt": 1.85,
-     "summe": 57.4,
+     "spiele": 32,
+     "schnitt": 1.77,
+     "summe": 56.6,
      "median_stufe": 34.6,
-     "abstand": 1.03,
+     "abstand": 1.0,
      "fair": 5,
      "sicherheit": "deutlich"
     },
@@ -147,7 +147,7 @@
      "spiele": 30,
      "schnitt": 0.73,
      "summe": 22.0,
-     "median_stufe": 0.1,
+     "median_stufe": 0.2,
      "abstand": 0.99,
      "fair": 2,
      "sicherheit": "deutlich"
@@ -162,7 +162,7 @@
      "schnitt": 1.06,
      "summe": 32.9,
      "median_stufe": 11.6,
-     "abstand": 0.96,
+     "abstand": 0.97,
      "fair": 3,
      "sicherheit": "knapp"
     },
@@ -203,27 +203,13 @@
      "spiele": 22,
      "schnitt": 0.85,
      "summe": 18.7,
-     "median_stufe": 0.1,
+     "median_stufe": 0.2,
      "abstand": 0.84,
      "fair": 2,
      "sicherheit": "knapp"
     }
    ],
    "abwertung": [
-    {
-     "id": "3407",
-     "name": "Matthew Abt",
-     "team_id": "9",
-     "preis": 3,
-     "dt_pass": true,
-     "spiele": 28,
-     "schnitt": -0.05,
-     "summe": -1.5,
-     "median_stufe": 32.0,
-     "abstand": 1.52,
-     "fair": 2,
-     "sicherheit": "deutlich"
-    },
     {
      "id": "2191",
      "name": "Rayan Bettahar",
@@ -235,6 +221,20 @@
      "summe": 0.9,
      "median_stufe": 32.0,
      "abstand": 1.41,
+     "fair": 2,
+     "sicherheit": "deutlich"
+    },
+    {
+     "id": "3407",
+     "name": "Matthew Abt",
+     "team_id": "9",
+     "preis": 3,
+     "dt_pass": true,
+     "spiele": 29,
+     "schnitt": 0.1,
+     "summe": 2.8,
+     "median_stufe": 32.0,
+     "abstand": 1.32,
      "fair": 2,
      "sicherheit": "deutlich"
     },
@@ -272,11 +272,11 @@
      "team_id": "11",
      "preis": 4,
      "dt_pass": false,
-     "spiele": 29,
-     "schnitt": 0.37,
-     "summe": 10.8,
+     "spiele": 30,
+     "schnitt": 0.41,
+     "summe": 12.3,
      "median_stufe": 34.6,
-     "abstand": 1.08,
+     "abstand": 1.01,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -370,20 +370,6 @@
      "sicherheit": "deutlich"
     },
     {
-     "id": "3275",
-     "name": "Tobias Rieder",
-     "team_id": "12",
-     "preis": 4,
-     "dt_pass": true,
-     "spiele": 31,
-     "schnitt": 1.91,
-     "summe": 59.2,
-     "median_stufe": 37.7,
-     "abstand": 1.1,
-     "fair": 5,
-     "sicherheit": "deutlich"
-    },
-    {
      "id": "3580",
      "name": "Timo Kose",
      "team_id": "44",
@@ -423,7 +409,7 @@
      "median_stufe": 0.7,
      "abstand": 1.07,
      "fair": 2,
-     "sicherheit": "knapp"
+     "sicherheit": "deutlich"
     },
     {
      "id": "1684",
@@ -437,6 +423,20 @@
      "median_stufe": 0.7,
      "abstand": 1.07,
      "fair": 2,
+     "sicherheit": "knapp"
+    },
+    {
+     "id": "3275",
+     "name": "Tobias Rieder",
+     "team_id": "12",
+     "preis": 4,
+     "dt_pass": true,
+     "spiele": 31,
+     "schnitt": 1.91,
+     "summe": 59.2,
+     "median_stufe": 38.7,
+     "abstand": 1.05,
+     "fair": 5,
      "sicherheit": "knapp"
     },
     {
@@ -479,7 +479,7 @@
      "schnitt": -1.84,
      "summe": -12.9,
      "median_stufe": 25.8,
-     "abstand": 1.98,
+     "abstand": 1.97,
      "fair": 2,
      "sicherheit": "deutlich"
     },
@@ -489,11 +489,11 @@
      "team_id": "11",
      "preis": 4,
      "dt_pass": true,
-     "spiele": 30,
-     "schnitt": 0.21,
-     "summe": 6.4,
-     "median_stufe": 37.7,
-     "abstand": 1.6,
+     "spiele": 31,
+     "schnitt": 0.31,
+     "summe": 9.6,
+     "median_stufe": 38.7,
+     "abstand": 1.48,
      "fair": 3,
      "sicherheit": "deutlich"
     },
@@ -506,9 +506,23 @@
      "spiele": 30,
      "schnitt": 0.33,
      "summe": 9.9,
-     "median_stufe": 37.7,
-     "abstand": 1.42,
+     "median_stufe": 38.7,
+     "abstand": 1.47,
      "fair": 3,
+     "sicherheit": "deutlich"
+    },
+    {
+     "id": "3572",
+     "name": "Patrick Russell",
+     "team_id": "11",
+     "preis": 5,
+     "dt_pass": false,
+     "spiele": 31,
+     "schnitt": 0.76,
+     "summe": 23.7,
+     "median_stufe": 51.3,
+     "abstand": 1.41,
+     "fair": 4,
      "sicherheit": "deutlich"
     },
     {
@@ -520,23 +534,51 @@
      "spiele": 4,
      "schnitt": 2.85,
      "summe": 11.4,
-     "median_stufe": 37.7,
-     "abstand": 1.34,
+     "median_stufe": 38.7,
+     "abstand": 1.39,
      "fair": 3,
      "sicherheit": "deutlich"
     },
     {
-     "id": "3572",
-     "name": "Patrick Russell",
+     "id": "1799",
+     "name": "Gregor MacLeod",
      "team_id": "11",
-     "preis": 5,
+     "preis": 4,
      "dt_pass": false,
-     "spiele": 30,
-     "schnitt": 0.84,
-     "summe": 25.2,
-     "median_stufe": 51.3,
-     "abstand": 1.33,
-     "fair": 4,
+     "spiele": 29,
+     "schnitt": 0.46,
+     "summe": 13.2,
+     "median_stufe": 38.7,
+     "abstand": 1.3,
+     "fair": 3,
+     "sicherheit": "deutlich"
+    },
+    {
+     "id": "2172",
+     "name": "Ryan MacInnis",
+     "team_id": "11",
+     "preis": 4,
+     "dt_pass": true,
+     "spiele": 24,
+     "schnitt": 0.57,
+     "summe": 13.8,
+     "median_stufe": 38.7,
+     "abstand": 1.27,
+     "fair": 3,
+     "sicherheit": "deutlich"
+    },
+    {
+     "id": "2174",
+     "name": "Elis Hede",
+     "team_id": "12",
+     "preis": 4,
+     "dt_pass": true,
+     "spiele": 31,
+     "schnitt": 0.46,
+     "summe": 14.4,
+     "median_stufe": 38.7,
+     "abstand": 1.24,
+     "fair": 3,
      "sicherheit": "deutlich"
     },
     {
@@ -551,48 +593,6 @@
      "median_stufe": 25.8,
      "abstand": 1.19,
      "fair": 2,
-     "sicherheit": "deutlich"
-    },
-    {
-     "id": "2174",
-     "name": "Elis Hede",
-     "team_id": "12",
-     "preis": 4,
-     "dt_pass": true,
-     "spiele": 31,
-     "schnitt": 0.46,
-     "summe": 14.4,
-     "median_stufe": 37.7,
-     "abstand": 1.19,
-     "fair": 3,
-     "sicherheit": "deutlich"
-    },
-    {
-     "id": "2172",
-     "name": "Ryan MacInnis",
-     "team_id": "11",
-     "preis": 4,
-     "dt_pass": true,
-     "spiele": 23,
-     "schnitt": 0.63,
-     "summe": 14.6,
-     "median_stufe": 37.7,
-     "abstand": 1.18,
-     "fair": 3,
-     "sicherheit": "deutlich"
-    },
-    {
-     "id": "1799",
-     "name": "Gregor MacLeod",
-     "team_id": "11",
-     "preis": 4,
-     "dt_pass": false,
-     "spiele": 28,
-     "schnitt": 0.53,
-     "summe": 14.9,
-     "median_stufe": 37.7,
-     "abstand": 1.16,
-     "fair": 3,
      "sicherheit": "deutlich"
     },
     {
@@ -619,22 +619,8 @@
      "schnitt": 1.22,
      "summe": 31.6,
      "median_stufe": 51.3,
-     "abstand": 1.01,
+     "abstand": 1.0,
      "fair": 4,
-     "sicherheit": "knapp"
-    },
-    {
-     "id": "1346",
-     "name": "Alexander Friesen",
-     "team_id": "9",
-     "preis": 2,
-     "dt_pass": true,
-     "spiele": 28,
-     "schnitt": -0.03,
-     "summe": -0.9,
-     "median_stufe": 18.6,
-     "abstand": 0.99,
-     "fair": 1,
      "sicherheit": "knapp"
     },
     {
@@ -677,6 +663,20 @@
      "median_stufe": 18.6,
      "abstand": 0.95,
      "fair": 1,
+     "sicherheit": "knapp"
+    },
+    {
+     "id": "4915",
+     "name": "Gage Quinney",
+     "team_id": "12",
+     "preis": 3,
+     "dt_pass": false,
+     "spiele": 8,
+     "schnitt": 0.91,
+     "summe": 7.3,
+     "median_stufe": 25.8,
+     "abstand": 0.94,
+     "fair": 2,
      "sicherheit": "knapp"
     }
    ],
