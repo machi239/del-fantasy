@@ -1,7 +1,7 @@
 {
  "spieltag": 32,
  "deadline": "Sat 02.01.2027 18:00",
- "erstellt": "01.01.2027 20:05",
+ "erstellt": "01.01.2027 23:18",
  "pucks": 60,
  "xp_gesamt": 33.9,
  "aufstellung": [
@@ -39,18 +39,6 @@
    "dt_pass": false,
    "xp": 2.97,
    "gegner": "Pinguins Bremerhaven",
-   "p_start": null
-  },
-  {
-   "spieler_id": 2868,
-   "name": "Sam Ruopp",
-   "team": "ERC Ingolstadt",
-   "team_id": 1,
-   "pos": "def",
-   "preis": 4,
-   "dt_pass": true,
-   "xp": 1.95,
-   "gegner": "Löwen Frankfurt",
    "p_start": null
   },
   {
@@ -102,6 +90,18 @@
    "p_start": null
   },
   {
+   "spieler_id": 2804,
+   "name": "Jakob Weber",
+   "team": "Nürnberg Ice Tigers",
+   "team_id": 14,
+   "pos": "def",
+   "preis": 2,
+   "dt_pass": true,
+   "xp": 0.97,
+   "gegner": "Grizzlys Wolfsburg",
+   "p_start": null
+  },
+  {
    "spieler_id": 2199,
    "name": "Norwin Panocha",
    "team": "Iserlohn Roosters",
@@ -138,18 +138,6 @@
    "p_start": null
   },
   {
-   "spieler_id": 80,
-   "name": "Yasin Ehliz",
-   "team": "EHC Red Bull München",
-   "team_id": 12,
-   "pos": "for",
-   "preis": 5,
-   "dt_pass": true,
-   "xp": 2.36,
-   "gegner": "Straubing Tigers",
-   "p_start": null
-  },
-  {
    "spieler_id": 92,
    "name": "Leonhard Pföderl",
    "team": "Eisbären Berlin",
@@ -159,6 +147,30 @@
    "dt_pass": true,
    "xp": 1.95,
    "gegner": "Krefeld Pinguine",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3429,
+   "name": "Kristian Reichel",
+   "team": "Adler Mannheim",
+   "team_id": 2,
+   "pos": "for",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 1.87,
+   "gegner": "Pinguins Bremerhaven",
+   "p_start": null
+  },
+  {
+   "spieler_id": 3275,
+   "name": "Tobias Rieder",
+   "team": "EHC Red Bull München",
+   "team_id": 12,
+   "pos": "for",
+   "preis": 4,
+   "dt_pass": true,
+   "xp": 1.86,
+   "gegner": "Straubing Tigers",
    "p_start": null
   },
   {
@@ -193,7 +205,7 @@
    "pos": "for",
    "preis": 2,
    "dt_pass": false,
-   "xp": 1.21,
+   "xp": 1.2,
    "gegner": "Löwen Frankfurt",
    "p_start": null
   },
@@ -243,18 +255,6 @@
    "dt_pass": true,
    "xp": 0.4,
    "gegner": "Augsburger Panther",
-   "p_start": null
-  },
-  {
-   "spieler_id": 3592,
-   "name": "Sebastian Zwickl",
-   "team": "Augsburger Panther",
-   "team_id": 13,
-   "pos": "for",
-   "preis": 1,
-   "dt_pass": true,
-   "xp": 0.39,
-   "gegner": "Schwenninger Wild Wings",
    "p_start": null
   }
  ]
