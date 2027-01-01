@@ -1,5 +1,5 @@
 {
- "stand": "01.01.2027 19:50",
+ "stand": "01.01.2027 23:17",
  "quelle": "OddsPapi",
  "buchmacher_abgefragt": [
   "pinnacle",
@@ -71,10 +71,10 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.27,
+   "p_home60": 0.272,
    "p_draw60": 0.216,
-   "p_away60": 0.514,
-   "p_home_inkl_ot": 0.371,
+   "p_away60": 0.512,
+   "p_home_inkl_ot": 0.373,
    "total": 5.89
   },
   "2-9": {
@@ -85,11 +85,11 @@
     "bet365",
     "unibet"
    ],
-   "p_home60": 0.558,
-   "p_draw60": 0.205,
-   "p_away60": 0.237,
-   "p_home_inkl_ot": 0.672,
-   "total": 5.76
+   "p_home60": 0.56,
+   "p_draw60": 0.204,
+   "p_away60": 0.236,
+   "p_home_inkl_ot": 0.673,
+   "total": 5.77
   },
   "8-14": {
    "spiel": "Grizzlys Wolfsburg - Nürnberg Ice Tigers",
