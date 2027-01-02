@@ -18,13 +18,13 @@
   "3695": 0,
   "1983": 0,
   "130": 1,
-  "2133": 0.5,
+  "2133": 0,
   "1075": 1,
   "1404": 1,
   "1823": 1,
   "1360": 0.5,
   "513": 1,
-  "3122": 0.5,
+  "3122": 0,
   "1771": 1,
   "537": 0.5,
   "3408": 0.5,
@@ -351,7 +351,11 @@
   "1896": "AEV am 29.12. ohne Ausfälle, also überzählig",
   "4176": "Spielte am 31.12. gegen Bremerhaven wieder",
   "4308": "Spielte am 31.12. in Köln wieder",
-  "3523": "Am 29.12. für Kuhn aus dem Line-up, überzählig"
+  "3523": "Am 29.12. für Kuhn aus dem Line-up, überzählig",
+  "2133": "Unterkörperverletzung, laut EHC (30.12.) mehrere Spiele raus",
+  "3122": "Wechselt laut Grizzlys zu den Hannover Scorpions",
+  "1364": "Laut EHC (30.12.) Oberkörper, Chance auf zeitnahes Comeback",
+  "4915": "Laut EHC (30.12.) Oberkörper, Chance auf zeitnahes Comeback"
  },
  "risiken": [
   {
@@ -471,6 +475,16 @@
   },
   {
    "text": "Patrick Khodorenko verlässt Berlin. Vertrag am 11.12. aufgelöst; Ersatz Riley Damiani gab am 13.12. gegen Krefeld sein Debüt.",
+   "schwer": false,
+   "bis": "2027-03-07"
+  },
+  {
+   "text": "Philipp Krening (München) fällt mehrere Spiele aus. Unterkörperverletzung, Meldung des EHC vom 30.12.; Eisenschmid und Quinney (Oberkörper) mit Chance auf zeitnahes Comeback, Niederberger und Kaiser weiter raus.",
+   "schwer": false,
+   "bis": "2027-01-17"
+  },
+  {
+   "text": "Robin Veber verlässt Wolfsburg. Wechsel zu den Hannover Scorpions laut Grizzlys-Meldung; Brayden Tracey neu verpflichtet.",
    "schwer": false,
    "bis": "2027-03-07"
   },
@@ -2243,6 +2257,38 @@
   {
    "titel": "Fischtown Pinguins News",
    "url": "https://www.fischtown-pinguins.de/"
+  },
+  {
+   "titel": "EHC Red Bull München: Krening fällt erneut aus (30.12.)",
+   "url": "https://www.redbullmuenchen.de/de/news/philipp-krening-vom-ehc-red-bull-muenchen-faellt-erneut-aus"
+  },
+  {
+   "titel": "EHC Red Bull München: DeSousa über seinen Weg zurück",
+   "url": "https://www.redbullmuenchen.de/de/news/ehc-red-bull-muenchen-der-weg-zurueck-von-chris-desousa"
+  },
+  {
+   "titel": "Eisbären: Auftakt ins neue Jahr (01.01.)",
+   "url": "https://www.eisbaeren.de/news/detail/auftakt-ins-neue-jahr"
+  },
+  {
+   "titel": "Kölner Haie: Vorbericht Iserlohn (01.01.)",
+   "url": "https://www.haie.de/news/kec-am-samstag-zum-ersten-spiel-des-jahres-in-iserlohn-gefordert/"
+  },
+  {
+   "titel": "Adler Mannheim: Wieder zurück (02.01.)",
+   "url": "https://www.adler-mannheim.de/aktuelles/2027/01/wieder-zurueck"
+  },
+  {
+   "titel": "Grizzlys Wolfsburg: News (Veber, Tracey)",
+   "url": "https://www.grizzlys.de/"
+  },
+  {
+   "titel": "Wild Wings: Aktuell",
+   "url": "https://www.schwenninger-wildwings.de/aktuell/"
+  },
+  {
+   "titel": "Straubing Tigers: News",
+   "url": "https://www.straubing-tigers.de/"
   },
   {
    "titel": "DEL-Strafbank: Ein Spiel Sperre für Iserlohns Robin Norell",

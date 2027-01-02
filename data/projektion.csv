@@ -198,7 +198,6 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 499,Daniel Fischbuch,Kölner Haie,for,2,True,0.57,0.28,Iserlohn Roosters,False,30,14.7,Eiszeit steigt,0.52,1.08,1.01,1,,,,
 1364,Markus Eisenschmid,EHC Red Bull München,for,4,True,0.56,0.14,Straubing Tigers,True,29,1.8,Eiszeit sinkt,1.23,0.85,1.08,0.5,,,,
 1343,William Weber,Schwenninger Wild Wings,def,2,True,0.55,0.28,Augsburger Panther,False,27,2.1,,0.62,0.94,0.93,1,,,,
-2133,Philipp Krening,EHC Red Bull München,for,2,True,0.55,0.28,Straubing Tigers,True,15,16.0,Eiszeit sinkt,1.15,0.89,1.08,0.5,,,,
 2199,Norwin Panocha,Iserlohn Roosters,def,1,True,0.54,0.54,Kölner Haie,True,30,2.4,Eiszeit steigt,0.47,1.2,0.97,1,,,,
 4336,Reed Lebster,Schwenninger Wild Wings,for,2,False,0.53,0.27,Augsburger Panther,False,17,1.3,,0.57,1.01,0.93,1,,,,
 2121,Jean-Christophe Beaudin,Straubing Tigers,for,4,False,0.53,0.13,EHC Red Bull München,False,26,7.6,Eiszeit sinkt,1.32,0.87,0.92,0.5,,,,
@@ -271,7 +270,6 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 1657,Enrico Henriquez Morales,Augsburger Panther,for,1,True,0.13,0.13,Schwenninger Wild Wings,True,26,2.7,Eiszeit sinkt,0.27,0.85,1.09,0.5,,,,
 3553,Til Raab,Grizzlys Wolfsburg,for,1,True,0.12,0.12,Nürnberg Ice Tigers,True,0,0.8,,0.25,1.0,0.98,0.5,,,,
 3958,Moritz Kukuk,Straubing Tigers,def,1,True,0.11,0.11,EHC Red Bull München,False,10,0.8,Eiszeit steigt,0.2,1.2,0.92,0.5,,,,
-3122,Robin Veber,Grizzlys Wolfsburg,for,1,True,0.11,0.11,Nürnberg Ice Tigers,True,15,0.2,Eiszeit sinkt,0.26,0.85,0.98,0.5,,,,
 3595,Liron Alec Pellizzari,Augsburger Panther,def,1,True,0.1,0.1,Schwenninger Wild Wings,True,2,0.6,,0.19,1.0,1.09,0.5,,,,
 1655,Taro Jentzsch,Straubing Tigers,for,1,True,0.09,0.09,EHC Red Bull München,False,20,3.5,Eiszeit steigt,0.18,1.13,0.92,0.5,,,,
 2198,Timo Ruckdäschel,Grizzlys Wolfsburg,for,1,True,0.09,0.09,Nürnberg Ice Tigers,True,29,1.3,Eiszeit sinkt,0.11,0.85,0.98,1,,,,
@@ -324,6 +322,7 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 4470,Niklas Hertenstein,Iserlohn Roosters,goal,1,True,0.0,0.0,Kölner Haie,True,0,0.1,,,,,,0.0,0.38,2.77,25.5
 1401,Ennio Albrecht,Grizzlys Wolfsburg,goal,1,True,0.0,0.0,Nürnberg Ice Tigers,True,0,0.1,,,,,,0.0,0.4,2.7,26.4
 1681,Leo Hafenrichter,Grizzlys Wolfsburg,def,1,True,0.0,0.0,Nürnberg Ice Tigers,True,17,1.6,"Eiszeit sinkt, faellt aus",0.02,0.85,0.98,0,,,,
+3122,Robin Veber,Grizzlys Wolfsburg,for,1,True,0.0,0.0,Nürnberg Ice Tigers,True,15,0.2,"Eiszeit sinkt, faellt aus",0.26,0.85,0.98,0,,,,
 3476,Dustin Willhöft,Grizzlys Wolfsburg,for,1,True,0.0,0.0,Nürnberg Ice Tigers,True,25,2.4,"Eiszeit sinkt, faellt aus",0.25,0.86,0.98,0,,,,
 4141,Fynn Wild,Grizzlys Wolfsburg,goal,1,True,0.0,0.0,Nürnberg Ice Tigers,True,0,,,,,,,0.0,0.4,2.7,26.4
 4320,Daniel Kettler,Grizzlys Wolfsburg,def,1,True,0.0,0.0,Nürnberg Ice Tigers,True,0,0.4,Einsatzquote 0%,0.2,1.0,0.98,0.0,,,,
@@ -376,6 +375,7 @@ spieler_id,name,team,pos,preis,dt_pass,xp,wert_pro_puck,gegner,heim,spiele,gewae
 1072,Ryan Jones,Nürnberg Ice Tigers,def,3,False,0.0,0.0,Grizzlys Wolfsburg,False,29,5.2,"Eiszeit sinkt, faellt aus",1.18,0.85,0.99,0,,,,
 506,Jonas Müller,Eisbären Berlin,def,4,True,0.0,0.0,Krefeld Pinguine,True,16,23.0,faellt aus,1.72,1.04,1.16,0,,,,
 4918,Bastian Bauer,EHC Red Bull München,goal,1,True,0.0,0.0,Straubing Tigers,True,0,,,,,,,0.0,0.54,2.37,25.0
+2133,Philipp Krening,EHC Red Bull München,for,2,True,0.0,0.0,Straubing Tigers,True,15,16.0,"Eiszeit sinkt, faellt aus",1.15,0.89,1.08,0,,,,
 4347,Luis Janett,Nürnberg Ice Tigers,goal,3,True,0.0,0.0,Grizzlys Wolfsburg,False,9,2.1,faellt aus,,,,,0,0.43,2.19,27.9
 3323,Vadim Schreiner,Schwenninger Wild Wings,for,2,True,0.0,0.0,Augsburger Panther,False,22,3.2,"Eiszeit steigt, faellt aus",0.73,1.14,0.93,0,,,,
 4311,Tobias Krestan,Eisbären Berlin,for,2,True,0.0,0.0,Krefeld Pinguine,True,23,12.8,"Eiszeit steigt, faellt aus",0.75,1.09,1.16,0,,,,
